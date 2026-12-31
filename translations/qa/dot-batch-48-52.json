@@ -1,0 +1,253 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
+    "lang": "es",
+    "source_sha256": "ecb48c84f38810ea2aa3133eee15de071b5eabfbb437988ce66836e389ff0cbe",
+    "source_text_fields": 276,
+    "translated_fields": 276,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Vancouver has the strongest matcha infrastructure because of specialty coffee depth and Asian-Canadian communities. Toronto has density and international reach. Montreal has café culture but less matcha-specific depth. Treating them as one \"Canada\" f",
+        "translation": "Vancouver cuenta con la infraestructura más fuerte de matcha debido a la profundidad de café especializada y comunidades asiática-canadiana. Toronto tiene densidad y alcance internacional. Montreal tiene cultura de café pero menos profundidad de matc"
+      },
+      {
+        "kind": "number-review",
+        "source": "fifty-six working internal links recovered across fifteen posts.",
+        "translation": "Cincuenta y seis enlaces internos de trabajo se recuperaron en 15 puestos."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
+    "lang": "pt-br",
+    "source_sha256": "ecb48c84f38810ea2aa3133eee15de071b5eabfbb437988ce66836e389ff0cbe",
+    "source_text_fields": 276,
+    "translated_fields": 276,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "fifty-six working internal links recovered across fifteen posts.",
+        "translation": "56 ligações internas de trabalho recuperadas em 15 postos."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi.html",
+    "lang": "es",
+    "source_sha256": "cd0f40b6cb38e18f7ea6c77270be4d49223510a89a68b559fd4a05007f32a9f0",
+    "source_text_fields": 360,
+    "translated_fields": 360,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The venue names, eighteenth instance.",
+        "translation": "Los nombres de los lugares, 18o."
+      },
+      {
+        "kind": "number-review",
+        "source": "Egg coffee, a Hanoi creation from the 1940s. Egg yolk whipped with condensed milk into a thick pale foam, spooned over hot coffee. The aeration is the point — the same principle as whisking matcha or pulling teh tarik.",
+        "translation": "Café de huevo, una creación de Hanoi de los años 40. La yema de huevo batido con leche condensada en una espesa espuma pálida, cucharada sobre café caliente. La aeración es el punto - el mismo principio que batir matcha o tirar teh tarik."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Vietnam as the second-largest coffee exporter and dominant robusta producer; robusta carrying roughly twice arabica's caffeine by dry weight; the phin's four-to-five-minute drip; cà phê sữa đá, trứng and muối; egg coffee as a 1940s Hanoi creation; tr",
+        "translation": "Vietnam como el segundo exportador de café más grande y productor de robusta dominante; robusta que transporta aproximadamente dos veces la cafeína de arabica por peso seco; el goteo de cuatro a cinco minutos de phin; cà phê s ⁇ a đá, truce Thai y mu"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi.html",
+    "lang": "pt-br",
+    "source_sha256": "cd0f40b6cb38e18f7ea6c77270be4d49223510a89a68b559fd4a05007f32a9f0",
+    "source_text_fields": 360,
+    "translated_fields": 360,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "⏳ four minutes, unrushed",
+        "translation": "4 minutos, não esmagados"
+      },
+      {
+        "kind": "number-review",
+        "source": "seventy-two working internal links recovered across eighteen.",
+        "translation": "72 ligações internas de trabalho recuperadas em 18."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Vietnam as the second-largest coffee exporter and dominant robusta producer; robusta carrying roughly twice arabica's caffeine by dry weight; the phin's four-to-five-minute drip; cà phê sữa đá, trứng and muối; egg coffee as a 1940s Hanoi creation; tr",
+        "translation": "Vietnã como o segundo maior exportador de café e produtor dominante robusta; robusta carregando cerca de duas vezes a cafeína de arabica em peso seco; o phin's quatro-a-cinco-minutos gotejamento; cà phê s'a.á, tr'ng e mu'i; ovo café como uma criação "
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
+    "lang": "es",
+    "source_sha256": "cd6c53142e537f86152dcf71f1ddc736d7d8fa7634151685442674039f159d63",
+    "source_text_fields": 338,
+    "translated_fields": 338,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "in Phuket. The same three names used across eighteen earlier drafts in this series, on four continents.",
+        "translation": "en Phuket. Los mismos tres nombres utilizados en 18 borradores anteriores de esta serie, en cuatro continentes."
+      },
+      {
+        "kind": "number-review",
+        "source": "miang as fermented tea leaf chewed in northern Thailand; oolong production in Chiang Mai and Chiang Rai around Doi Mae Salong; cha yen composition including condensed and evaporated milk and commonly added colouring; nom yen containing no tea; butter",
+        "translation": "miang como hoja de té fermentada masticada en el norte de Tailandia; producción de oolong en Chiang Mai y Chiang Rai alrededor de Doi Mae Salong; composición de cha yen incluyendo leche condensada y evaporada y coloración comúnmente agregada; nom yen"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "cd6c53142e537f86152dcf71f1ddc736d7d8fa7634151685442674039f159d63",
+    "source_text_fields": 338,
+    "translated_fields": 338,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "in Phuket. The same three names used across eighteen earlier drafts in this series, on four continents.",
+        "translation": "em Phuket. Os mesmos três nomes usados em 18 rascunhos anteriores nesta série, em quatro continentes."
+      },
+      {
+        "kind": "number-review",
+        "source": "All three names are recycled across eighteen earlier drafts and none is verified. The four questions work at any café: whisked to order, what powder, less sweet, single ingredient. See",
+        "translation": "Todos os três nomes são reciclados em 18 rascunhos anteriores e nenhum é verificado. As quatro perguntas funcionam em qualquer café: levado à ordem, que pó, menos doce, ingrediente único."
+      },
+      {
+        "kind": "number-review",
+        "source": "Recycled across eighteen earlier drafts on four continents. None verified, none recommended.",
+        "translation": "Reciclado em 18 rascunhos anteriores em quatro continentes. Nenhum verificado, nenhum recomendado."
+      },
+      {
+        "kind": "number-review",
+        "source": "seventy-six working internal links recovered across nineteen.",
+        "translation": "76 ligações internas de trabalho recuperadas em 19."
+      },
+      {
+        "kind": "number-review",
+        "source": "Unverified. Matcha Bar, Chora Café and Taigu are names recycled across eighteen earlier drafts in this series on four continents. None is recommended.",
+        "translation": "Não verificado. Matcha Bar, Chora Café e Taigu são nomes reciclados em 18 rascunhos anteriores nesta série em quatro continentes. Nenhum é recomendado."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-indonesia-islands-coconut-my.html",
+    "lang": "es",
+    "source_sha256": "65e3c8115278ef4dc27bcbec23740571366ff8f40e2e82523d78193d123e2e77",
+    "source_text_fields": 393,
+    "translated_fields": 393,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-indonesia-islands-coconut-my.html",
+    "lang": "pt-br",
+    "source_sha256": "65e3c8115278ef4dc27bcbec23740571366ff8f40e2e82523d78193d123e2e77",
+    "source_text_fields": 393,
+    "translated_fields": 393,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "eighty working internal links recovered across twenty.",
+        "translation": "80 ligações internas de trabalho recuperadas em 20."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Fat rounds matcha without burying it. The most reliable milk substitution",
+        "translation": "A substituição de leite mais confiável"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-india-spices-chai-my-mumbai.html",
+    "lang": "es",
+    "source_sha256": "d6ed9a3fd14ee583556b440009730334ca110f060dff9da563bd1adb0c2e6db5",
+    "source_text_fields": 322,
+    "translated_fields": 322,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "is a district in Shanxi, China. Neither belongs in an Indian city.",
+        "translation": "es un distrito en Shanxi, China. Tampoco pertenece a una ciudad india."
+      },
+      {
+        "kind": "negation-review",
+        "source": "— you usually do not need Hindi at all. The Hindi below is for chai stalls and smaller places, and because asking in the local language changes the conversation.",
+        "translation": "El Hindi de abajo es para puestos de chai y lugares más pequeños, y porque pedir en el idioma local cambia la conversación."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-india-spices-chai-my-mumbai.html",
+    "lang": "pt-br",
+    "source_sha256": "d6ed9a3fd14ee583556b440009730334ca110f060dff9da563bd1adb0c2e6db5",
+    "source_text_fields": 322,
+    "translated_fields": 322,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
