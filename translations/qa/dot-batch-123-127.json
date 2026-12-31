@@ -1,0 +1,269 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lima-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "ded511de6b1f183d2e4015279a836d475d0a226c6b1d63d8d24c1285b5558d40",
+    "source_text_fields": 569,
+    "translated_fields": 569,
+    "link_elements_preserved": 51,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither serves the airport.",
+        "translation": "Tampoco sirve al aeropuerto."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lima-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "ded511de6b1f183d2e4015279a836d475d0a226c6b1d63d8d24c1285b5558d40",
+    "source_text_fields": 569,
+    "translated_fields": 569,
+    "link_elements_preserved": 51,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "A new single passenger terminal opened on 1 June 2025, replacing the old one, which closed at 11:59 pm on 31 May with a roughly twelve-hour shutdown for the switch. It is about three times larger and sits across the runway from the old building. Guid",
+        "translation": "Um novo terminal único de passageiros abriu em 1 de junho de 2025, substituindo o antigo, que fechou às 23:59 em 31 de maio com um desligamento de aproximadamente doze horas para o interruptor. É cerca de três vezes maior e senta-se em frente à pista"
+      },
+      {
+        "kind": "number-review",
+        "source": "Jorge Chávez airport's new single terminal opened on 1 June 2025; the old terminal closed at 11:59 pm on 31 May with a roughly twelve-hour shutdown, and the new building is about three times larger.",
+        "translation": "O novo terminal único do aeroporto Jorge Chávez foi inaugurado em 1 de junho de 2025; o antigo terminal fechou às 23h59, em 31 de maio, com um desligamento de aproximadamente doze horas, e o novo edifício é cerca de três vezes maior."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Camila Rojas is a fictional guest and the café is invented.",
+        "translation": "Camila Rojas é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": ", not heritage — say which part is old. Per section two, that is not a complaint: this country turned Cantonese fried rice into a national dish. The labelling is the point, not the refusal. The sweet-table logic is the same as",
+        "translation": "O que é que o senhor deputado Van den Broek disse sobre a proposta da Comissão de uma directiva relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos?"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Camila Rojas is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Camila Rojas é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lahore-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "540531ea48fc824c799fb25ac31665315545fc06d66033a6cce6027dbc907ed7",
+    "source_text_fields": 265,
+    "translated_fields": 265,
+    "link_elements_preserved": 16,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lahore-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "540531ea48fc824c799fb25ac31665315545fc06d66033a6cce6027dbc907ed7",
+    "source_text_fields": 265,
+    "translated_fields": 265,
+    "link_elements_preserved": 16,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "PART FIVE",
+        "translation": "5a PARTE"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sana Malik is a fictional guest and the café is invented for storytelling.",
+        "translation": "Sana Malik é uma convidada fictícia e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sana Malik is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Sana Malik é um convidado fictício; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kolkata-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "6b9c1eb6cd9fe03312c2d1134023dade99a2f66315d16d55e3045ca7da5955d0",
+    "source_text_fields": 252,
+    "translated_fields": 252,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kolkata-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "6b9c1eb6cd9fe03312c2d1134023dade99a2f66315d16d55e3045ca7da5955d0",
+    "source_text_fields": 252,
+    "translated_fields": 252,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "CLAUSE 6.0",
+        "translation": "CLÁUSULA 6. 0"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ananya Banerjee is a fictional guest and the café is invented for storytelling.",
+        "translation": "Ananya Banerjee é uma convidada fictícia e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ananya Banerjee is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Ananya Banerjee é uma convidada fictícia; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zhengzhou-matcha-host-on.html",
+    "lang": "es",
+    "source_sha256": "c1ad3cb7b79713bb0a30e201089bd246ddf4f09faac445e404aa22d9875fedd1",
+    "source_text_fields": 328,
+    "translated_fields": 328,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Editorial note: a fictional interview from the MATCHA MAYA AI series. Zhao Min and her café are invented for storytelling; the tea history, food and geography around them are researched. Refreshed 31 December 2026.",
+        "translation": "Nota editorial: una entrevista ficticia de la serie MATCHA MAYA AI. Zhao Min y su café son inventados para narrar; la historia del té, la comida y la geografía alrededor de ellos son investigados."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zhengzhou-matcha-host-on.html",
+    "lang": "pt-br",
+    "source_sha256": "c1ad3cb7b79713bb0a30e201089bd246ddf4f09faac445e404aa22d9875fedd1",
+    "source_text_fields": 328,
+    "translated_fields": 328,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café owner near Erqi Square",
+        "translation": "- convidado fictício · proprietário de café perto de Erqi Square"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhao Min is a fictional guest and the café is invented.",
+        "translation": "Zhao Min é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhao Min is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Zhao Min é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yokohama-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "468325cb9c5bfd6cc0a6ac5033a9f897f6cf4693e8447fa74dd5fe8c5a45193b",
+    "source_text_fields": 294,
+    "translated_fields": 294,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Editorial note: a fictional interview from the MATCHA MAYA AI series. Haruka Sato and her café are invented for storytelling; the tea history, food and geography around them are researched. Refreshed 31 December 2026.",
+        "translation": "Nota editorial: una entrevista ficticia de la serie MATCHA MAYA AI. Haruka Sato y su café son inventados para narrar; la historia del té, la comida y la geografía alrededor de ellos son investigados."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yokohama-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "468325cb9c5bfd6cc0a6ac5033a9f897f6cf4693e8447fa74dd5fe8c5a45193b",
+    "source_text_fields": 294,
+    "translated_fields": 294,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The powdered matcha latte is recent, but the idea rhymes with history: Americans drank Japanese green tea hot with milk and sugar in the 1800s, imported through Yokohama. It is not the same drink — leaf then, powder now — but the sweet, milky, export",
+        "translation": "O café com leite em pó é recente, mas a idéia rima com a história: Os americanos beberam chá verde japonês quente com leite e açúcar no século XIX, importado através de Yokohama. Não é a mesma bebida - folha então, pó agora -, mas o doce, leitoso, co"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café owner in Minato Mirai",
+        "translation": "- convidado fictício · proprietário de café em Minato Mirai"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Haruka Sato is a fictional guest and the café is invented.",
+        "translation": "Haruka Sato é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Haruka Sato is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Haruka Sato é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
