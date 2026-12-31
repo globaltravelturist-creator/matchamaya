@@ -1,0 +1,98 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/behind-scenes-how-matcha-maya-interview.html",
+    "lang": "es",
+    "source_sha256": "3040152f79a59b7403a74dd10fb2404c87de0ed7d5ad27c30032f1350bea395f",
+    "source_text_fields": 209,
+    "translated_fields": 209,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/behind-scenes-how-matcha-maya-interview.html",
+    "lang": "pt-br",
+    "source_sha256": "3040152f79a59b7403a74dd10fb2404c87de0ed7d5ad27c30032f1350bea395f",
+    "source_text_fields": 209,
+    "translated_fields": 209,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/the-matcha-maya-content-plan-clusters.html",
+    "lang": "es",
+    "source_sha256": "7cfa4fea22f3847874df5900e3bf9db9e3803abc75a8e04a571244b0c804648d",
+    "source_text_fields": 212,
+    "translated_fields": 212,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "============================================================\n     MATCHA MAYA CONTENT PLAN &#183; Maya &#215; Luna interview\n     LIGHT theme. Scoped to #mplan. Entity-safe CSS content.\n     ChatGPT paste artifacts removed. Tables made responsive.\n  ",
+        "translation": "============================================================\n     MATCHA MAYA CONTENT PLAN &#183; Maya &#215; Luna interview\n     LIGHT theme. Scoped to #mplan. Entity-safe CSS content.\n     ChatGPT paste artifacts removed. Tables made responsive.\n  "
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/the-matcha-maya-content-plan-clusters.html",
+    "lang": "pt-br",
+    "source_sha256": "7cfa4fea22f3847874df5900e3bf9db9e3803abc75a8e04a571244b0c804648d",
+    "source_text_fields": 212,
+    "translated_fields": 212,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "============================================================\n     MATCHA MAYA CONTENT PLAN &#183; Maya &#215; Luna interview\n     LIGHT theme. Scoped to #mplan. Entity-safe CSS content.\n     ChatGPT paste artifacts removed. Tables made responsive.\n  ",
+        "translation": "============================================================\n     MATCHA MAYA CONTENT PLAN &#183; Maya &#215; Luna interview\n     LIGHT theme. Scoped to #mplan. Entity-safe CSS content.\n     ChatGPT paste artifacts removed. Tables made responsive.\n  "
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-mexico-starter-guide-mexico.html",
+    "lang": "es",
+    "source_sha256": "0d4229635ecacb15580e4231d188abdb1c106e7af817dd6a9ab969357cd62caa",
+    "source_text_fields": 63,
+    "translated_fields": 63,
+    "link_elements_preserved": 9,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-mexico-starter-guide-mexico.html",
+    "lang": "pt-br",
+    "source_sha256": "0d4229635ecacb15580e4231d188abdb1c106e7af817dd6a9ab969357cd62caa",
+    "source_text_fields": 63,
+    "translated_fields": 63,
+    "link_elements_preserved": 9,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  }
+]
