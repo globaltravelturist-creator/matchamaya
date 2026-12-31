@@ -1,0 +1,324 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/tech-hub-matcha-matcha-maya-explores.html",
+    "lang": "es",
+    "source_sha256": "22ff696b66e3e2bede38ea314c3342796c961e262717aced1d9a60007752235e",
+    "source_text_fields": 351,
+    "translated_fields": 351,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/tech-hub-matcha-matcha-maya-explores.html",
+    "lang": "pt-br",
+    "source_sha256": "22ff696b66e3e2bede38ea314c3342796c961e262717aced1d9a60007752235e",
+    "source_text_fields": 351,
+    "translated_fields": 351,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "— around sixteen thousand vehicles — ahead of any comparable city. A real, dated achievement",
+        "translation": "- cerca de 16 mil veículos - à frente de qualquer cidade comparável."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Shenzhen",
+        "translation": "Convidado fictício · Shenzhen"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Lin Mei is a fictional guest and the café is invented.",
+        "translation": "Lin Mei é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Lin Mei is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Lin Mei é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/sipping-matcha-in-shenyang-matcha-mayas.html",
+    "lang": "es",
+    "source_sha256": "0ed0f40a9ca0804f172de9d366fc30af47c9e5999c2210cb314a779ae50a9961",
+    "source_text_fields": 337,
+    "translated_fields": 337,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "17th century",
+        "translation": "Siglo XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "17th century",
+        "translation": "Siglo XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Siglo XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "Hui Muslim, Shenyang, late 18th century.",
+        "translation": "Hui Muslim, Shenyang, finales del siglo XVIII."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/sipping-matcha-in-shenyang-matcha-mayas.html",
+    "lang": "pt-br",
+    "source_sha256": "0ed0f40a9ca0804f172de9d366fc30af47c9e5999c2210cb314a779ae50a9961",
+    "source_text_fields": 337,
+    "translated_fields": 337,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "17th century",
+        "translation": "Século XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "17th century",
+        "translation": "Século XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Século XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "January well below freezing; July in the twenties.",
+        "translation": "Janeiro bem abaixo do congelamento; Julho nos anos 20."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Shenyang",
+        "translation": "Convidado fictício · Shenyang"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Wang Fang is a fictional guest and the café is invented.",
+        "translation": "Wang Fang é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Wang Fang is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Wang Fang é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-riyadh-finding-authentic.html",
+    "lang": "es",
+    "source_sha256": "c99ac5d46064fcb2497aff56b419bf8acc4e9f9d3a1eebec33feec75c5a7e3d3",
+    "source_text_fields": 349,
+    "translated_fields": 349,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-riyadh-finding-authentic.html",
+    "lang": "pt-br",
+    "source_sha256": "c99ac5d46064fcb2497aff56b419bf8acc4e9f9d3a1eebec33feec75c5a7e3d3",
+    "source_text_fields": 349,
+    "translated_fields": 349,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Riyadh",
+        "translation": "Convidado fictício · Riyadh"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Noura Al-Otaibi is a fictional guest and the café is invented.",
+        "translation": "Noura Al-Otaibi é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Noura Al-Otaibi is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Noura Al-Otaibi é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-interview-rio-de-janeiro.html",
+    "lang": "es",
+    "source_sha256": "de2fabea289f89f70edd7b2cac34ec4d32a6154087bfed6115387c6b39385c9d",
+    "source_text_fields": 279,
+    "translated_fields": 279,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It joins a country with a century of Japanese-Brazilian practice, a beach culture built on iced mate, and an Amazonian fruit trade. The full 1908 argument is in our",
+        "translation": "Se une a un país con un siglo de práctica japonesa-brasileña, una cultura de playa construida sobre mate helado y un comercio de frutas amazónicas."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-interview-rio-de-janeiro.html",
+    "lang": "pt-br",
+    "source_sha256": "de2fabea289f89f70edd7b2cac34ec4d32a6154087bfed6115387c6b39385c9d",
+    "source_text_fields": 279,
+    "translated_fields": 279,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It joins a country with a century of Japanese-Brazilian practice, a beach culture built on iced mate, and an Amazonian fruit trade. The full 1908 argument is in our",
+        "translation": "Junta-se a um país com um século de prática nipo-brasileira, uma cultura de praia construída em mate gelado, e um comércio de frutas amazônicas."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Ipanema",
+        "translation": "Convidado fictício · Ipanema"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Beatriz Oliveira is a fictional guest and her café is invented.",
+        "translation": "Beatriz Oliveira é uma convidada fictícia e seu café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Beatriz Oliveira is a fictional guest and her café is invented.",
+        "translation": "Beatriz Oliveira é uma convidada fictícia e seu café é inventado."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-qingdao-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "b5f0a9424f6a32fceff5a17864dc4e8306504de84e03dbc615d1314dd1d7e556",
+    "source_text_fields": 288,
+    "translated_fields": 288,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It commemorates the May Fourth Movement of 1919, triggered by the Versailles decision to transfer the former German concession in Qingdao to Japan rather than return it to China. The square is named for a protest about the disposition of this city.",
+        "translation": "Conmemora el Movimiento del 4 de mayo de 1919, desencadenado por la decisión de Versalles de transferir la antigua concesión alemana en Qingdao a Japón en lugar de devolverla a China. La plaza es nombrada para protestar por la disposición de esta ciu"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, nothing was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Laoshan tea and its transplant history, the German concession dates, the Versailles transfer and May Fourth Movement, Tsingtao’s 1903 found",
+        "translation": "No se realizó ninguna visita, nada fue probado, y ningún lugar es respaldado. No se afirma precio, hora de apertura o menú. Tsingtao de Laoshan y su historia del trasplante, las fechas de concesión alemanas, la transferencia de Versalles y el Movimie"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-qingdao-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "b5f0a9424f6a32fceff5a17864dc4e8306504de84e03dbc615d1314dd1d7e556",
+    "source_text_fields": 288,
+    "translated_fields": 288,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Rather than returning it to China. The news triggers the May Fourth Movement, beginning with mass protest in Beijing.",
+        "translation": "Em vez de devolvê-lo à China. As notícias desencadeiam o 4o de Maio, começando com protestos em massa em Pequim."
+      },
+      {
+        "kind": "number-review",
+        "source": "Because of what happened to Qingdao. Germany held the concession from 1898 to 1914. At Versailles the territory went to Japan rather than back to China, and the news triggered the May Fourth Movement. The square commemorates that protest.",
+        "translation": "Por causa do que aconteceu com Qingdao. Alemanha realizou a concessão de 1898 a 1914. Em Versalhes o território foi para o Japão em vez de voltar para a China, e as notícias desencadeou o 4o de maio. A praça comemora esse protesto."
+      },
+      {
+        "kind": "number-review",
+        "source": "Someone walks into a café near May Fourth Square with no recommendation. What do they ask?",
+        "translation": "Alguém entra num café perto de Maio 4a Praça sem recomendação."
+      },
+      {
+        "kind": "number-review",
+        "source": "Why is May Fourth Square called that?",
+        "translation": "Porque é que se chama assim o 4 de Maio?"
+      },
+      {
+        "kind": "number-review",
+        "source": "It commemorates the May Fourth Movement of 1919, triggered by the Versailles decision to transfer the former German concession in Qingdao to Japan rather than return it to China. The square is named for a protest about the disposition of this city.",
+        "translation": "Comemora o 4o Movimento de Maio de 1919, desencadeado pela decisão de Versalhes de transferir a antiga concessão alemã em Qingdao para o Japão, em vez de devolvê-la à China. A praça é nomeada para um protesto sobre a disposição desta cidade."
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, nothing was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Laoshan tea and its transplant history, the German concession dates, the Versailles transfer and May Fourth Movement, Tsingtao’s 1903 found",
+        "translation": "Nenhuma visita ocorreu, nada foi provado, e nenhum local é endossado. Nenhum preço, hora de abertura ou menu é afirmado. chá de Laoshan e sua história de transplante, as datas de concessão alemã, o transporte de Versalhes e 4 de maio Movimento, funda"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Chen Jing is a fictional guest and the café is invented for storytelling.",
+        "translation": "Chen Jing é um convidado fictício e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Chen Jing is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Chen Jing é um convidado fictício; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
