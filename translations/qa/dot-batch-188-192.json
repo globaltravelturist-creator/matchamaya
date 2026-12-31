@@ -1,0 +1,412 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brazilian-matcha-dessert.html",
+    "lang": "es",
+    "source_sha256": "c074fbd99f3fa00a7a513f73cbbfb8585e317cc442a7150941971d84c5f5a425",
+    "source_text_fields": 248,
+    "translated_fields": 248,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "No, and it doesn't claim to be. Brigadeiro is a documented Brazilian sweet, commonly traced to the 1940s campaign of Brigadier Eduardo Gomes. A matcha brigadeiro is a new creation using a Japanese ingredient on a Brazilian base. Calling it that plain",
+        "translation": "No, y no dice serlo. Brigadeiro es un dulce brasileño documentado, comúnmente trazado a la campaña del Brigadier Eduardo Gomes de los años cuarenta. Un matcha brigadeiro es una nueva creación usando un ingrediente japonés en una base brasileña. Llamá"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "brigadeiro's 1940s origin and its place in Brazilian celebration culture; cupuaçu's genus relationship to cacao; the 1908 start of Japanese migration to Brazil; the pairing logic; and the grade, colour and heat behaviour of matcha in desserts. Those ",
+        "translation": "Brigadeiro de 1940 y su lugar en la cultura de la celebración brasileña; la relación género de Cupuaçu con el cacao; el comienzo de la migración japonesa de 1908 a Brasil; la lógica de emparejamiento; y el comportamiento de grado, color y calor de ma"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brazilian-matcha-dessert.html",
+    "lang": "pt-br",
+    "source_sha256": "c074fbd99f3fa00a7a513f73cbbfb8585e317cc442a7150941971d84c5f5a425",
+    "source_text_fields": 248,
+    "translated_fields": 248,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "A fictional pastry studio near Liberdade, a tray of green brigadeiros rolled in toasted sesame, and the honest question underneath: what happens when Japanese bitterness meets Brazilian sweetness? The characters are invented. The pairing logic isn't.",
+        "translation": "Um estúdio de pastelaria fictício perto da Liberdade, uma bandeja de brigadeiros verdes enrolada em gergelim torrado, e a pergunta honesta por baixo: o que acontece quando a amargura japonesa encontra a doçura brasileira? Os personagens são inventado"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional pastry creator",
+        "translation": "Criador de pastelaria fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Luiza · fictional",
+        "translation": "Luiza · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "A fictional character's background, not a real family's history.",
+        "translation": "Uma história fictícia, não uma história familiar."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sao-paulo-brazils-japanese.html",
+    "lang": "es",
+    "source_sha256": "ea2e68802d7c9b28a6eb5189d6df513b6310fdee0269d88ad5d8144f971b67ad",
+    "source_text_fields": 249,
+    "translated_fields": 249,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It held the height record until the Martinelli Building overtook it at the end of the 1920s. Then the city kept going — and going.",
+        "translation": "Mantuvo el récord de altura hasta que el edificio Martinelli lo superó al final de los años veinte. Luego la ciudad siguió - y se fue."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional tea-counter owner",
+        "translation": "propietario de la venta de té"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sao-paulo-brazils-japanese.html",
+    "lang": "pt-br",
+    "source_sha256": "ea2e68802d7c9b28a6eb5189d6df513b6310fdee0269d88ad5d8144f971b67ad",
+    "source_text_fields": 249,
+    "translated_fields": 249,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "A fictional tea counter in São Paulo's historic centre, looking across at the Sampaio Moreira Building — the city's first skyscraper. Japanese tea, warm pão de queijo, and a century of concrete in the window. 🍵🏢",
+        "translation": "Um contador de chá fictício no centro histórico de São Paulo, olhando para o Edifício Sampaio Moreira - o primeiro arranha-céu da cidade. Chá japonês, pão de queijo quente e um século de concreto na janela."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional tea-counter owner",
+        "translation": "Proprietário fictício do balcão de chá"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "The historic core — Sampaio Moreira, the Viaduto do Chá, the valley. A tea counter here is fictional, but the walk isn't. Go on a weekday; the centre empties at night.",
+        "translation": "O núcleo histórico - Sampaio Moreira, o Viaduto do Chá, o vale. Um balcão de chá aqui é fictício, mas o passeio não é. Vá em um dia de semana; o centro esvazia à noite."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Marina · fictional",
+        "translation": "Marina · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Yes. It stands on Rua Líbero Badaró in São Paulo's historic centre, completed 1924, designed by Cristiano Stockler das Neves and Samuel das Neves, and widely cited as the city's first skyscraper. The tea counter with a view of it is fictional.",
+        "translation": "Sim. Fica na Rua Líbero Badaró, no centro histórico de São Paulo, concluído em 1924, desenhado por Cristiano Stockler das Neves e Samuel das Neves, e amplamente citado como o primeiro arranha-céus da cidade. O balcão de chá com vista para isso é fict"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "The pairing logic is sound: salt and fat against bitterness and umami, the same job a wagashi does. It isn't traditional Japanese practice, and the specific counter serving it in this story is fictional.",
+        "translation": "A lógica de emparelhamento é sólida: sal e gordura contra amargura e umami, o mesmo trabalho que um wagashi faz. Não é prática tradicional japonesa, e o contador específico que serve nesta história é fictício."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
+    "lang": "es",
+    "source_sha256": "bc1e4609eba887ab9bb9e88ef9d251ff17ea7fcf913b534558c70b7d2b226748",
+    "source_text_fields": 195,
+    "translated_fields": 195,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
+    "lang": "pt-br",
+    "source_sha256": "bc1e4609eba887ab9bb9e88ef9d251ff17ea7fcf913b534558c70b7d2b226748",
+    "source_text_fields": 195,
+    "translated_fields": 195,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional character · Midori House",
+        "translation": "Carácter fictício · Midori House"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Matcha Maya is an AI persona. She has not been to Dubai, and the closing scene is written, not remembered.",
+        "translation": "Matcha Maya Ela não esteve em Dubai, e a cena de encerramento está escrita, não lembrada."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Aiko · fictional",
+        "translation": "Aiko · fictício"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-dubai-matcha-girl.html",
+    "lang": "es",
+    "source_sha256": "2d87bc47aaedb03731bde78e818b01cb8f32865bda77f08b6f2a8b8f8e5fd51c",
+    "source_text_fields": 204,
+    "translated_fields": 204,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": ". Both are visual destinations. Dubai is built for scale; Bali is built for slowing down. Neither is more authentic — they're different answers to what a café is for.",
+        "translation": ". Ambos son destinos visuales. Dubái se construye para escala; Bali se construye para frenar. Tampoco es más auténtico - son diferentes respuestas a lo que es una cafetería."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-dubai-matcha-girl.html",
+    "lang": "pt-br",
+    "source_sha256": "2d87bc47aaedb03731bde78e818b01cb8f32865bda77f08b6f2a8b8f8e5fd51c",
+    "source_text_fields": 204,
+    "translated_fields": 204,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "⚠️ Two venues need verifying",
+        "translation": "2 locais precisam de ser verificados"
+      },
+      {
+        "kind": "number-review",
+        "source": "The mistake in Dubai isn't picking the wrong café. It's scheduling an outdoor walk at 2pm. Build the day around temperature, not around the list.",
+        "translation": "O erro no Dubai não é escolher o café errado. Está a agendar uma caminhada ao ar livre às 14h. Construa o dia em torno da temperatura, não em torno da lista."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-with-samara-european-bali.html",
+    "lang": "es",
+    "source_sha256": "35fcc30e1e011a73f739b48f006461391da3e18d749de5f3ffbfa179345897f1",
+    "source_text_fields": 231,
+    "translated_fields": 231,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Several factors: (1) Quality matcha is expensive to produce—shade-growing, hand-picking, stone-grinding are labor-intensive. (2) It's imported from Japan, adding shipping costs. (3) The yield is lower—matcha uses the whole leaf, but production volume",
+        "translation": "Varios factores: (1) Calidad matcha es costoso de producir - el crecimiento de la sombra, el agarre de mano, la colocación de piedra son intensivos de mano. (2) Se importa de Japón, añadiendo costos de envío. (3) El rendimiento es menor - matcha util"
+      },
+      {
+        "kind": "number-review",
+        "source": "For most people, yes. Matcha contains caffeine (about 70mg per serving, similar to coffee), so consider your total daily caffeine intake. The L-theanine moderates caffeine's effects, making it gentler than coffee for many people. However, if you're p",
+        "translation": "Para la mayoría de las personas, sí. Matcha contiene cafeína (aproximadamente 70 mg por por porción, similar al café), así que considera su consumo diario de cafeína. La teanina L modera los efectos de la cafeína, haciéndolo más suave que el café par"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-with-samara-european-bali.html",
+    "lang": "pt-br",
+    "source_sha256": "35fcc30e1e011a73f739b48f006461391da3e18d749de5f3ffbfa179345897f1",
+    "source_text_fields": 231,
+    "translated_fields": 231,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
