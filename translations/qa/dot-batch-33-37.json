@@ -1,0 +1,253 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-finland-saunas-northern.html",
+    "lang": "es",
+    "source_sha256": "e360432219f20825a673fd071453a5600f2672edcb1b90369978143efb0bab6a",
+    "source_text_fields": 102,
+    "translated_fields": 102,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-finland-saunas-northern.html",
+    "lang": "pt-br",
+    "source_sha256": "e360432219f20825a673fd071453a5600f2672edcb1b90369978143efb0bab6a",
+    "source_text_fields": 102,
+    "translated_fields": 102,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sweden-nordic-design-fika-my.html",
+    "lang": "es",
+    "source_sha256": "f2f3350ecd4ef80cd403b0ee7993e339d8ceeac786c6f8e85dfded6595c95efc",
+    "source_text_fields": 92,
+    "translated_fields": 92,
+    "link_elements_preserved": 17,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sweden-nordic-design-fika-my.html",
+    "lang": "pt-br",
+    "source_sha256": "f2f3350ecd4ef80cd403b0ee7993e339d8ceeac786c6f8e85dfded6595c95efc",
+    "source_text_fields": 92,
+    "translated_fields": 92,
+    "link_elements_preserved": 17,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-romania-transylvanian-charm.html",
+    "lang": "es",
+    "source_sha256": "df675a340682af510a9d8e4281b51a69449d60a4565ac66ccc8d5b3e3ab24512",
+    "source_text_fields": 93,
+    "translated_fields": 93,
+    "link_elements_preserved": 17,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-romania-transylvanian-charm.html",
+    "lang": "pt-br",
+    "source_sha256": "df675a340682af510a9d8e4281b51a69449d60a4565ac66ccc8d5b3e3ab24512",
+    "source_text_fields": 93,
+    "translated_fields": 93,
+    "link_elements_preserved": 17,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-belgium-chocolate-waffles-and.html",
+    "lang": "es",
+    "source_sha256": "b5c7773d41d127f5453a902d06c1d960fa4511f2aba290c1dde0895b21037b74",
+    "source_text_fields": 96,
+    "translated_fields": 96,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The destination pick: a zen-inspired ceremonial matcha studio named after the 9th-century Japanese monk Kūkai, sourcing tea directly from Japanese producers, on a converted warehouse square near the MAS museum. Ceremonial preparation, calm room, clos",
+        "translation": "La selección de destino: un estudio de matcha ceremonial de inspiración zen llamado después del monje japonés Kūkai del siglo IX, que abastece té directamente de los productores japoneses, en una plaza de almacén convertido cerca del museo MAS. Prepa"
+      },
+      {
+        "kind": "number-review",
+        "source": "On Hoogstraat, one of Antwerp’s oldest streets running from the cathedral to the Scheldt, with a 4.9 rating across hundreds of reviews and weekend hours until 8pm, rare in a city of early-closing cafés. The highest-rated everyday matcha in the curren",
+        "translation": "En Hoogstraat, una de las calles más antiguas de Amberes que corren desde la catedral hasta el Scheldt, con una puntuación de 4.9 entre cientos de opiniones y horas de fin de semana hasta las 20h, rara en una ciudad de cafeterías de cierre temprano. "
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-belgium-chocolate-waffles-and.html",
+    "lang": "pt-br",
+    "source_sha256": "b5c7773d41d127f5453a902d06c1d960fa4511f2aba290c1dde0895b21037b74",
+    "source_text_fields": 96,
+    "translated_fields": 96,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The destination pick: a zen-inspired ceremonial matcha studio named after the 9th-century Japanese monk Kūkai, sourcing tea directly from Japanese producers, on a converted warehouse square near the MAS museum. Ceremonial preparation, calm room, clos",
+        "translation": "A escolha de destino: um estúdio cerimonial zen-inspirado matcha nomeado em homenagem ao monge japonês do século IX Kūkai, fornecimento de chá diretamente de produtores japoneses, em uma praça de armazém convertido perto do museu MAS. Preparação ceri"
+      },
+      {
+        "kind": "number-review",
+        "source": "On Hoogstraat, one of Antwerp’s oldest streets running from the cathedral to the Scheldt, with a 4.9 rating across hundreds of reviews and weekend hours until 8pm, rare in a city of early-closing cafés. The highest-rated everyday matcha in the curren",
+        "translation": "Em Hoogstraat, uma das ruas mais antigas de Antuérpia que vai da catedral ao Scheldt, com uma classificação de 4.9 em centenas de comentários e horas de fim de semana até às 20h00, raras em uma cidade de cafés que fecham cedo."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-netherlands-canals.html",
+    "lang": "es",
+    "source_sha256": "41ed1739506063a0dbf541b58c3a044d8ae96a255371dacd1cb56ada484c6077",
+    "source_text_fields": 320,
+    "translated_fields": 320,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ". De Pijp is a 19th-century district",
+        "translation": "De Pijp es un distrito del siglo XIX"
+      },
+      {
+        "kind": "number-review",
+        "source": "the 17th-century canal ring. The gabled-houses-over-water image is the",
+        "translation": "el anillo del canal del siglo XVII. La imagen de las casas gabled sobre el agua es la"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring — Herengracht, Keizersgracht, Prinsengracht. UNESCO-listed. The gabled houses in every photo",
+        "translation": "Anillo del Canal del siglo XVII - Herengracht, Keizersgracht, Prinsengracht. Alistado por la UNESCO."
+      },
+      {
+        "kind": "number-review",
+        "source": "19th-century district, the Albert Cuyp market, dense independent cafés. Not the canal-ring postcard",
+        "translation": "Distrito del siglo XIX, el mercado Albert Cuyp, cafés independientes densos."
+      },
+      {
+        "kind": "number-review",
+        "source": "twenty-eight working internal links recovered across seven posts, and one wrong-continent button corrected.",
+        "translation": "28 enlaces internos de trabajo recuperados en siete puestos, y un botón de contacto incorrecto corregido."
+      },
+      {
+        "kind": "number-review",
+        "source": "the VOC's first commercial tea import around 1610; Dutch tea traditionally served in a glass; the Netherlands among the highest per-capita coffee drinkers; gezelligheid as a convivial rather than solitary concept; the stroopwafel's Gouda origin and r",
+        "translation": "la primera importación de té comercial de la VOC alrededor de 1610; el té holandés tradicionalmente servido en un vaso; los Países Bajos entre los bebedores de café más altos per cápita; gezelligheid como un concepto convivial en lugar de solitario; "
+      },
+      {
+        "kind": "number-review",
+        "source": "Not the postcard one. De Pijp is a 19th-century district outside the 17th-century canal ring, with the Boerenwetering at its edge and the Albert Cuyp market in its middle. The gabled-houses-over-water image is the Grachtengordel — Herengracht, Keizer",
+        "translation": "De Pijp es un distrito del siglo XIX fuera del anillo del canal del siglo XVII, con el Boerenwetering en su borde y el mercado de Albert Cuyp en su centro. La imagen de las casas gabled-over-water es el Grachtengordel - Herengracht, Keizersgracht, Pr"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Not a café pairing. A breakfast institution. Leave it alone",
+        "translation": "Una institución de desayuno, déjalo en paz."
+      },
+      {
+        "kind": "negation-review",
+        "source": "19th-century district, the Albert Cuyp market, dense independent cafés. Not the canal-ring postcard",
+        "translation": "Distrito del siglo XIX, el mercado Albert Cuyp, cafés independientes densos."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Not the postcard one. De Pijp is a 19th-century district outside the 17th-century canal ring, with the Boerenwetering at its edge and the Albert Cuyp market in its middle. The gabled-houses-over-water image is the Grachtengordel — Herengracht, Keizer",
+        "translation": "De Pijp es un distrito del siglo XIX fuera del anillo del canal del siglo XVII, con el Boerenwetering en su borde y el mercado de Albert Cuyp en su centro. La imagen de las casas gabled-over-water es el Grachtengordel - Herengracht, Keizersgracht, Pr"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-netherlands-canals.html",
+    "lang": "pt-br",
+    "source_sha256": "41ed1739506063a0dbf541b58c3a044d8ae96a255371dacd1cb56ada484c6077",
+    "source_text_fields": 320,
+    "translated_fields": 320,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ". De Pijp is a 19th-century district",
+        "translation": "De Pijp é um distrito do século XIX."
+      },
+      {
+        "kind": "number-review",
+        "source": "the 17th-century canal ring. The gabled-houses-over-water image is the",
+        "translation": "o anel do canal do século XVII. A imagem das casas-over-water é o"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring — Herengracht, Keizersgracht, Prinsengracht. UNESCO-listed. The gabled houses in every photo",
+        "translation": "O anel de canal do século XVII - Herengracht, Keizersgracht, Prinsengracht. Listados pela UNESCO."
+      },
+      {
+        "kind": "number-review",
+        "source": "19th-century district, the Albert Cuyp market, dense independent cafés. Not the canal-ring postcard",
+        "translation": "O bairro do século XIX, o mercado Albert Cuyp, cafés independentes densos."
+      },
+      {
+        "kind": "number-review",
+        "source": "the VOC's first commercial tea import around 1610; Dutch tea traditionally served in a glass; the Netherlands among the highest per-capita coffee drinkers; gezelligheid as a convivial rather than solitary concept; the stroopwafel's Gouda origin and r",
+        "translation": "A primeira importação comercial de chá do COV em torno de 1610; chá holandês tradicionalmente servido em um copo; os Países Baixos entre os mais altos bebedores de café per capita; gezelligheid como um conceito de convívio em vez de solitário; a orig"
+      },
+      {
+        "kind": "number-review",
+        "source": "Not the postcard one. De Pijp is a 19th-century district outside the 17th-century canal ring, with the Boerenwetering at its edge and the Albert Cuyp market in its middle. The gabled-houses-over-water image is the Grachtengordel — Herengracht, Keizer",
+        "translation": "Não o cartão postal. De Pijp é um distrito do século 19 fora do anel do canal do século XVII, com o Boerenwetering em sua borda e o mercado Albert Cuyp em seu meio. A imagem gabled-houses-over-water é o Grachtengordel - Herengracht, Keizersgracht, Pr"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "19th-century district, the Albert Cuyp market, dense independent cafés. Not the canal-ring postcard",
+        "translation": "O bairro do século XIX, o mercado Albert Cuyp, cafés independentes densos."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
