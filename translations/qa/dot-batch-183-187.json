@@ -1,0 +1,411 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nairobi-tea-educator-on.html",
+    "lang": "es",
+    "source_sha256": "58a3e66836b2eeb0293065f452a13c52fef251465d07b9d84287b3460bc04742",
+    "source_text_fields": 93,
+    "translated_fields": 93,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nairobi-tea-educator-on.html",
+    "lang": "pt-br",
+    "source_sha256": "58a3e66836b2eeb0293065f452a13c52fef251465d07b9d84287b3460bc04742",
+    "source_text_fields": 93,
+    "translated_fields": 93,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Wanjiku “Wanj” Njoroge, fictional Nairobi tea educator and founder of Leaf & Bowl Studio.",
+        "translation": "Wanjiku \"Wanj\" Njoroge, educador de chá fictício de Nairobi e fundador do Leaf & Bowl Studio."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder.html",
+    "lang": "es",
+    "source_sha256": "8d22ca98884751d0ee409637ced253d9a2eb1e2e1fd56bba3ec70d7881922be4",
+    "source_text_fields": 92,
+    "translated_fields": 92,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Not at all. New York can be loud, but people still appreciate good ingredients. The plain drink tells you whether you like the tea. After that, have the strawberry drink, the black-sesame pastry or whatever makes you happy.",
+        "translation": "Nueva York puede ser fuerte, pero la gente todavía aprecia buenos ingredientes. La bebida de la llanura te dice si te gusta el té. Después de eso, toma la bebida de fresa, la pastelería de los negros o lo que te hace feliz."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder.html",
+    "lang": "pt-br",
+    "source_sha256": "8d22ca98884751d0ee409637ced253d9a2eb1e2e1fd56bba3ec70d7881922be4",
+    "source_text_fields": 92,
+    "translated_fields": 92,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Elena Park, fictional founder of Still Green, a New York matcha brand and café.",
+        "translation": "Elena Park, fundadora fictícia de Still Green, uma marca de fósforos e café de Nova Iorque."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Not at all. New York can be loud, but people still appreciate good ingredients. The plain drink tells you whether you like the tea. After that, have the strawberry drink, the black-sesame pastry or whatever makes you happy.",
+        "translation": "De forma alguma. Nova Iorque pode ser alta, mas as pessoas ainda apreciam bons ingredientes. A bebida simples diz-lhe se você gosta do chá. Depois disso, tomar a bebida de morango, o pastel preto-sesme ou o que quer que te faça feliz."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-melbourne-matcha-cafe-founder.html",
+    "lang": "es",
+    "source_sha256": "7a372cc7b44b522f4400343c26280b69f6dd15b7820ac3046055b694ec5e029a",
+    "source_text_fields": 284,
+    "translated_fields": 284,
+    "link_elements_preserved": 32,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Closer than people think. With coffee you think about beans, grind, water, milk, temperature. With matcha you think about powder, sift, water, whisking, sweetness. The language changes. The care doesn't.",
+        "translation": "Más cerca de lo que la gente piensa. Con café se piensa en frijoles, molienda, agua, leche, temperatura. Con matcha se piensa en polvo, sift, agua, silbido, dulzura. El lenguaje cambia."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Melbourne's laneway café culture and specialty-coffee reputation; its tram network being among the world's largest; its genuinely variable weather; the espresso and matcha variable structures and the shared milk-texturing skill; and the pairing logic",
+        "translation": "La cultura de la cafetería de Melbourne y la reputación de la especialidad-coffee; su red de tranvías está entre los más grandes del mundo; su clima realmente variable; el espresso y las estructuras variables matcha y la habilidad compartida de la le"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-melbourne-matcha-cafe-founder.html",
+    "lang": "pt-br",
+    "source_sha256": "7a372cc7b44b522f4400343c26280b69f6dd15b7820ac3046055b694ec5e029a",
+    "source_text_fields": 284,
+    "translated_fields": 284,
+    "link_elements_preserved": 32,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional café founder",
+        "translation": "Fundador de café fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "negation-review",
+        "source": "— that's the companion, not a duplicate. The country sits under our",
+        "translation": "O país está sob a nossa alçada."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      },
+      {
+        "kind": "negation-review",
+        "source": "Melbourne's laneway café culture and specialty-coffee reputation; its tram network being among the world's largest; its genuinely variable weather; the espresso and matcha variable structures and the shared milk-texturing skill; and the pairing logic",
+        "translation": "A cultura do café de Melbourne e a reputação do café especial; sua rede de bondes entre as maiores do mundo; seu clima verdadeiramente variável; as estruturas variáveis de café expresso e fósforo e a habilidade compartilhada de texturização do leite;"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Sophie · fictional",
+        "translation": "Sophie · fictícia"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-wellness-cafe.html",
+    "lang": "es",
+    "source_sha256": "e4257135b2bec021377d4be48d9a2205064070af67d259ae65fdee877cf538c2",
+    "source_text_fields": 276,
+    "translated_fields": 276,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "The mistake is thinking you must choose. Matcha before a long day, rooibos after it's finished. They're not competitors.",
+        "translation": "El error es pensar que debes elegir. Matcha antes de un largo día, rooibos después de que haya terminado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Not a second sweet drink. Two sugars and the tea disappears.",
+        "translation": "Dos azúcares y el té desaparecen."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Oxidation after harvest. Unoxidised \"green rooibos\" also exists and tastes grassier. Neither is related to matcha's green, which comes from chlorophyll boosted by shading the tea plant before harvest.",
+        "translation": "Oxidación después de la cosecha. Unoxidised \"green rooibos\" también existe y sabe más pasto. Tampoco está relacionado con el verde de matcha, que viene de clorofila impulsado por el cultivo en sombra de la planta de té antes de la cosecha."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-wellness-cafe.html",
+    "lang": "pt-br",
+    "source_sha256": "e4257135b2bec021377d4be48d9a2205064070af67d259ae65fdee877cf538c2",
+    "source_text_fields": 276,
+    "translated_fields": 276,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Cape Town already has its own green drink — and it has no caffeine. That single fact turns a poetic pairing into practical advice. A fictional wellness café, the real botany, and a method for travelling slower. 🍵🌿",
+        "translation": "Cidade do Cabo já tem sua própria bebida verde - e não tem cafeína. Esse único fato transforma um par poético em conselhos práticos. Um café de bem-estar fictício, a botânica real, e um método para viajar mais lento."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional café founder",
+        "translation": "Fundador de café fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "negation-review",
+        "source": "— that's the companion piece, not a duplicate. The region sits under our",
+        "translation": "A região fica debaixo da nossa área."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi · fictional",
+        "translation": "Naledi · fictício"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-mexico-city-cafes-and.html",
+    "lang": "es",
+    "source_sha256": "907044f8559dbbcde63e92a8e74c9941a9c9882fd39c42bfc131fec8fbe8f2fe",
+    "source_text_fields": 257,
+    "translated_fields": 257,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "the neighbourhoods and their character; the altitude and boiling-point relationship; the Spanish phrases; concha's shell-pattern naming; the pairing logic behind each dessert; and that Mexico is cacao's origin region. Those hold whether or not Valeri",
+        "translation": "los barrios y su carácter; la relación de altitud y punto de ebullición; las frases españolas; el nombre de concha de concha; la lógica de emparejamiento detrás de cada postre; y que México es la región de origen de cacao."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-mexico-city-cafes-and.html",
+    "lang": "pt-br",
+    "source_sha256": "907044f8559dbbcde63e92a8e74c9941a9c9882fd39c42bfc131fec8fbe8f2fe",
+    "source_text_fields": 257,
+    "translated_fields": 257,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "A city that doesn't copy flavours — it argues with them. A fictional pastry chef, five fusion desserts that actually make sense, and the altitude fact that changes how you whisk. The characters are invented. The physics isn't. 🍵🥖",
+        "translation": "Uma cidade que não copia sabores - argumenta com eles. Um chef de pastelaria fictício, cinco sobremesas de fusão que realmente fazem sentido, e o fato de altitude que muda como você bate. Os personagens são inventados. A física não é."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional pastry chef",
+        "translation": "Chefe de pastelaria fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "negation-review",
+        "source": "Always. Ceremonial for drinking plain, culinary for anything with milk and sugar. Boiling-point trivia doesn't rescue the wrong powder. See",
+        "translation": "Sempre. Cerimonial para beber simples, culinária para qualquer coisa com leite e açúcar."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valeria · fictional",
+        "translation": "Valeria · fictícia"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
