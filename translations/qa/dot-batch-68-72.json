@@ -1,0 +1,170 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-brazil-matcha-mayas.html",
+    "lang": "es",
+    "source_sha256": "b1cbb7a08bdeb16ca7fc2465c0978b3efd2dd82eef10642c9caa11b879554a5c",
+    "source_text_fields": 830,
+    "translated_fields": 830,
+    "link_elements_preserved": 60,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-brazil-matcha-mayas.html",
+    "lang": "pt-br",
+    "source_sha256": "b1cbb7a08bdeb16ca7fc2465c0978b3efd2dd82eef10642c9caa11b879554a5c",
+    "source_text_fields": 830,
+    "translated_fields": 830,
+    "link_elements_preserved": 60,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Piauí is home to the Serra da Capivara National Park, a UNESCO World Heritage site with over 30,000 prehistoric rock paintings, some dating back over 25,000 years.",
+        "translation": "O Piauí abriga o Parque Nacional da Serra da Capivara, Patrimônio Mundial da UNESCO, com mais de 30.000 pinturas rupestres pré-históricas, algumas que remontam a mais de 25 mil anos."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-chile-matcha-mayas.html",
+    "lang": "es",
+    "source_sha256": "ddef6e2eab85e7d923e9332bb41be61652dd6d65341280b2ab95a764dd1d9ad1",
+    "source_text_fields": 450,
+    "translated_fields": 450,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-chile-matcha-mayas.html",
+    "lang": "pt-br",
+    "source_sha256": "ddef6e2eab85e7d923e9332bb41be61652dd6d65341280b2ab95a764dd1d9ad1",
+    "source_text_fields": 450,
+    "translated_fields": 450,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-argentina-matcha-mayas.html",
+    "lang": "es",
+    "source_sha256": "2d7991c443faea1342175b4cda5f554c411827ddf4998da5935095550978d0ec",
+    "source_text_fields": 647,
+    "translated_fields": 647,
+    "link_elements_preserved": 49,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-argentina-matcha-mayas.html",
+    "lang": "pt-br",
+    "source_sha256": "2d7991c443faea1342175b4cda5f554c411827ddf4998da5935095550978d0ec",
+    "source_text_fields": 647,
+    "translated_fields": 647,
+    "link_elements_preserved": 49,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-peru-matcha-mayas.html",
+    "lang": "es",
+    "source_sha256": "9e0cbf6779002cec2ba62b6f31450858375e940817385273e1c97ecc5c28915f",
+    "source_text_fields": 647,
+    "translated_fields": 647,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-peru-matcha-mayas.html",
+    "lang": "pt-br",
+    "source_sha256": "9e0cbf6779002cec2ba62b6f31450858375e940817385273e1c97ecc5c28915f",
+    "source_text_fields": 647,
+    "translated_fields": 647,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-start-in-caribbean-region.html",
+    "lang": "es",
+    "source_sha256": "00ae3baf4fc299f37dabb50427590d874a5a026121852a277c0b1fc828d294d5",
+    "source_text_fields": 444,
+    "translated_fields": 444,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-start-in-caribbean-region.html",
+    "lang": "pt-br",
+    "source_sha256": "00ae3baf4fc299f37dabb50427590d874a5a026121852a277c0b1fc828d294d5",
+    "source_text_fields": 444,
+    "translated_fields": 444,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "thirty-two individual \"hosts\" with Instagram handles",
+        "translation": "32 \"hosts\" individuais com alças do Instagram"
+      },
+      {
+        "kind": "number-review",
+        "source": "Maya, thirty-two departments is a lot of ground. Did anybody visit them?",
+        "translation": "Maya, 32 departamentos é muito terreno."
+      },
+      {
+        "kind": "number-review",
+        "source": "Were the thirty-two local hosts real people?",
+        "translation": "Os 32 anfitriões locais eram pessoas reais?"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "*Bogotá is a separate Capital District, not part of Cundinamarca. Museo del Oro holds a major pre-Hispanic gold collection.",
+        "translation": "O Museu del Oro possui uma importante coleção de ouro pré-hispânico."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
