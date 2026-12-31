@@ -1,0 +1,328 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "98d147188091f69ef4535dbce0793a59cacc9e82031505f52e396b4524420839",
+    "source_text_fields": 588,
+    "translated_fields": 588,
+    "link_elements_preserved": 57,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "District Six",
+        "translation": "Distrito 6"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "98d147188091f69ef4535dbce0793a59cacc9e82031505f52e396b4524420839",
+    "source_text_fields": 588,
+    "translated_fields": 588,
+    "link_elements_preserved": 57,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "over twenty-five kilometres away",
+        "translation": "a mais de 25 quilómetros de distância"
+      },
+      {
+        "kind": "number-review",
+        "source": "Cape Malay cuisine descends from enslaved people and political prisoners brought from Indonesia, India, Madagascar and East Africa by the VOC. Robben Island was inscribed on the World Heritage List in 1999 on cultural criteria; Mandela spent 18 of hi",
+        "translation": "A culinária do Cabo Malaio descende de pessoas escravizadas e presos políticos trazidos da Indonésia, Índia, Madagascar e África Oriental pelo COV. A Ilha Robben foi inscrita na Lista de Patrimônio Mundial em 1999 com critérios culturais; Mandela pas"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi Jacobs is a fictional guest and the café is invented.",
+        "translation": "Naledi Jacobs é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Naledi Jacobs is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Naledi Jacobs é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-beijing-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "d58f526a907953de1a39274d18dbc74d4335d84956a4e9a0d3b74003f7e24331",
+    "source_text_fields": 359,
+    "translated_fields": 359,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "five reel hook formulas",
+        "translation": "5 fórmulas de gancho de carrete"
+      },
+      {
+        "kind": "number-review",
+        "source": "Shading · the checkable five",
+        "translation": "crecer en la sombra · la facturación 5"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-beijing-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "d58f526a907953de1a39274d18dbc74d4335d84956a4e9a0d3b74003f7e24331",
+    "source_text_fields": 359,
+    "translated_fields": 359,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "CLAUSE 6.0",
+        "translation": "CLÁUSULA 6. 0"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Unconfirmed sourcing, a fictional guest, one visit — say so.",
+        "translation": "Não confirmado, um convidado fictício, uma visita - dizei-o."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-manila-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "97acf59e2ba87110b664963259e1bade63431dfc070d87c8518d1773bcd84a38",
+    "source_text_fields": 658,
+    "translated_fields": 658,
+    "link_elements_preserved": 52,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Metro Manila is sixteen cities plus one municipality, Pateros",
+        "translation": "Metro Manila es 16 ciudades más un municipio, Pateros"
+      },
+      {
+        "kind": "number-review",
+        "source": "Filipino food historians trace it to prewar Japanese mongo-ya shops selling sweetened beans over crushed ice, descended from mitsumame and kakigori. Filipino cooks indigenised it with evaporated milk, ube, flan, beans and jellies, and one noted diffe",
+        "translation": "Los historiadores de alimentos filipinos lo rastrean para prewar tiendas japonesas mongo-ya que venden frijoles endulzados sobre hielo triturado, descendieron de mitsumamo y kakigori. Los cocineros filipinos lo indigenizaron con leche evaporada, ube,"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-manila-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "97acf59e2ba87110b664963259e1bade63431dfc070d87c8518d1773bcd84a38",
+    "source_text_fields": 658,
+    "translated_fields": 658,
+    "link_elements_preserved": 52,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · community café founder in Poblacion, Makati",
+        "translation": "- convidado fictício · fundador de café comunitário em Poblacion, Makati"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ari Santos is a fictional guest and the café is invented.",
+        "translation": "Ari Santos é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "on UNESCO's TENTATIVE list, submitted 7 February 2024. It is not inscribed on the World Heritage List",
+        "translation": "na lista da UNESCO TENTATIVA, apresentada em 7 de fevereiro de 2024."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ari Santos is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Ari Santos é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-ho-chi-minh-city.html",
+    "lang": "es",
+    "source_sha256": "a90909a2c3ea92ae6b73e2bb2e28f938fd15a091a0fbde74a223efdd015e40a4",
+    "source_text_fields": 496,
+    "translated_fields": 496,
+    "link_elements_preserved": 44,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Cocoa — 2nd largest producer",
+        "translation": "Cocoa - Segundo productor más grande"
+      },
+      {
+        "kind": "number-review",
+        "source": "District names survive as place names, not administrative units. Saigon–Gia Định was renamed Ho Chi Minh City by the National Assembly on 2 July 1976; Sài Gòn remains in daily use. Vietnam is the world's second-largest coffee producer and leading rob",
+        "translation": "Los nombres de distrito sobreviven como nombres de lugares, no unidades administrativas. Saigon-Gia Đ.105/nh fue renombrado Ciudad Ho Chi Minh por la Asamblea Nacional el 2 de julio de 1976; Sài Gòn permanece en uso diario. Vietnam es el segundo prod"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "[[61]]. Two names outliving their official status. Neither is wrong; they do different jobs. The formal name is for documents, the old name is for people.",
+        "translation": "[[61]]. Dos nombres superando su estatus oficial. Tampoco está mal; hacen diferentes trabajos. El nombre formal es para documentos, el nombre antiguo es para la gente."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-ho-chi-minh-city.html",
+    "lang": "pt-br",
+    "source_sha256": "a90909a2c3ea92ae6b73e2bb2e28f938fd15a091a0fbde74a223efdd015e40a4",
+    "source_text_fields": 496,
+    "translated_fields": 496,
+    "link_elements_preserved": 44,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "[[42]]. Japan built this city's first metro.",
+        "translation": "O Japão construiu o primeiro metro desta cidade."
+      },
+      {
+        "kind": "number-review",
+        "source": "Line 1 runs east from Bến Thành, and Tan Son Nhat is northwest. Do not plan an airport transfer around it. The Japanese end of the whisk story is in our",
+        "translation": "Linha 1 corre para o leste de BÃ£n Thành, e Tan Son Nhat Ã© noroeste. nÃ£o planejar um transfer de aeroporto em torno dele. O final japonês da sÃ3ria batedor Ã© em nosso"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · dessert maker in the old District 3",
+        "translation": "- convidado fictício · fazedor de sobremesas no antigo Distrito 3"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Linh Tran is a fictional guest and the café is invented.",
+        "translation": "Linh Tran é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "— coffee, condensed milk, ice. And here is a naming case your collection does not have yet:",
+        "translation": "- café, leite condensado, gelo."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Line 1 runs east from Bến Thành, and Tan Son Nhat is northwest. Do not plan an airport transfer around it. The Japanese end of the whisk story is in our",
+        "translation": "Linha 1 corre para o leste de BÃ£n Thành, e Tan Son Nhat Ã© noroeste. nÃ£o planejar um transfer de aeroporto em torno dele. O final japonês da sÃ3ria batedor Ã© em nosso"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Linh Tran is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Linh Tran é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-singapore-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "783286b1074578019330a6cff0720ca4701c5e0e9189b0c196155ddfa28a7d14",
+    "source_text_fields": 307,
+    "translated_fields": 307,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "five reel hook formulas",
+        "translation": "5 fórmulas de gancho de carrete"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, nothing was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. An earlier version's visible SEO brief, keyword-intent prose, first-person arrival narrative, persona book aspiration and search-query book",
+        "translation": "No se realizó ninguna visita, no se probó nada, y no se aprueba ningún lugar. No hay precio, hora de apertura o menú se afirma. Se ha eliminado una versión anterior de una prosa breve, intente de palabras clave, narrativa de llegada de primera person"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited Singapore, ordered anything or kept notes on a cup. An earlier version of this page carried a visible SEO brief listing target keywords, prose written about keyword intent rather than about the city, a first-person arrival narrati",
+        "translation": "Tampoco ha visitado Singapur, ha ordenado nada o guardado notas en una taza. Una versión anterior de esta página llevó una lista visible de SEO breves palabras clave de destino, prosa escrita sobre intención de palabras clave en lugar de acerca de la"
+      },
+      {
+        "kind": "negation-review",
+        "source": "Neither looks like two coffees.",
+        "translation": "Tampoco parece dos cafés."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-singapore-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "783286b1074578019330a6cff0720ca4701c5e0e9189b0c196155ddfa28a7d14",
+    "source_text_fields": 307,
+    "translated_fields": 307,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "CLAUSE 6.0",
+        "translation": "CLÁUSULA 6. 0"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "negation-review",
+        "source": "A hawker centre at lunch is a functioning food system. Your shot is not more important than someone’s meal.",
+        "translation": "Um centro de vendedores ao almoço é um sistema alimentar funcional."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "If sourcing cannot be confirmed, say so. If a guest is fictional, say so. If it was one visit, call it one visit.",
+        "translation": "Se não se pode confirmar a fonte, diga-o. Se um convidado é fictício, diga-o. Se foi uma visita, chame-lhe uma visita."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
