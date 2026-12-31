@@ -1,0 +1,232 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/5-matcha-reel-hook-formulas-that.html",
+    "lang": "es",
+    "source_sha256": "f62a54518b2cd94fbe346eedc4091cf870b7e4ef6bb8778fbafc0b63bc368c2f",
+    "source_text_fields": 262,
+    "translated_fields": 262,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/5-matcha-reel-hook-formulas-that.html",
+    "lang": "pt-br",
+    "source_sha256": "f62a54518b2cd94fbe346eedc4091cf870b7e4ef6bb8778fbafc0b63bc368c2f",
+    "source_text_fields": 262,
+    "translated_fields": 262,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "\"3 matcha mistakes you are making right now.\"",
+        "translation": "\"Três erros que estás a cometer agora.\""
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Every one is a fact a viewer can check, and every one is more interesting than the vague version. That is not a coincidence —",
+        "translation": "Cada um é um facto que um espectador pode verificar, e cada um é mais interessante do que a versão vaga."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/tailored-version-why-i-run-every-matcha.html",
+    "lang": "es",
+    "source_sha256": "d07a53c9b80d8df844128c209d408430614c09072b4f538268dcf6a5f8a787ed",
+    "source_text_fields": 215,
+    "translated_fields": 215,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/tailored-version-why-i-run-every-matcha.html",
+    "lang": "pt-br",
+    "source_sha256": "d07a53c9b80d8df844128c209d408430614c09072b4f538268dcf6a5f8a787ed",
+    "source_text_fields": 215,
+    "translated_fields": 215,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Attention likelihood in frame one, relative to a norm set",
+        "translation": "Atenção, verossimilhança no quadro 1, relativa a um conjunto de normas"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
+    "lang": "es",
+    "source_sha256": "0855e5ad1602d0cf6986796f25d859aa63a4733653f6971d03175db00810f68e",
+    "source_text_fields": 340,
+    "translated_fields": 340,
+    "link_elements_preserved": 44,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "five hook formulas",
+        "translation": "5 fórmulas de gancho"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has travelled to Kyoto, Seoul, London or Bali, filmed anything, or measured any audience.",
+        "translation": "Tampoco ha viajado a Kioto, Seúl, Londres o Bali, filmado nada, o medido cualquier público."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
+    "lang": "pt-br",
+    "source_sha256": "0855e5ad1602d0cf6986796f25d859aa63a4733653f6971d03175db00810f68e",
+    "source_text_fields": 340,
+    "translated_fields": 340,
+    "link_elements_preserved": 44,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "🌍 Four grammars, one collection",
+        "translation": "4 gramáticas, uma coleção"
+      },
+      {
+        "kind": "number-review",
+        "source": ", and the things that repeat across them are more useful than any single city's aesthetic. That's section 6, and it's the part I'd read first.",
+        "translation": "E as coisas que se repetem são mais úteis do que a estética de uma única cidade."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+    "lang": "es",
+    "source_sha256": "4dcd44e49f5a452d516418c53641924626d61290f91331df3460305e98f3eb2a",
+    "source_text_fields": 314,
+    "translated_fields": 314,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has travelled to Texas, entered a café, or tasted anything.",
+        "translation": "Tampoco ha viajado a Texas, ha entrado en una cafetería, o ha probado nada."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Neither has travelled to Texas, entered a café, or tasted anything.",
+        "translation": "Tampoco ha viajado a Texas, ha entrado en una cafetería, o ha probado nada."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+    "lang": "pt-br",
+    "source_sha256": "4dcd44e49f5a452d516418c53641924626d61290f91331df3460305e98f3eb2a",
+    "source_text_fields": 314,
+    "translated_fields": 314,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Matcha runs roughly 30–35 mg of caffeine per gram. So 4–5 g is",
+        "translation": "Matcha corre cerca de 30-35 mg de cafeína por grama."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-philippines-islands-coconut.html",
+    "lang": "es",
+    "source_sha256": "57917b41040c9258f4dbe844f82327679f05533edf0e7f3d2c31efaea242cad1",
+    "source_text_fields": 274,
+    "translated_fields": 274,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Not a pairing, a competitor. And a reason a Filipino café's matcha may be an afterthought.",
+        "translation": "Y una razón por la que el matcha de una cafetería filipina puede ser una idea posterior."
+      },
+      {
+        "kind": "negation-review",
+        "source": "More nights, but weekly rates sometimes help. Not always.",
+        "translation": "Más noches, pero las tarifas semanales a veces ayudan."
+      },
+      {
+        "kind": "negation-review",
+        "source": "— not every possible version of it. That line is the whole packing philosophy.",
+        "translation": "Esa línea es toda la filosofía de embalaje."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-philippines-islands-coconut.html",
+    "lang": "pt-br",
+    "source_sha256": "57917b41040c9258f4dbe844f82327679f05533edf0e7f3d2c31efaea242cad1",
+    "source_text_fields": 274,
+    "translated_fields": 274,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Luna, the Philippines has over seven thousand islands. Doesn't that make slow travel harder to sell?",
+        "translation": "Luna, as Filipinas têm mais de sete mil ilhas."
+      },
+      {
+        "kind": "negation-review",
+        "source": "More nights, but weekly rates sometimes help. Not always.",
+        "translation": "Mais noites, mas taxas semanais às vezes ajudam."
+      },
+      {
+        "kind": "negation-review",
+        "source": "— not every possible version of it. That line is the whole packing philosophy.",
+        "translation": "Essa linha é toda a filosofia de embalagem."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
