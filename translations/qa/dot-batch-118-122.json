@@ -1,0 +1,303 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-pune-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "6b5bf3d2fbcd0176b0d760bc7369bf115948e94a6aca78d987ff47d35be7655d",
+    "source_text_fields": 329,
+    "translated_fields": 329,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Kayani Bakery on East Street dates to the 1950s",
+        "translation": "Kayani Bakery en East Street fechas de los años 50"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Not alongside. Two rich drinks",
+        "translation": "Dos bebidas ricas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-pune-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "6b5bf3d2fbcd0176b0d760bc7369bf115948e94a6aca78d987ff47d35be7655d",
+    "source_text_fields": 329,
+    "translated_fields": 329,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "1950s",
+        "translation": "Anos 50"
+      },
+      {
+        "kind": "number-review",
+        "source": "PART FIVE",
+        "translation": "5a PARTE"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Koregaon Park",
+        "translation": "Convidado fictício · Koregaon Park"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ananya Deshpande is a fictional guest and the café is invented for storytelling.",
+        "translation": "Ananya Deshpande é uma convidada fictícia e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ananya Deshpande is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Ananya Deshpande é uma convidada fictícia; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-osaka-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "c83c32f2a8c7df250a3b9e48b2e189f99715234e95a6f7edd8a2272f4c340406",
+    "source_text_fields": 290,
+    "translated_fields": 290,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Kelp tea. Salty, savoury. NOT kombucha",
+        "translation": "Té de Kelp. Salty, saboreado."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-osaka-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "c83c32f2a8c7df250a3b9e48b2e189f99715234e95a6f7edd8a2272f4c340406",
+    "source_text_fields": 290,
+    "translated_fields": 290,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "CLAUSE 6.0",
+        "translation": "CLÁUSULA 6. 0"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Yuki Tanaka is a fictional guest and the café is invented.",
+        "translation": "Yuki Tanaka é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Not kombucha. And the kelp trade route is why Kansai dashi tastes the way it does.",
+        "translation": "E a rota de troca de algas é por isso que o Kansai Dashi sabe como sabe."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Yuki Tanaka is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Yuki Tanaka é um convidado fictício; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nanjing-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "22b7330d54a91f1657825e55fd3e050430125ffc9aab1d7932166f443bcd8d60",
+    "source_text_fields": 317,
+    "translated_fields": 317,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It does, and it is younger than people expect. Yuhua tea was developed in the late 1950s — it is a modern famous tea, not an ancient one. The shape is deliberate: tight straight needles, like pine needles, which is unusual for a Chinese green.",
+        "translation": "Lo hace, y es más joven de lo que la gente espera. El té Yuhua fue desarrollado a finales de los años 50 - es un té famoso moderno, no un antiguo. La forma es deliberada: agujas rectas apretadas, como agujas de pino, que es inusual para un verde chin"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, nothing was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Yuhua tea’s creation and naming, Meiling zhou, osmanthus sugar taro, salted duck, Su cuisine, the Six Dynasties and Republic capital period",
+        "translation": "No se realizó ninguna visita, nada fue probado, y ningún lugar es respaldado. No se afirma precio, hora de apertura o menú. La creación y el nombre del té de Yuhua, Meiling zhou, osmanthus azúcar taro, pato salado, Su cocina, las Six Dynasties y los "
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nanjing-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "22b7330d54a91f1657825e55fd3e050430125ffc9aab1d7932166f443bcd8d60",
+    "source_text_fields": 317,
+    "translated_fields": 317,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "PART FIVE",
+        "translation": "5a PARTE"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhou Hui is a fictional guest and the café is invented for storytelling.",
+        "translation": "Zhou Hui é um convidado fictício e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhou Hui is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Zhou Hui é um convidado fictício; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-moscow-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "f9a27cf94f75091a3b496e3345988df2bcc94e1a01849324bd7e1344cf16aa1b",
+    "source_text_fields": 354,
+    "translated_fields": 354,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "North-west, south, south-west. Plus Zhukovsky. Not interchangeable",
+        "translation": "Noroeste, sur, suroeste."
+      },
+      {
+        "kind": "negation-review",
+        "source": "They are not interchangeable. Sheremetyevo is north-west ~30 km, Domodedovo south ~45 km, Vnukovo south-west ~30 km, and Zhukovsky south-east ~40 km. Each has an Aeroexpress rail link. Check which one your booking uses.",
+        "translation": "Sheremetyevo está al noroeste ~30 km, Domodedovo sur ~45 km, Vnukovo sudoeste ~30 km, y Zhukovsky sudeste ~40 km. Cada uno tiene un enlace ferroviario Aeroexpress. Compruebe lo que uno de sus usos de la reserva."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-moscow-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "f9a27cf94f75091a3b496e3345988df2bcc94e1a01849324bd7e1344cf16aa1b",
+    "source_text_fields": 354,
+    "translated_fields": 354,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "CLAUSE 6.0",
+        "translation": "CLÁUSULA 6. 0"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional",
+        "translation": "- Fictício"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Elena Petrova is a fictional guest and the café is invented for storytelling.",
+        "translation": "Elena Petrova é uma convidada fictícia e o café é inventado para contar histórias."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Elena Petrova is a fictional guest; the café is invented for storytelling. Matcha Maya has no human biography.",
+        "translation": "Elena Petrova é uma convidada fictícia; o café é inventado para contar histórias. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-luanda-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "6ea54353144df0b3cc1d90a973969d3306e7604983e6cd80753e11c18465afa9",
+    "source_text_fields": 323,
+    "translated_fields": 323,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Editorial note: a fictional interview from the MATCHA MAYA AI series. Isabel Fernandes and her café are invented for storytelling; the coffee history, food and geography around them are researched. Refreshed 31 December 2026.",
+        "translation": "Nota editorial: una entrevista ficticia de la serie MATCHA MAYA AI. Isabel Fernandes y su café se inventan para contar historias; se investiga la historia del café, la comida y la geografía a su alrededor."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-luanda-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "6ea54353144df0b3cc1d90a973969d3306e7604983e6cd80753e11c18465afa9",
+    "source_text_fields": 323,
+    "translated_fields": 323,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Early 1970s",
+        "translation": "Início dos anos 70"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Isabel Fernandes is a fictional guest and the café is invented.",
+        "translation": "Isabel Fernandes é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Isabel Fernandes is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Isabel Fernandes é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
