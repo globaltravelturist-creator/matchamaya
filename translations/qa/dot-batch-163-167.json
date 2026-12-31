@@ -1,0 +1,270 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-rome-matcha-gelato-maker-on_01122186584.html",
+    "lang": "es",
+    "source_sha256": "45e09f84c3f6921f6df7a0d3658cbe530d445381442914ba2170a761c22aa440",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-rome-matcha-gelato-maker-on_01122186584.html",
+    "lang": "pt-br",
+    "source_sha256": "45e09f84c3f6921f6df7a0d3658cbe530d445381442914ba2170a761c22aa440",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Giulia Bianchi, a fictional Rome matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Giulia Bianchi, uma hospedeira fictícia de Roma, cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Giulia Bianchi, fictional Rome matcha gelato maker.",
+        "translation": "Giulia Bianchi, fictícia Roma maker gelato."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder_01476824206.html",
+    "lang": "es",
+    "source_sha256": "3d2c45bd864b8345ab31e43bf092c3823ef2d20d7eebdd20a7f5f731c39d7406",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder_01476824206.html",
+    "lang": "pt-br",
+    "source_sha256": "3d2c45bd864b8345ab31e43bf092c3823ef2d20d7eebdd20a7f5f731c39d7406",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Elena Park, a fictional New York matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Elena Park, uma apresentadora fictícia de New York matcha cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Elena Park, fictional New York matcha brand founder.",
+        "translation": "Elena Park, fundadora fictícia da marca New York Matcha."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-los-angeles-matcha-wellness_0890118904.html",
+    "lang": "es",
+    "source_sha256": "aa496dc388547c5fc9bcf450f8706772f78e39fe2a142659188b846023af3694",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-los-angeles-matcha-wellness_0890118904.html",
+    "lang": "pt-br",
+    "source_sha256": "aa496dc388547c5fc9bcf450f8706772f78e39fe2a142659188b846023af3694",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Maya Reyes, a fictional Los Angeles matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Maya Reyes, uma apresentadora fictícia de Los Angeles, cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Maya Reyes, fictional Los Angeles matcha wellness founder.",
+        "translation": "Maya Reyes, fundadora fictícia de um bem-estar em Los Angeles."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-chicago-matcha-community-cafe_01094098046.html",
+    "lang": "es",
+    "source_sha256": "f9e1b77e1fa212eee36645e33757b05b9f4aec99fa77f4fcbab4e2802a66dff6",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-chicago-matcha-community-cafe_01094098046.html",
+    "lang": "pt-br",
+    "source_sha256": "f9e1b77e1fa212eee36645e33757b05b9f4aec99fa77f4fcbab4e2802a66dff6",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Jordan Kim, a fictional Chicago matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Jordan Kim, um apresentador fictício de Chicago, cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Jordan Kim, fictional Chicago community café owner.",
+        "translation": "Jordan Kim, dono fictício de um café da comunidade de Chicago."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-miami-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "2ecfb67004dab045a92accb943fe23ea9ffc286f1e60e193f06c3e0bbb7b4b60",
+    "source_text_fields": 522,
+    "translated_fields": 522,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "from the 1920s and 30s. It nearly did not survive: much of it was slated for demolition until",
+        "translation": "desde los años 20 y 30. Casi no sobrevivió: gran parte de ella fue aplazada para la demolición hasta"
+      },
+      {
+        "kind": "number-review",
+        "source": "The Art Deco Historic District was listed on the National Register of Historic Places on 14 May 1979 — the first urban twentieth-century district on the register — protecting roughly eight hundred buildings from the 1920s and 30s. It was nearly demol",
+        "translation": "El Distrito Histórico Art Deco fue incluido en el Registro Nacional de Lugares Históricos el 14 de mayo de 1979 - el primer distrito urbano del siglo XX en el registro - protegiendo aproximadamente ochocientos edificios de los años veinte y treinta. "
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": ", not heritage. The pastelito came first; the green is new. And the sweet-pairing rule is the same one in",
+        "translation": "El pastelito vino primero; el verde es nuevo. Y la regla dulce es la misma en"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-miami-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "2ecfb67004dab045a92accb943fe23ea9ffc286f1e60e193f06c3e0bbb7b4b60",
+    "source_text_fields": 522,
+    "translated_fields": 522,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Miami-Dade is around seventy per cent Hispanic",
+        "translation": "Miami-Dade é cerca de 70% hispânico"
+      },
+      {
+        "kind": "number-review",
+        "source": "with cocoa",
+        "translation": "De teor, em peso, de matérias gordas, superior a 1 %"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café programmer in Little Havana",
+        "translation": "- convidado fictício · programador de café em Little Havana"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Camila Reyes is a fictional guest and the café is invented.",
+        "translation": "Camila Reyes é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Camila Reyes is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Camila Reyes é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
