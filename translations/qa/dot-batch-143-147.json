@@ -1,0 +1,304 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-montreal-matcha-cafe-owner-on.html",
+    "lang": "es",
+    "source_sha256": "bb0335cf7b76cc726ab5eb8e38cb4a10c81b67957fa741561e94ca5206e2cff4",
+    "source_text_fields": 491,
+    "translated_fields": 491,
+    "link_elements_preserved": 37,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "rural Quebec in the late 1950s",
+        "translation": "rural Quebec a finales de los años 50"
+      },
+      {
+        "kind": "number-review",
+        "source": "It emerged in rural Quebec in the late 1950s and several towns claim it. Warwick credits Fernand Lachance with adding curds to fries in 1957, with gravy following a few years later; Drummondville credits Jean-Paul Roy at Le Roy Jucep; Princeville als",
+        "translation": "Surgió en Quebec rural a finales de los años 50 y varias ciudades lo reclaman. Warwick credits Fernand Lachance con la adición de curdos a papas fritas en 1957, con salsa después de unos años más tarde; Drummondville credits Jean-Paul Roy en Le Roy J"
+      },
+      {
+        "kind": "number-review",
+        "source": "Not yet. The STM 747 bus runs 24/7 between YUL and downtown, every 10–15 minutes during the day, with a published fare around $11.25 covering the STM network for the day. The REM light rail extension to the airport is expected around the end of 2027,",
+        "translation": "El autobús STM 747 funciona las 24 horas del día entre YUL y el centro, cada 10-15 minutos durante el día, con una tarifa publicada alrededor de $11.25 que cubre la red STM para el día. La extensión del tren ligero REM al aeropuerto se espera alreded"
+      },
+      {
+        "kind": "number-review",
+        "source": "There is currently no metro or rail link to Montréal-Trudeau; the STM 747 bus runs 24/7 with a published fare around $11.25, and the REM airport extension is expected around the end of 2027 but is not operating — check current status and fares.",
+        "translation": "Actualmente no hay metro ni enlace ferroviario con Montréal-Trudeau; el autobús STM 747 funciona las 24 horas del día con una tarifa publicada alrededor de $11.25, y la extensión del aeropuerto REM se espera alrededor de finales de 2027 pero no está "
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-montreal-matcha-cafe-owner-on.html",
+    "lang": "pt-br",
+    "source_sha256": "bb0335cf7b76cc726ab5eb8e38cb4a10c81b67957fa741561e94ca5206e2cff4",
+    "source_text_fields": 491,
+    "translated_fields": 491,
+    "link_elements_preserved": 37,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Sydney 1985 vs New Zealand late 1980s",
+        "translation": "Sydney 1985 contra a Nova Zelândia no final dos anos 80"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café founder in the Plateau",
+        "translation": "- convidado fictício · fundador do café no Planalto"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Camille Tremblay is a fictional guest and the café is invented.",
+        "translation": "Camille Tremblay é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "\"ceremonial grade\" names neither",
+        "translation": "\"Classificação de qualidade cerimonial\""
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Camille Tremblay is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Camille Tremblay é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zurich-matcha-host-on.html",
+    "lang": "es",
+    "source_sha256": "377dd990897a4db31413c327ec8656d6e740dd5618ff703d0e04a1db27785663",
+    "source_text_fields": 462,
+    "translated_fields": 462,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zurich-matcha-host-on.html",
+    "lang": "pt-br",
+    "source_sha256": "377dd990897a4db31413c327ec8656d6e740dd5618ff703d0e04a1db27785663",
+    "source_text_fields": 462,
+    "translated_fields": 462,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · matcha-space owner near Niederdorf",
+        "translation": "- convidado fictício · proprietário de espaço fósforo perto de Niederdorf"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Lena Meier is a fictional guest and the space is invented.",
+        "translation": "Lena Meier é uma convidada fictícia e o espaço é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Lena Meier is a fictional guest and the space is invented. Matcha Maya has no human biography.",
+        "translation": "Lena Meier é uma convidada fictícia e o espaço é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-oslo-matcha-cafe-founder-on.html",
+    "lang": "es",
+    "source_sha256": "9aeff12047cc23170b35d194e9e38d2f55380cefa4bc10189ed98e46e65c2a1a",
+    "source_text_fields": 451,
+    "translated_fields": 451,
+    "link_elements_preserved": 40,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "bought from a Danish pastry chef in the 1930s",
+        "translation": "comprado de un chef de pastelería danés en los años 30"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Norwegian — not Swedish fika",
+        "translation": "Norwegian - not Swedish fika"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-oslo-matcha-cafe-founder-on.html",
+    "lang": "pt-br",
+    "source_sha256": "9aeff12047cc23170b35d194e9e38d2f55380cefa4bc10189ed98e46e65c2a1a",
+    "source_text_fields": 451,
+    "translated_fields": 451,
+    "link_elements_preserved": 40,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Torp (TRF) is Sandefjord, about 110 km south of Oslo",
+        "translation": "Torp (TRF) é uma cidade localizada no estado americano de Oslo, no Condado de Sandefjord"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café founder in Grünerløkka",
+        "translation": "- convidado fictício · fundador de café em Grünerløkka"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ingrid Solberg is a fictional guest and the café is invented.",
+        "translation": "Ingrid Solberg é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ingrid Solberg is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Ingrid Solberg é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hong-kong-matcha-tea-house.html",
+    "lang": "es",
+    "source_sha256": "3c82d356bd084c82076924658ae494c2c91871c3ab8f699aba49284f5e95dc05",
+    "source_text_fields": 335,
+    "translated_fields": 335,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Editorial note: a fictional interview from the MATCHA MAYA AI series. Claire Wong and her tea house are invented for storytelling; the tea culture, food and geography around them are researched. Refreshed 31 December 2026.",
+        "translation": "Nota editorial: una entrevista ficticia de la serie MATCHA MAYA AI. Claire Wong y su casa de té se inventan para contar historias; se investiga la cultura del té, la comida y la geografía alrededor de ellos."
+      },
+      {
+        "kind": "number-review",
+        "source": "A Hong Kong drink mixing coffee with HK-style milk tea, commonly traced to the dai pai dong and cha chaan teng of the 1950s. The name means mandarin ducks, the pair that mates for life. It married coffee and tea decades before the global \"dirty match",
+        "translation": "Una bebida de Hong Kong mezcla café con té de leche de estilo HK, comúnmente rastreado al dai pai dong y cha chaan teng de los años 50. El nombre significa patos mandarín, el par que se mate para la vida. Se casó con café y té décadas antes de la ten"
+      },
+      {
+        "kind": "number-review",
+        "source": "The espresso-over-matcha-latte format is recent, but the idea of marrying coffee and tea in one cup is decades older in Hong Kong, where yuenyeung has been a cha chaan teng staple since around the 1950s. Not the same drink — black tea then, whisked g",
+        "translation": "El formato espresso-over-matcha-latte es reciente, pero la idea de casarse con café y té en una taza es décadas mayor en Hong Kong, donde yuenyeung ha sido un cha chaan teng grapa desde alrededor de los años 50. No la misma bebida - té negro entonces"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, no drink was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Yuenyeung's dai pai dong / cha chaan teng origin and 1950s dating are commonly cited (the Lan Fong Yuen claim is one version); the mandari",
+        "translation": "No se realizó ninguna visita, no se probó ninguna bebida, y no se aprueba ningún lugar. No hay precio, hora de apertura o menú se afirma. El dai pai dong de Yuenyeung / cha chaan teng origin y los años 50 son citados comúnmente (la reclamación de Lan"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hong-kong-matcha-tea-house.html",
+    "lang": "pt-br",
+    "source_sha256": "3c82d356bd084c82076924658ae494c2c91871c3ab8f699aba49284f5e95dc05",
+    "source_text_fields": 335,
+    "translated_fields": 335,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "of marrying coffee and tea in one cup is decades older here. The cha chaan teng itself is a 1950s invention — \"soy sauce Western,\" Cantonese palates rebuilding imported dishes. This is a culture that blends without asking permission.",
+        "translation": "de casar café e chá em uma xícara é décadas mais velho aqui. O chaan teng em si é uma invenção dos anos 50 - \"sooy molho ocidental\", paladares cantonês reconstruir pratos importados. Esta é uma cultura que se mistura sem pedir permissão."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · tea-house owner in Sheung Wan",
+        "translation": "- convidado fictício · proprietário casa de chá em Sheung Wan"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Claire Wong is a fictional guest and the tea house is invented.",
+        "translation": "Claire Wong é uma convidada fictícia e a casa de chá é inventada."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Claire Wong is a fictional guest and the tea house is invented. Matcha Maya has no human biography.",
+        "translation": "Claire Wong é uma convidada fictícia e a casa de chá é inventada. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-tokyo-tea.html",
+    "lang": "es",
+    "source_sha256": "8ba276e09f3542456a8764eabff9c7775710560aeba5401fc63db59867b21c98",
+    "source_text_fields": 120,
+    "translated_fields": 120,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-tokyo-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "8ba276e09f3542456a8764eabff9c7775710560aeba5401fc63db59867b21c98",
+    "source_text_fields": 120,
+    "translated_fields": 120,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Haru Sakamoto, a fictional Tokyo matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Haru Sakamoto, um apresentador fictício de Tóquio, cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Haru Sakamoto, fictional host of Kumo Tea Room in Tokyo.",
+        "translation": "Haru Sakamoto, apresentador fictício da Kumo Tea Room em Tóquio."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
