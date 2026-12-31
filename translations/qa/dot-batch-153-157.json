@@ -1,0 +1,253 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cairo-matcha-pastry-chef-on_01495791129.html",
+    "lang": "es",
+    "source_sha256": "d55bfe495f9f3b7a957f475029f4ab93317689653d90472a72d41e2c5e3a4ed0",
+    "source_text_fields": 114,
+    "translated_fields": 114,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Salma Hassan, fictional Cairo pastry chef.",
+        "translation": "Salma Hassan, cocinero de pastelería de El Cairo."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cairo-matcha-pastry-chef-on_01495791129.html",
+    "lang": "pt-br",
+    "source_sha256": "d55bfe495f9f3b7a957f475029f4ab93317689653d90472a72d41e2c5e3a4ed0",
+    "source_text_fields": 114,
+    "translated_fields": 114,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Salma Hassan, a fictional Cairo matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Salma Hassan, uma apresentadora fictícia do Cairo, cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Salma Hassan, fictional Cairo pastry chef.",
+        "translation": "Salma Hassan, fictícia chef de pastelaria do Cairo."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lagos-matcha-community_02049265659.html",
+    "lang": "es",
+    "source_sha256": "3b4d9f39e5110c26108ee0636ce9e97ca3da4a76f0d6cc58e6e18fa607ae8d1b",
+    "source_text_fields": 112,
+    "translated_fields": 112,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lagos-matcha-community_02049265659.html",
+    "lang": "pt-br",
+    "source_sha256": "3b4d9f39e5110c26108ee0636ce9e97ca3da4a76f0d6cc58e6e18fa607ae8d1b",
+    "source_text_fields": 112,
+    "translated_fields": 112,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Kemi Adeyemi, a fictional Lagos matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Kemi Adeyemi, uma apresentadora fictícia de Lagos matcha cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Kemi Adeyemi, fictional Lagos matcha community builder.",
+        "translation": "Kemi Adeyemi, fictício construtor comunitário Lagos matcha."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-kinshasa-matcha.html",
+    "lang": "es",
+    "source_sha256": "53a98b96f02da670d500d3cd7186eaea61ab6f480ad8acd9b4b504eb985f030f",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-kinshasa-matcha.html",
+    "lang": "pt-br",
+    "source_sha256": "53a98b96f02da670d500d3cd7186eaea61ab6f480ad8acd9b4b504eb985f030f",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Amina Mbala, a fictional Kinshasa matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Amina Mbala, uma apresentadora fictícia Kinshasa matcha cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Amina Mbala, fictional Kinshasa artist and café collaborator.",
+        "translation": "Amina Mbala, artista fictícia Kinshasa e colaboradora de café."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-johannesburg-matcha-roaster_0305434278.html",
+    "lang": "es",
+    "source_sha256": "275ad7cda3f36b87ab1db84a31f4884dbf88b243190b6125f342e497ec093c43",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-johannesburg-matcha-roaster_0305434278.html",
+    "lang": "pt-br",
+    "source_sha256": "275ad7cda3f36b87ab1db84a31f4884dbf88b243190b6125f342e497ec093c43",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Thabo Maseko, a fictional Johannesburg matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Thabo Maseko, um apresentador fictício de Johannesburg matcha cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Thabo Maseko, fictional Johannesburg café maker.",
+        "translation": "Thabo Maseko, fictício fabricante de cafés Joanesburgo."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brisbane-matcha-brunch-host_0910374331.html",
+    "lang": "es",
+    "source_sha256": "626e8952c04de159623a84ca36eaa62dc83f6600ad702de1da85f8ac8cf9da42",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brisbane-matcha-brunch-host_0910374331.html",
+    "lang": "pt-br",
+    "source_sha256": "626e8952c04de159623a84ca36eaa62dc83f6600ad702de1da85f8ac8cf9da42",
+    "source_text_fields": 109,
+    "translated_fields": 109,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Editorial note: This is a fictional interview-style story from the MATCHA MAYA AI travel series. The local guest and venue are created for storytelling; practical details should be checked before travel.",
+        "translation": "Nota editorial: Esta é uma história fictícia de estilo entrevista da série de viagens MAYA MAYA MAI. O convidado local e local são criados para contar histórias; detalhes práticos devem ser verificados antes da viagem."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Isla Chen, a fictional Brisbane matcha host whose perspective is inspired by the city’s café rhythm.",
+        "translation": "Isla Chen, uma apresentadora fictícia de Brisbane matcha cuja perspectiva é inspirada no ritmo do café da cidade."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Isla Chen, fictional Brisbane brunch host.",
+        "translation": "Isla Chen, apresentadora fictícia do brunch de Brisbane."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "This matters for MATCHA MAYA because every city article is an interview-style narrative, not a transcript of a real person unless specifically documented otherwise. The fictional format creates room for storytelling, but it should never manufacture f",
+        "translation": "Isso importa para MATCHA MAYA porque cada artigo da cidade é uma narrativa de estilo entrevista, não uma transcrição de uma pessoa real, a menos que especificamente documentado de outra forma. O formato fictício cria espaço para contar histórias, mas"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
