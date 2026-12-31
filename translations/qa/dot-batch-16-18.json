@@ -1,0 +1,223 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-middle-east-guide-to-5-cities.html",
+    "lang": "es",
+    "source_sha256": "29c0b60b5404cf9fc4df803e7e41943def7b5ecd7d6bee18a9f46bb5302833cb",
+    "source_text_fields": 67,
+    "translated_fields": 67,
+    "link_elements_preserved": 11,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-middle-east-guide-to-5-cities.html",
+    "lang": "pt-br",
+    "source_sha256": "29c0b60b5404cf9fc4df803e7e41943def7b5ecd7d6bee18a9f46bb5302833cb",
+    "source_text_fields": 67,
+    "translated_fields": 67,
+    "link_elements_preserved": 11,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-australia-complete-guide-to-5.html",
+    "lang": "es",
+    "source_sha256": "072dda255b84decd826fa60de1d477ad54fb7f0c6e8544301b019a296aaa4c3d",
+    "source_text_fields": 65,
+    "translated_fields": 65,
+    "link_elements_preserved": 10,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-australia-complete-guide-to-5.html",
+    "lang": "pt-br",
+    "source_sha256": "072dda255b84decd826fa60de1d477ad54fb7f0c6e8544301b019a296aaa4c3d",
+    "source_text_fields": 65,
+    "translated_fields": 65,
+    "link_elements_preserved": 10,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-hierarchy-link-closure-console.html",
+    "lang": "es",
+    "source_sha256": "cdaf1c7df6eac54cf695180486e4b4e294a899e268f1136a08ef8b12a56a9e13",
+    "source_text_fields": 208,
+    "translated_fields": 208,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "\"Zoom out\" paragraph &#8212; verify present",
+        "translation": "\"Zoom out\" párrafo &gt; 8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Wider map\" paragraph &#8212; verify present",
+        "translation": "\"Mapa web\" párrafo &gt; #8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Practical notes\" paragraph &#8212; verify present",
+        "translation": "\"Notas prácticas\" párrafo &gt; 8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Wider map\" paragraph &#8212; verify present",
+        "translation": "\"Mapa web\" párrafo &gt; #8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/ultimate-global-matcha-guide.html",
+        "translation": "&gt; #8230;/ultimate-global-matcha-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "— Lagos, Nairobi, Cape Town, Cairo, Marrakech and six more &#8212; how matcha meets strong local tea cultures.",
+        "translation": "- Lagos, Nairobi, Ciudad del Cabo, El Cairo, Marrakech y seis más &gt; 8212; cómo matcha se encuentra con fuertes culturas de té locales."
+      },
+      {
+        "kind": "number-review",
+        "source": "— Sydney, Melbourne, Brisbane, Perth and Adelaide &#8212; a specialty-coffee culture that made room for green.",
+        "translation": "- Sydney, Melbourne, Brisbane, Perth y Adelaide &gt; 8212; una cultura de café especial que hizo lugar para el verde."
+      },
+      {
+        "kind": "number-review",
+        "source": "— Mexico City plus the Baja and Caribbean routes &#8212; a labelled starter hub with an open roadmap.",
+        "translation": "- Ciudad de México más las rutas de Baja y Caribe &gt; 8212; un centro de arranque etiquetado con una hoja de ruta abierta."
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-north-america-complete-guide.html",
+        "translation": "&gt; #8230;/matcha-in-north-america-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-europe-complete-guide.html",
+        "translation": "&gt;#8230;/matcha-in-europe-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "— Istanbul straddles both regions &#8212; read it beside our Europe coverage.",
+        "translation": "- Estambul abarca ambas regiones &gt; 8212; leerlo junto a nuestra cobertura europea."
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-asia-complete-guide.html",
+        "translation": "&gt;#8230;/matcha-in-asia-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-south-america-complete-guide.html",
+        "translation": "&gt; #8230;/matcha-in-south-america-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-africa-complete-guide.html",
+        "translation": "&gt;#8230;/matcha-in-africa-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Zoom out\" paragraph &#8212; verify present",
+        "translation": "\"Zoom out\" párrafo &gt; 8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-australia-complete-guide.html",
+        "translation": "&gt; #8230;/matcha-in-australia-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Wider map\" paragraph &#8212; verify present",
+        "translation": "\"Mapa web\" párrafo &gt; #8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-middle-east-guide.html",
+        "translation": "&gt; #8230;/matcha-in-middle-east-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Practical notes\" paragraph &#8212; verify present",
+        "translation": "\"Notas prácticas\" párrafo &gt; 8212; verifique el presente"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-mexico-guide.html",
+        "translation": "&gt;#8230;/matcha-in-mexico-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Wider map\" paragraph &#8212; verify present",
+        "translation": "\"Mapa web\" párrafo &gt; #8212; verifique el presente"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-hierarchy-link-closure-console.html",
+    "lang": "pt-br",
+    "source_sha256": "cdaf1c7df6eac54cf695180486e4b4e294a899e268f1136a08ef8b12a56a9e13",
+    "source_text_fields": 208,
+    "translated_fields": 208,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "\"Practical notes\" paragraph &#8212; verify present",
+        "translation": "O parágrafo \"Notas práticas\" &# 8212; verifica a presença"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-africa-complete-guide.html",
+        "translation": "&# 8230;/matcha-in- africa- complete- guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-australia-complete-guide.html",
+        "translation": "&# 8230;/matcha-in-australia-complete-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-middle-east-guide.html",
+        "translation": "&# 8230;/matcha-in-middle-least-guide.html"
+      },
+      {
+        "kind": "number-review",
+        "source": "\"Practical notes\" paragraph &#8212; verify present",
+        "translation": "O parágrafo \"Notas práticas\" &# 8212; verifica a presença"
+      },
+      {
+        "kind": "number-review",
+        "source": "&#8230;/matcha-in-mexico-guide.html",
+        "translation": "&# 8230;/matcha-in-mexico-guide.html"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "manual_flag_pass": true
+  }
+]
