@@ -1,0 +1,252 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/finland-matcha-tour-with-ai-influencer.html",
+    "lang": "es",
+    "source_sha256": "d4175f5230487ea9acf6ebb16c8a512de72c92f1dfeb4a235807a4077b302bb5",
+    "source_text_fields": 434,
+    "translated_fields": 434,
+    "link_elements_preserved": 41,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "three million saunas for five and a half million people",
+        "translation": "3 millones de saunas para cinco y medio millón de personas"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~19 km north. I or P train to Central, ~30 min",
+        "translation": "##########################################################################################################################################################################################################################################################"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/finland-matcha-tour-with-ai-influencer.html",
+    "lang": "pt-br",
+    "source_sha256": "d4175f5230487ea9acf6ebb16c8a512de72c92f1dfeb4a235807a4077b302bb5",
+    "source_text_fields": 434,
+    "translated_fields": 434,
+    "link_elements_preserved": 41,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The opposite — the day feels over by 3pm, so an early cutoff is easier",
+        "translation": "O oposto - o dia se sente mais por volta das 15h, então um corte precoce é mais fácil"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/sweden-with-matcha-maya-and-20.html",
+    "lang": "es",
+    "source_sha256": "a3dc6c4a3910b7297d955ffeed61af99372c1664b687e1ab3fa8378c5eb3b185",
+    "source_text_fields": 716,
+    "translated_fields": 716,
+    "link_elements_preserved": 36,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "among 17th-century facades and the Royal Palace, I’m joined by local food blogger",
+        "translation": "entre las fachadas del siglo XVII y el Palacio Real, me unen los bloggers locales de comida"
+      },
+      {
+        "kind": "number-review",
+        "source": "Arlanda is only ~35 km from Uppsala—direct trains reach Uppsala Central Station in about 20 minutes. Taxis run 600–700 SEK.",
+        "translation": "Arlanda está a sólo ~35 km Desde Uppsala - los trenes directos llegan a la estación central de Uppsala en unos 20 minutos."
+      },
+      {
+        "kind": "number-review",
+        "source": "(~90 minutes total). Taxis run 1,000–1,200 SEK (60–70 minutes).",
+        "translation": "(~90 minutos en total). Los taxis corren 1000-1,200 SEK (60-70 minutos)."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/sweden-with-matcha-maya-and-20.html",
+    "lang": "pt-br",
+    "source_sha256": "a3dc6c4a3910b7297d955ffeed61af99372c1664b687e1ab3fa8378c5eb3b185",
+    "source_text_fields": 716,
+    "translated_fields": 716,
+    "link_elements_preserved": 36,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "among 17th-century facades and the Royal Palace, I’m joined by local food blogger",
+        "translation": "entre as fachadas do século XVII e o Palácio Real, estou acompanhado pelo blogueiro de comida local"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-norway-english.html",
+    "lang": "es",
+    "source_sha256": "fe12975964f2607c23a6becb818f9a9f0b0117e99985d40688c629c535daea0f",
+    "source_text_fields": 372,
+    "translated_fields": 372,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "🇳🇴 Norway · Twenty cities, honestly tiered",
+        "translation": "· 20 ciudades, honestamente atadas"
+      },
+      {
+        "kind": "number-review",
+        "source": "The town is commonly dated to 871. The Slottsfjellet tower is 13th-century Tunsberghus. The Oseberg ship find nearby is genuinely Viking — two different periods",
+        "translation": "La ciudad es comúnmente fechada a 871. La torre Slottsfjellet es Tunsberghus del siglo XIII. La nave Oseberg encuentra cerca es genuinamente Viking - dos períodos diferentes"
+      },
+      {
+        "kind": "number-review",
+        "source": "The tower is 13th-century Tunsberghus, so medieval rather than Viking. The Oseberg ship find nearby is genuinely Viking, and Tønsberg itself is commonly dated to 871 — which is why the association exists.",
+        "translation": "La torre es Tunsberghus del siglo XIII, tan medieval en lugar de vikingo. La nave Oseberg encuentra cerca es genuinamente vikingo, y Tønsberg mismo es comúnmente fechado a 871 - por lo que la asociación existe."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-norway-english.html",
+    "lang": "pt-br",
+    "source_sha256": "fe12975964f2607c23a6becb818f9a9f0b0117e99985d40688c629c535daea0f",
+    "source_text_fields": 372,
+    "translated_fields": 372,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Late light reads as afternoon. Easy to drink caffeine at 9pm without noticing",
+        "translation": "Luz tardia lê-se como tarde. Fácil de beber cafeína às 21h sem notar"
+      },
+      {
+        "kind": "number-review",
+        "source": "The opposite problem — the day feels over by 4pm, so an early cutoff is easier",
+        "translation": "O problema oposto - o dia se sente mais por volta das 16h, então um corte precoce é mais fácil"
+      },
+      {
+        "kind": "number-review",
+        "source": "The town is commonly dated to 871. The Slottsfjellet tower is 13th-century Tunsberghus. The Oseberg ship find nearby is genuinely Viking — two different periods",
+        "translation": "A cidade é comumente datada de 871. A torre de Slottsfjellet é Tunsberghus do século XIII. O navio de Oseberg encontra perto é genuinamente Viking - dois períodos diferentes"
+      },
+      {
+        "kind": "number-review",
+        "source": "The tower is 13th-century Tunsberghus, so medieval rather than Viking. The Oseberg ship find nearby is genuinely Viking, and Tønsberg itself is commonly dated to 871 — which is why the association exists.",
+        "translation": "A torre é Tunsberghus do século XIII, então medieval em vez de Viking. O navio de Oseberg encontrar nas proximidades é genuinamente Viking, e Tønsberg em si é comumente datado de 871 - é por isso que a associação existe."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-matcha-romania-with-ai.html",
+    "lang": "es",
+    "source_sha256": "02173ffb4410cc864d81ed842461080395ef3c988eda422f7780d282ba709313",
+    "source_text_fields": 401,
+    "translated_fields": 401,
+    "link_elements_preserved": 39,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Romanian teahouses are a genuine post-1990s phenomenon — long tea lists, low seating, unhurried service, often Middle Eastern or Asian in styling. Much like the Czech",
+        "translation": "Las casas de té rumanas son un fenómeno genuino después de los años noventa - largas listas de té, asientos bajos, servicio sin prisa, a menudo Medio Oriente o Asia en estilo."
+      },
+      {
+        "kind": "number-review",
+        "source": "Yes — the ceainărie, or teahouse, is a genuine post-1990s institution with long tea lists and unhurried service, much like the Czech čajovna. Ceai de tei, linden infusion, is also extremely common and caffeine-free.",
+        "translation": "Sí - el ceainărie, o el tetera, es una institución genuina después de los años 90 con largas listas de té y servicio sin prisa, muy como el checo čajovna. Ceai de tei, infusión de linden, también es extremadamente común y sin cafeína."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-matcha-romania-with-ai.html",
+    "lang": "pt-br",
+    "source_sha256": "02173ffb4410cc864d81ed842461080395ef3c988eda422f7780d282ba709313",
+    "source_text_fields": 401,
+    "translated_fields": 401,
+    "link_elements_preserved": 39,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "— sesame or poppy rings, sold from carts and small shops, cheap and everywhere. They are closer to a pretzel or a simit than to a New York bagel. Getting this wrong tells a reader the writer has not been.",
+        "translation": "- anéis de sésamo ou papoula, vendidos a partir de carrinhos e pequenas lojas, baratos e em todo o lado. Eles estão mais perto de um pretzel ou um simit do que de um bagel de Nova Iorque."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Târgu Mureș has a small citadel and a genuinely mixed Romanian-Hungarian population. Suceava was the seat of Moldavia and has the painted monasteries nearby. Not the same claim",
+        "translation": "Târgu Mureş tem uma pequena cidadela e uma população genuinamente mista romeno-húngara. Suceava foi a sede da Moldávia e tem os mosteiros pintados nas proximidades."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-bulgaria-english.html",
+    "lang": "es",
+    "source_sha256": "2200797afed50bccc8feecfb154cef27233b23d8b9bf845e0f4fafc97bdfc44f",
+    "source_text_fields": 431,
+    "translated_fields": 431,
+    "link_elements_preserved": 41,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ", ~10 km east. Metro to Serdika, then walk",
+        "translation": "Metro a Serdika, luego caminar"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Two things Bulgaria is genuinely world-significant for, and neither is coffee.",
+        "translation": "Dos cosas Bulgaria es realmente mundialmente significativo para, y tampoco es café."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-bulgaria-english.html",
+    "lang": "pt-br",
+    "source_sha256": "2200797afed50bccc8feecfb154cef27233b23d8b9bf845e0f4fafc97bdfc44f",
+    "source_text_fields": 431,
+    "translated_fields": 431,
+    "link_elements_preserved": 41,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
