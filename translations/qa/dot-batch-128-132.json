@@ -1,0 +1,322 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yangon-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "36a46f38c0918e35267fe55c6694323fcb34b0843ff846947204efec8824c370",
+    "source_text_fields": 309,
+    "translated_fields": 309,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Editorial note: a fictional interview from the MATCHA MAYA AI series. Su Myat and her café are invented for storytelling; the tea culture, food and geography around them are researched. Refreshed 31 December 2026.",
+        "translation": "Nota editorial: una entrevista ficticia de la serie MATCHA MAYA AI. Su Myat y su café se inventan para contar historias; la cultura del té, la comida y la geografía a su alrededor son investigados."
+      },
+      {
+        "kind": "number-review",
+        "source": "twenty variations",
+        "translation": "20 variaciones"
+      },
+      {
+        "kind": "number-review",
+        "source": "The gilded stupa on Singuttara Hill, in Bahan. Height commonly cited around 99–110 m (sources vary). Queen Shin Saw Pu is recorded as donating her weight in gold in the 15th century; the great antiquity is legend. Dress modestly, cover shoulders and ",
+        "translation": "La estupa dorada en la colina de Singuttara, en Bahan. Altura comúnmente citada alrededor de 99-110 m (los recursos varían). La reina Shin Saw Pu se registra como donando su peso en oro en el siglo XV; la gran antigüedad es leyenda. Vestido modestame"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, no drink was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Lahpet as fermented/pickled tea leaf and lahpet thoke as a favourite national dish are widely documented; the peace-sealing tradition is c",
+        "translation": "No se realizó ninguna visita, no se probó ninguna bebida, y no se aprueba ningún lugar. No hay precio, hora de apertura o menú se afirma. Lahpet como hoja de té fermentada/pickled y lahpet thoke como plato nacional favorito son ampliamente documentad"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yangon-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "36a46f38c0918e35267fe55c6694323fcb34b0843ff846947204efec8824c370",
+    "source_text_fields": 309,
+    "translated_fields": 309,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "twenty variations",
+        "translation": "20 variações"
+      },
+      {
+        "kind": "number-review",
+        "source": "The gilded stupa on Singuttara Hill, in Bahan. Height commonly cited around 99–110 m (sources vary). Queen Shin Saw Pu is recorded as donating her weight in gold in the 15th century; the great antiquity is legend. Dress modestly, cover shoulders and ",
+        "translation": "A stupa dourada em Singuttara Hill, em Bahan. Altura comumente citada em torno de 99-110 m (fontes variam). Rainha Shin Saw Pu é gravado como doando seu peso em ouro no século XV; a grande antiguidade é lenda. Veste-se modestamente, cubra ombros e jo"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, no drink was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Lahpet as fermented/pickled tea leaf and lahpet thoke as a favourite national dish are widely documented; the peace-sealing tradition is c",
+        "translation": "Nenhuma visita ocorreu, nenhuma bebida foi provada, e nenhum local é endossado. Nenhum preço, hora de abertura ou menu é afirmado. Lahpet como folha de chá fermentada / picada e lahpet thoke como um prato nacional favorito são amplamente documentados"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café owner in Bahan",
+        "translation": "- convidado fictício · proprietário de café em Bahan"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Su Myat is a fictional guest and the café is invented.",
+        "translation": "Su Myat é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Su Myat is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Su Myat é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-xian-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "2354d3159e086815a79336eee450f6234ba7351ad4a2eb198b7528cb2263256c",
+    "source_text_fields": 343,
+    "translated_fields": 343,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-xian-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "2354d3159e086815a79336eee450f6234ba7351ad4a2eb198b7528cb2263256c",
+    "source_text_fields": 343,
+    "translated_fields": 343,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Zhang Wei is a fictional guest and the café is invented.",
+        "translation": "Zhang Wei é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhang Wei is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Zhang Wei é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-wuhan-matcha-host-on-local.html",
+    "lang": "es",
+    "source_sha256": "cdc161cee3d8300e6d42206fd95421044121745ac6fba53a4791da2380e8f7b9",
+    "source_text_fields": 378,
+    "translated_fields": 378,
+    "link_elements_preserved": 30,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "forty percent or more of China's tea exports",
+        "translation": "40 por ciento o más de las exportaciones de té de China"
+      },
+      {
+        "kind": "number-review",
+        "source": "Yes. Hankou opened to foreign trade in 1861; Russian merchants arrived in 1862 and built brick-tea factories, the first in 1863. The bricks travelled the Great Tea Road via Kyakhta into Russia. At peak years Hankou handled a commonly cited 40%+ of Ch",
+        "translation": "Sí. Hankou se abrió al comercio exterior en 1861; los comerciantes rusos llegaron en 1862 y construyeron fábricas de ladrillo-tea, el primero en 1863. Los ladrillos viajaron por la Gran Ruta del Té vía Kyakhta a Rusia. A los años pico Hankou manejaba"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": ", not no sauce. The sesame paste is the whole point. A name that tells you most of the truth is rarer than one that lies. The vocabulary side is in",
+        "translation": "La pasta de sésamo es todo el punto. Un nombre que te dice la mayor parte de la verdad es más raro que uno que miente. El lado del vocabulario está en"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-wuhan-matcha-host-on-local.html",
+    "lang": "pt-br",
+    "source_sha256": "cdc161cee3d8300e6d42206fd95421044121745ac6fba53a4791da2380e8f7b9",
+    "source_text_fields": 378,
+    "translated_fields": 378,
+    "link_elements_preserved": 30,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "forty percent or more of China's tea exports",
+        "translation": "40% ou mais das exportações de chá da China"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café owner near Jianghan Road, Hankou",
+        "translation": "- convidado fictício · proprietário de café perto de Jianghan Road, Hankou"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhou Min is a fictional guest and the café is invented.",
+        "translation": "Zhou Min é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zhou Min is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Zhou Min é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-biggest-cities-in-india.html",
+    "lang": "es",
+    "source_sha256": "32cc96dec558531e094d533e5862132622ae483b1a1b335f8338fe7c2288f0ac",
+    "source_text_fields": 387,
+    "translated_fields": 387,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Tencha · the checkable five",
+        "translation": "Tencha · la facturación 5"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-biggest-cities-in-india.html",
+    "lang": "pt-br",
+    "source_sha256": "32cc96dec558531e094d533e5862132622ae483b1a1b335f8338fe7c2288f0ac",
+    "source_text_fields": 387,
+    "translated_fields": 387,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "PART FIVE",
+        "translation": "5a PARTE"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "An earlier version of this page presented eighteen fictional people as real influencers",
+        "translation": "Uma versão anterior desta página apresentou dezoito pessoas fictícias como verdadeiros influenciadores"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "An earlier version presented eighteen fictional people as real influencers with handles and subscriber counts, and recommended roughly sixty unverified venues. All removed.",
+        "translation": "Uma versão anterior apresentou dezoito pessoas fictícias como verdadeiros influenciadores com alças e contagens de assinantes, e recomendou cerca de sessenta locais não verificados."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-sydney-matcha-cafe-founder-on.html",
+    "lang": "es",
+    "source_sha256": "63b505b7f3931c1028a137c728fdb98de277db21cbbe44afd3a7803ef9afa5c2",
+    "source_text_fields": 325,
+    "translated_fields": 325,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "; New Zealand disputes it and claims the drink for Wellington and Auckland in the late 1980s. Both stories are widely told and neither is settled. We say so, the same way we treat other origin claims on this blog. The country-level story is in our",
+        "translation": "; Nueva Zelanda lo disputa y reclama la bebida para Wellington y Auckland a finales de los años 80. Ambas historias son ampliamente contadas y tampoco se resuelven. Decimos así, de la misma manera que tratamos otras afirmaciones de origen en este blo"
+      },
+      {
+        "kind": "number-review",
+        "source": "It is contested. The Sydney claim is Alan Preston at Moors Espresso Bar, 1985; New Zealand claims the drink for Wellington and Auckland in the late 1980s. Both stories are widely told and neither is settled. What is not contested is that the flat whi",
+        "translation": "Se disputa. La reclamación de Sydney es Alan Preston en Moors Espresso Bar, 1985; Nueva Zelanda reclama la bebida para Wellington y Auckland a finales de los años 80. Ambas historias son ampliamente contadas y tampoco se resuelven. Lo que no se impug"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, no drink was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. The post-war Italian and Greek migration and the tea-to-coffee switch are widely documented. The flat white's Sydney claim (Alan Preston, ",
+        "translation": "No se realizó ninguna visita, no se probó ninguna bebida, y no se aprueba ningún lugar. No hay precio, hora de apertura o menú se afirma. La migración italiana y griega posterior a la guerra y el interruptor de té a café están ampliamente documentado"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "; New Zealand disputes it and claims the drink for Wellington and Auckland in the late 1980s. Both stories are widely told and neither is settled. We say so, the same way we treat other origin claims on this blog. The country-level story is in our",
+        "translation": "; Nueva Zelanda lo disputa y reclama la bebida para Wellington y Auckland a finales de los años 80. Ambas historias son ampliamente contadas y tampoco se resuelven. Decimos así, de la misma manera que tratamos otras afirmaciones de origen en este blo"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-sydney-matcha-cafe-founder-on.html",
+    "lang": "pt-br",
+    "source_sha256": "63b505b7f3931c1028a137c728fdb98de277db21cbbe44afd3a7803ef9afa5c2",
+    "source_text_fields": 325,
+    "translated_fields": 325,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "; New Zealand disputes it and claims the drink for Wellington and Auckland in the late 1980s. Both stories are widely told and neither is settled. We say so, the same way we treat other origin claims on this blog. The country-level story is in our",
+        "translation": "; A Nova Zelândia contesta e reivindica a bebida para Wellington e Auckland no final dos anos 80. Ambas as histórias são amplamente contadas e nenhuma delas está resolvida. Nós dizemos que, da mesma forma que tratamos outras reivindicações de origem "
+      },
+      {
+        "kind": "number-review",
+        "source": "It is contested. The Sydney claim is Alan Preston at Moors Espresso Bar, 1985; New Zealand claims the drink for Wellington and Auckland in the late 1980s. Both stories are widely told and neither is settled. What is not contested is that the flat whi",
+        "translation": "A alegação de Sydney é Alan Preston em Moors Espresso Bar, 1985; Nova Zelândia reivindica a bebida para Wellington e Auckland no final dos anos 80. Ambas as histórias são amplamente contadas e nenhum é resolvido. O que não é contestado é que a habili"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café founder in Surry Hills",
+        "translation": "- convidado fictício · fundador de café em Surry Hills"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ellie Tran is a fictional guest and the café is invented.",
+        "translation": "Ellie Tran é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Yes. Australia inherited tea from Britain — billy tea was the colonial default. After the Second World War, Italian and Greek migrants brought espresso machines, and the cities shifted from tea to coffee within a generation. Matcha is the second swit",
+        "translation": "Sim. Austrália herdou chá da Grã-Bretanha - billy chá era o padrão colonial. Depois da Segunda Guerra Mundial, imigrantes italianos e gregos trouxeram máquinas de café expresso, e as cidades deslocadas de chá para café dentro de uma geração."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Ellie Tran is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Ellie Tran é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
