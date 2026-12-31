@@ -1,0 +1,424 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/san-francisco-matcha-local-on-tea-place.html",
+    "lang": "es",
+    "source_sha256": "e0726bfc732a41c389b8c38c8dd6ec8c44fc53fecbf6f30a6c91b3ae34575086",
+    "source_text_fields": 483,
+    "translated_fields": 483,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Reported hardness (as CaCO₃)",
+        "translation": "Dureza notificada (como CaCO3)"
+      },
+      {
+        "kind": "number-review",
+        "source": "Yes — the Japanese Tea Garden in Golden Gate Park is the oldest public Japanese garden in the United States, created for the 1894 midwinter exposition and developed by Makoto Hagiwara. In 1942 his family was incarcerated under Executive Order 9066, t",
+        "translation": "Sí - el Jardín Japonés de Té en Golden Gate Park es el jardín japonés más antiguo de los Estados Unidos, creado para la exposición de 1894 midwinter y desarrollado por Makoto Hagiwara. En 1942 su familia fue encarcelada bajo Orden Ejecutiva 9066, el "
+      },
+      {
+        "kind": "number-review",
+        "source": "Usually, but do not assume. Most supply comes from Hetch Hetchy in the Sierra Nevada and is commonly described as soft, yet the SFPUC's 2025 report puts the city average around 62 mg/L as CaCO₃ — just past the USGS soft limit of 60 — with readings fr",
+        "translation": "Generalmente, pero no asumen. La mayoría de los suministros provienen de Hetch Hetchy en la Sierra Nevada y se describe comúnmente como suave, sin embargo el informe de SFPUC 2025 pone la media de la ciudad alrededor de 62 mg/L como CaCO3 - justo des"
+      },
+      {
+        "kind": "number-review",
+        "source": ". The Mission burrito is disputed between El Faro (26 September 1961) and La Cumbre (29 September 1969), and reporting has questioned whether the origin story is a myth. The Mark Twain \"coldest winter\" quotation is misattributed; fact-checkers rate i",
+        "translation": "El burrito de la Misión está disputado entre El Faro (26 de septiembre de 1961) y La Cumbre (29 de septiembre de 1969), y la información ha cuestionado si la historia de origen es un mito. La cita de Mark Twain \"invierno frío\" es mal atribuida; los c"
+      },
+      {
+        "kind": "number-review",
+        "source": "the SFPUC 2025 report gives a city average around 62 mg/L as CaCO₃ with readings from roughly 8 to 112, while other summaries report 25–47 mg/L; it is commonly described as soft but is not reliably the softest, and readers should check the current an",
+        "translation": "el informe SFPUC 2025 da una ciudad promedio alrededor de 62 mg/L como CaCO3 con lecturas de aproximadamente 8 a 112, mientras que otros resúmenes reportan 25-47 mg/L; se describe comúnmente como suave pero no es fiable el más suave, y los lectores d"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": ". The Mission burrito is disputed between El Faro (26 September 1961) and La Cumbre (29 September 1969), and reporting has questioned whether the origin story is a myth. The Mark Twain \"coldest winter\" quotation is misattributed; fact-checkers rate i",
+        "translation": "El burrito de la Misión está disputado entre El Faro (26 de septiembre de 1961) y La Cumbre (29 de septiembre de 1969), y la información ha cuestionado si la historia de origen es un mito. La cita de Mark Twain \"invierno frío\" es mal atribuida; los c"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/san-francisco-matcha-local-on-tea-place.html",
+    "lang": "pt-br",
+    "source_sha256": "e0726bfc732a41c389b8c38c8dd6ec8c44fc53fecbf6f30a6c91b3ae34575086",
+    "source_text_fields": 483,
+    "translated_fields": 483,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Reported hardness (as CaCO₃)",
+        "translation": "Dureza declarada (como CaCO3)"
+      },
+      {
+        "kind": "number-review",
+        "source": "Usually, but do not assume. Most supply comes from Hetch Hetchy in the Sierra Nevada and is commonly described as soft, yet the SFPUC's 2025 report puts the city average around 62 mg/L as CaCO₃ — just past the USGS soft limit of 60 — with readings fr",
+        "translation": "Geralmente, mas não assumir. A maioria da oferta vem de Hetch Hetchy na Sierra Nevada e é comumente descrito como macio, mas o relatório da SFPUC 2025 coloca a cidade em média em torno de 62 mg/L como CaCO3 - pouco depois do limite macio USGS de 60 -"
+      },
+      {
+        "kind": "number-review",
+        "source": "the SFPUC 2025 report gives a city average around 62 mg/L as CaCO₃ with readings from roughly 8 to 112, while other summaries report 25–47 mg/L; it is commonly described as soft but is not reliably the softest, and readers should check the current an",
+        "translation": "O relatório da SFPUC 2025 dá uma média da cidade em torno de 62 mg/L como CaCO3 com leituras de aproximadamente 8 a 112, enquanto outros resumos relatam 25-47 mg/L; é comumente descrito como macio, mas não é confiável o mais suave, e os leitores deve"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · Japanese-American café storyteller in Japantown",
+        "translation": "- convidado fictício · contador de histórias de café japonês-americano em Japantown"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Kai Moreno is a fictional guest and the café is invented.",
+        "translation": "Kai Moreno é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "I am telling you this first because a page that sets a fictional tea conversation in Japantown and skips 1942 is not a neutral omission. It is using a neighbourhood's aesthetic while leaving out what happened to the people who made it.",
+        "translation": "Estou dizendo isso primeiro porque uma página que define uma conversa fictícia chá em Japantown e pula 1942 não é uma omissão neutra. É usar a estética de um bairro, enquanto deixando de fora o que aconteceu com as pessoas que fizeram isso."
+      },
+      {
+        "kind": "negation-review",
+        "source": "— both softer and more consistent than the figures here. We made a point of declining to state a Zurich number we could not verify; the same discipline means",
+        "translation": "- tanto mais suave como mais consistente do que os números aqui apresentados."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Kai Moreno is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Kai Moreno é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-amsterdam-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "e6fa6d35ba27bb411c9889d5be073b5b2e09baa5cf94edb07e901d0dbdb61122",
+    "source_text_fields": 550,
+    "translated_fields": 550,
+    "link_elements_preserved": 51,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The Seventeenth-Century Canal Ring Area of Amsterdam inside the Singelgracht was inscribed on the UNESCO World Heritage List in August 2010",
+        "translation": "La Zona de Anillo del Canal 17-Century de Amsterdam, dentro del Singelgracht, fue inscrita en la Lista del Patrimonio Mundial de la UNESCO en agosto de 2010"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring",
+        "translation": "El anillo del canal del siglo XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "The first documented VOC tea shipment to Amsterdam was in 1610, and the commonly cited account is that it came from Japan via the Dutch trading post at Hirado. By the 1630s tea was sold in Amsterdam pharmacies as a medicinal herb. Some accounts descr",
+        "translation": "El primer envío de té VOC documentado a Amsterdam fue en 1610, y la cuenta comúnmente citada es que vino de Japón a través del puesto de comercio holandés en Hirado. Para el té de 1630 se vendió en las farmacias de Amsterdam como hierba medicinal. Al"
+      },
+      {
+        "kind": "number-review",
+        "source": "Yes — the Seventeenth-Century Canal Ring Area of Amsterdam inside the Singelgracht was inscribed on the World Heritage List in August 2010, a planned expansion laid out from 1613. Note this is the World Heritage List for places, which is a different ",
+        "translation": "Sí - la Zona de Anillo del Canal 17-Century de Amsterdam dentro de la Singelgracht fue inscrita en la Lista del Patrimonio Mundial en agosto de 2010, una expansión prevista establecida desde 1613. Note que esta es la Lista del Patrimonio Mundial para"
+      },
+      {
+        "kind": "number-review",
+        "source": "No drink was tasted and no venue is endorsed. No price, opening hour or menu is asserted beyond commonly published indicative figures. The first documented VOC tea shipment to Amsterdam is dated 1610 and commonly described as Japanese tea from the Hi",
+        "translation": "No se probó ninguna bebida y ningún lugar está respaldado. No hay precio, hora de apertura o menú se afirma más allá de las figuras indicativas publicadas comúnmente. El primer envío de té VOC documentado a Amsterdam se fecha 1610 y se describe común"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-amsterdam-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "e6fa6d35ba27bb411c9889d5be073b5b2e09baa5cf94edb07e901d0dbdb61122",
+    "source_text_fields": 550,
+    "translated_fields": 550,
+    "link_elements_preserved": 51,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The Seventeenth-Century Canal Ring Area of Amsterdam inside the Singelgracht was inscribed on the UNESCO World Heritage List in August 2010",
+        "translation": "A 17a Área do Anel do Canal do Centurio de Amesterdão, no interior do Singelgracht, foi inscrita na Lista de Património Mundial da UNESCO em Agosto de 2010"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring",
+        "translation": "O anel do canal do século XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "[[65]]. Weekday late morning is quieter. One half-day on foot",
+        "translation": "O dia de semana é mais calmo, meio dia a pé."
+      },
+      {
+        "kind": "number-review",
+        "source": "Yes — the Seventeenth-Century Canal Ring Area of Amsterdam inside the Singelgracht was inscribed on the World Heritage List in August 2010, a planned expansion laid out from 1613. Note this is the World Heritage List for places, which is a different ",
+        "translation": "Sim - A 17a Área do Anel do Canal do Centurio de Amsterdão, dentro do Singelgracht, foi inscrita na Lista do Patrimônio Mundial em agosto de 2010, uma expansão planejada estabelecida a partir de 1613. Note que esta é a Lista do Patrimônio Mundial par"
+      },
+      {
+        "kind": "number-review",
+        "source": "No drink was tasted and no venue is endorsed. No price, opening hour or menu is asserted beyond commonly published indicative figures. The first documented VOC tea shipment to Amsterdam is dated 1610 and commonly described as Japanese tea from the Hi",
+        "translation": "Nenhuma bebida foi provada e nenhum local é endossado. Nenhum preço, hora de abertura ou menu é afirmado além de números indicativos comumente publicados. O primeiro carregamento documentado de chá VOC para Amsterdam é datado de 1610 e comumente desc"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · tea workshop host in De Pijp",
+        "translation": "- convidado fictício · anfitrião da oficina de chá em De Pijp"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Noor de Vries is a fictional guest and the workshop is invented.",
+        "translation": "Noor de Vries é um convidado fictício e a oficina é inventada."
+      },
+      {
+        "kind": "negation-review",
+        "source": "and the Van Gogh Museum require timed tickets booked in advance; they sell out. Do not plan to walk in",
+        "translation": "e o Museu Van Gogh exigem bilhetes cronometrados reservados com antecedência; eles vendem para fora."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Noor de Vries is a fictional guest and the workshop is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Noor de Vries é um convidado fictício e a oficina é inventada. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-barcelona-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "e57660be2e9ca0dc47c2170b9e3661755f841120da8f7ca4584a7cef4ea9aaf2",
+    "source_text_fields": 586,
+    "translated_fields": 586,
+    "link_elements_preserved": 46,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring",
+        "translation": "El anillo del canal del siglo XVII"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "— bread rubbed with ripe tomato, olive oil and salt. Not a topping; a preparation. Then",
+        "translation": "- pan frotado con tomate maduro, aceite de oliva y sal."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-barcelona-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "e57660be2e9ca0dc47c2170b9e3661755f841120da8f7ca4584a7cef4ea9aaf2",
+    "source_text_fields": 586,
+    "translated_fields": 586,
+    "link_elements_preserved": 46,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "[[58]]. Red vermouth over ice with",
+        "translation": "Vermute vermelho sobre gelo com"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 17th-century canal ring",
+        "translation": "O anel do canal do século XVII"
+      },
+      {
+        "kind": "number-review",
+        "source": "— in July 2024 protesters sprayed water at visitors on Las Ramblas [[54]]. And the city announced in June 2024 that it would",
+        "translation": "- em julho de 2024 manifestantes pulverizaram água em visitantes em Las Ramblas. E a cidade anunciou em junho de 2024 que iria"
+      },
+      {
+        "kind": "number-review",
+        "source": "Roughly noon to 2 pm, most of all on Sundays and holidays, before lunch. Red vermouth over ice with a slice of orange and a green olive, sometimes a splash of soda, with tinned seafood or anchovies. It is caffeine-free but alcoholic, so it is not the",
+        "translation": "Cerca de meio-dia às 14 horas, principalmente aos domingos e feriados, antes do almoço. Vermute vermelho sobre gelo com uma fatia de laranja e uma azeitona verde, às vezes um splash de soda, com frutos do mar ou anchovas. É livre de cafeína, mas alco"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · dessert stylist in Gràcia",
+        "translation": "- fictício convidado · stylist sobremesa em Gràcia"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Laia Martí is a fictional guest and the café is invented.",
+        "translation": "Laia Martí é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "negation-review",
+        "source": ", not stirred into it. Which puts it in the family your blog keeps collecting.",
+        "translation": "O que o coloca na família que o teu blogue continua a coleccionar."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Laia Martí is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Laia Martí é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      },
+      {
+        "kind": "negation-review",
+        "source": ", not the whole basilica. Gaudí died in 1926.",
+        "translation": "Gaudí morreu em 1926."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lisbon-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "d72fa717032b440d79a47b4edae24607d359bf537f5424e7e3ccf47397bd466a",
+    "source_text_fields": 564,
+    "translated_fields": 564,
+    "link_elements_preserved": 52,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ", top five per person",
+        "translation": ", superior 5 por persona"
+      },
+      {
+        "kind": "number-review",
+        "source": "Arroz doce / leite-creme",
+        "translation": "Arroz 12 / leite-creme"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lisbon-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "d72fa717032b440d79a47b4edae24607d359bf537f5424e7e3ccf47397bd466a",
+    "source_text_fields": 564,
+    "translated_fields": 564,
+    "link_elements_preserved": 52,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · café editor in Príncipe Real",
+        "translation": "- convidado fictício · editor de café em Príncipe Real"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Inês Carvalho is a fictional guest and the café is invented.",
+        "translation": "Inês Carvalho é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Inês Carvalho is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Inês Carvalho é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-marrakech-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "6e4d5590ecb6e4dbdce57b8ec98f0fd0d2c0ff0fbbe21df3809eca762f9ee69a",
+    "source_text_fields": 553,
+    "translated_fields": 553,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "No. Tea is not grown in Morocco. The base is Chinese gunpowder green tea, introduced into North Africa by the British in the 18th and 19th centuries. Morocco is the world's largest importer of Chinese tea — around 91,393 tonnes in 2025, about 21.8% o",
+        "translation": "No. El té no se cultiva en Marruecos. La base es el té verde pólvora chino, introducido en el norte de África por los británicos en los siglos XVIII y XIX. Marruecos es el mayor importador mundial de té chino - alrededor de 91.393 toneladas en 2025, "
+      },
+      {
+        "kind": "number-review",
+        "source": "No drink was tasted and no venue is endorsed. No price, opening hour or menu is asserted. Moroccan mint tea uses Chinese gunpowder green tea, introduced into North Africa by the British in the 18th–19th centuries; tea is not grown in Morocco. Morocco",
+        "translation": "No se probó ninguna bebida y ningún lugar está respaldado. No hay precio, hora de apertura o menú se afirma. El té de menta marroquí utiliza té verde pólvora chino, introducido en el norte de África por los británicos en los siglos XVIII-19; el té no"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Three ways. It has enjoyed protection as part of Morocco's artistic heritage since 1922. In 2001 UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity — the first urban space to receive that designation. In 2008 it was fo",
+        "translation": "Desde 1922, ha gozado de protección como parte del patrimonio artístico de Marruecos. En 2001 la UNESCO lo proclamó una obra maestra del Patrimonio Oral e Intangible de la Humanidad, el primer espacio urbano para recibir esa designación. En 2008 fue "
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-marrakech-matcha-local-on-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "6e4d5590ecb6e4dbdce57b8ec98f0fd0d2c0ff0fbbe21df3809eca762f9ee69a",
+    "source_text_fields": 553,
+    "translated_fields": 553,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "No. Tea is not grown in Morocco. The base is Chinese gunpowder green tea, introduced into North Africa by the British in the 18th and 19th centuries. Morocco is the world's largest importer of Chinese tea — around 91,393 tonnes in 2025, about 21.8% o",
+        "translation": "Não. O chá não é cultivado em Marrocos. A base é chá verde pólvora chinesa, introduzido no Norte de África pelos britânicos nos séculos XVIII e XIX. Marrocos é o maior importador mundial de chá chinês - cerca de 91.393 toneladas em 2025, cerca de 21,"
+      },
+      {
+        "kind": "number-review",
+        "source": "Three ways. It has enjoyed protection as part of Morocco's artistic heritage since 1922. In 2001 UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity — the first urban space to receive that designation. In 2008 it was fo",
+        "translation": "Em 2001, a UNESCO proclamou-a como obra-prima do Património Oral e Imaterial da Humanidade - o primeiro espaço urbano a receber essa designação. Em 2008 foi dobrado na Lista de Representantes. O programa Masterpiece precede a convenção de heranças in"
+      },
+      {
+        "kind": "number-review",
+        "source": "No drink was tasted and no venue is endorsed. No price, opening hour or menu is asserted. Moroccan mint tea uses Chinese gunpowder green tea, introduced into North Africa by the British in the 18th–19th centuries; tea is not grown in Morocco. Morocco",
+        "translation": "Nenhuma bebida foi provada e nenhum local é endossado. Nenhum preço, hora de abertura ou menu é afirmado. Chá de hortelã marroquino usa chá verde de pólvora chinesa, introduzido no norte da África pelos britânicos nos séculos XVIII-19; chá não é cult"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "— fictional guest · pastry host in Gueliz",
+        "translation": "- convidado fictício · anfitrião de pastelaria em Gueliz"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Yasmina El Fassi is a fictional guest and the café is invented.",
+        "translation": "Yasmina El Fassi é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Yasmina El Fassi is a fictional guest and the café is invented. Matcha Maya has no human biography and has made no visits.",
+        "translation": "Yasmina El Fassi é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana e não fez visitas."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
