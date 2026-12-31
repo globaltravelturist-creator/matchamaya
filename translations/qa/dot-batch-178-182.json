@@ -1,0 +1,224 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/melbourne-matcha-interview-with-local.html",
+    "lang": "es",
+    "source_sha256": "d725fd6c6704e24375a42a8e80a562ba365590fa1b79ee19f01db72d9a0362e2",
+    "source_text_fields": 97,
+    "translated_fields": 97,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/melbourne-matcha-interview-with-local.html",
+    "lang": "pt-br",
+    "source_sha256": "d725fd6c6704e24375a42a8e80a562ba365590fa1b79ee19f01db72d9a0362e2",
+    "source_text_fields": 97,
+    "translated_fields": 97,
+    "link_elements_preserved": 4,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Sora Nguyen, a fictional tea buyer and café trainer in Fitzroy, Melbourne.",
+        "translation": "Sora Nguyen, uma compradora de chá fictício e treinador de café em Fitzroy, Melbourne."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Finally, record what you do not know. If a venue cannot confirm sourcing, say so. If a local guest is fictional, say so. If a recommendation came from one visit, describe it as one visit. This honesty protects the MATCHA MAYA voice and makes the blog",
+        "translation": "Por fim, grave o que você não sabe. Se um local não pode confirmar o sourcing, diga. Se um convidado local é fictício, diga-o. Se uma recomendação veio de uma visita, descreva-a como uma visita. Esta honestidade protege a voz MAYA MAYA MATHA e torna "
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
+    "lang": "es",
+    "source_sha256": "b2b4c8026d708a7d047afb0f21c7f02dc420e55755ea7b35f60e57d631a7f791",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
+    "lang": "pt-br",
+    "source_sha256": "b2b4c8026d708a7d047afb0f21c7f02dc420e55755ea7b35f60e57d631a7f791",
+    "source_text_fields": 111,
+    "translated_fields": 111,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Only cash is accepted. They close as soon as the tea is out, which is usually by 3pm",
+        "translation": "Apenas dinheiro é aceito. Eles fecham assim que o chá é para fora, que é geralmente por 03:00"
+      },
+      {
+        "kind": "number-review",
+        "source": "unless they say so. Weekday mornings between 10am and 12pm is when you will find it is not busy.",
+        "translation": "A não ser que o digam. As manhãs de dia da semana entre as 10h00 e as 12h00 é quando você descobrirá que não está ocupado."
+      },
+      {
+        "kind": "number-review",
+        "source": "Morning (10am):",
+        "translation": "Bom dia (10h00):"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-grades-explained-ceremonial-vs.html",
+    "lang": "es",
+    "source_sha256": "f7f9e8a8efe47154abaeb1f27fbc27ca2c56faed46725ad8f53e572b9d886018",
+    "source_text_fields": 154,
+    "translated_fields": 154,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "¥600–¥1,200 for every 30g ($4–$10)",
+        "translation": "600 yenes, 1.200 dólares por cada 30g (4 dólares)"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-grades-explained-ceremonial-vs.html",
+    "lang": "pt-br",
+    "source_sha256": "f7f9e8a8efe47154abaeb1f27fbc27ca2c56faed46725ad8f53e572b9d886018",
+    "source_text_fields": 154,
+    "translated_fields": 154,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "If you see it for less than $3 for 30g, this can be a sign that it is just green tea powder that has been dried and colored with food dye. This is not real matcha.",
+        "translation": "Se você vê-lo por menos de US $ 3 por 30g, este pode ser um sinal de que é apenas pó de chá verde que foi seco e colorido com corante alimentar."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/the-ultimate-global-matcha-guide-where.html",
+    "lang": "es",
+    "source_sha256": "9a0994b62f960ff9a6f84b2a1e3c1098fea8ee77a4672272b1cae8ac8e8ed870",
+    "source_text_fields": 110,
+    "translated_fields": 110,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/the-ultimate-global-matcha-guide-where.html",
+    "lang": "pt-br",
+    "source_sha256": "9a0994b62f960ff9a6f84b2a1e3c1098fea8ee77a4672272b1cae8ac8e8ed870",
+    "source_text_fields": 110,
+    "translated_fields": 110,
+    "link_elements_preserved": 0,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/how-to-start-matcha-travel-blog-from.html",
+    "lang": "es",
+    "source_sha256": "8186de32d5cca362e35364147523dd09e4e1b39601d2d22bd02cecd0e5645389",
+    "source_text_fields": 224,
+    "translated_fields": 224,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Shading · the checkable five",
+        "translation": "crecer en la sombra · la facturación 5"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/how-to-start-matcha-travel-blog-from.html",
+    "lang": "pt-br",
+    "source_sha256": "8186de32d5cca362e35364147523dd09e4e1b39601d2d22bd02cecd0e5645389",
+    "source_text_fields": 224,
+    "translated_fields": 224,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "— seventy-five dead links from one template, four slugs that hid their cities, ten duplicate clusters, three continent hubs frozen for five months, and an AI persona given a university degree she never had. Here is the checklist that would have preve",
+        "translation": "- 75 ligações mortas de um modelo, quatro lesmas que esconderam as suas cidades, dez grupos duplicados, três centros do continente congelados durante cinco meses, e uma personalidade da IA deu um diploma universitário que nunca teve."
+      },
+      {
+        "kind": "number-review",
+        "source": "PART FIVE",
+        "translation": "5a PARTE"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "created by Beach Lover Global Traveler. Neither has travelled anywhere. This page is a method write-up drawn from a documented audit of this blog’s own sitemap and post bodies.",
+        "translation": "criado por Beach Lover Global Traveler Esta página é um método de escrita elaborado a partir de uma auditoria documentada do sitemap e dos corpos de postagem deste blog."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Some pages named a fictional café owner without labelling them fictional at all — a named person at a real address, presented as real.",
+        "translation": "Algumas páginas nomearam um proprietário de um café fictício sem rotulá-las fictícias - uma pessoa nomeada em um endereço real, apresentado como real."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "State the persona is synthetic, state the guest is fictional, state no visit occurred.",
+        "translation": "Estado a persona é sintética, estado o convidado é fictício, estado nenhuma visita ocorreu."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "You can, if you disclose it plainly and give it no fabricated biography. State that it is synthetic, that guests are fictional, and that no visit occurred. In structured data use Organization as author with a description rather than Person.",
+        "translation": "Você pode, se você divulgá-lo claramente e dar-lhe nenhuma biografia fabricada. Diga que é sintético, que os hóspedes são fictícios, e que nenhuma visita ocorreu. Em dados estruturados usar Organização como autor com uma descrição em vez de Pessoa."
+      },
+      {
+        "kind": "negation-review",
+        "source": "created by Beach Lover Global Traveler. Neither has travelled anywhere. This page is a method write-up drawn from a documented audit of this blog’s own sitemap and post bodies — the failure counts cited are real and were verified against that file.",
+        "translation": "criado por Beach Lover Global Traveler Esta página é um método de escrita desenhado a partir de uma auditoria documentada do sitemap e dos corpos de postagem deste blog - as contagens de falhas citadas são reais e foram verificadas contra esse arquiv"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
