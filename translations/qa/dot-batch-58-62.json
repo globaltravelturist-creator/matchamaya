@@ -1,0 +1,254 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-uk-afternoon-tea-meets-green.html",
+    "lang": "es",
+    "source_sha256": "8180031f3eac9c53c9d557edb2c0307d69ee202201defef45a4b857837eca55e",
+    "source_text_fields": 292,
+    "translated_fields": 292,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited the UK, met a barista, or eaten a scone.",
+        "translation": "Tampoco ha visitado el Reino Unido, conocido a un barista, o ha comido un scone."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited the UK, met a barista, or tasted anything.",
+        "translation": "Tampoco ha visitado el Reino Unido, ha conocido a un barista, o ha probado nada."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-uk-afternoon-tea-meets-green.html",
+    "lang": "pt-br",
+    "source_sha256": "8180031f3eac9c53c9d557edb2c0307d69ee202201defef45a4b857837eca55e",
+    "source_text_fields": 292,
+    "translated_fields": 292,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "⚠️ Three NYC venues removed",
+        "translation": "3 locais NYC removidos"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-spain-story-of-sunshine.html",
+    "lang": "es",
+    "source_sha256": "aaab71f07986b176dcead0a3cc310a9782f1b7ea2d6f215516fe2e5e381bc78a",
+    "source_text_fields": 339,
+    "translated_fields": 339,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited Spain, met a barista, or dipped a churro in anything.",
+        "translation": "Tampoco ha visitado España, ha conocido a un barista, o ha movido un churro en nada."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Two things, and neither is a meal format with a stand.",
+        "translation": "Dos cosas, y tampoco es un formato de comida con un stand."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-spain-story-of-sunshine.html",
+    "lang": "pt-br",
+    "source_sha256": "aaab71f07986b176dcead0a3cc310a9782f1b7ea2d6f215516fe2e5e381bc78a",
+    "source_text_fields": 339,
+    "translated_fields": 339,
+    "link_elements_preserved": 21,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "The 5–7pm snack, because dinner is late",
+        "translation": "O lanche das 17h00, porque o jantar está atrasado"
+      },
+      {
+        "kind": "number-review",
+        "source": "A café that looks quiet at 1pm may be full at 4pm and again at 11pm.",
+        "translation": "Um café que pareça tranquilo às 13h pode estar cheio às 16h e novamente às 23h."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-france-story-of-elegance.html",
+    "lang": "es",
+    "source_sha256": "8c95c786328164f7fe6d9e0d2b15ccf334d93b3d492631763a73488608ceebb9",
+    "source_text_fields": 369,
+    "translated_fields": 369,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited France, met a pâtissière, or eaten an éclair.",
+        "translation": "Tampoco ha visitado Francia, se ha reunido con una pâtissière, o ha comido un éclair."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Three were named and all removed. One was invented inside the page's own arrival narrative. One could not be verified. One — KAGE — appears in this blog's Belgium batch as a Brussels venue with a nearly identical description.",
+        "translation": "Tres fueron nombrados y todos eliminados. Uno fue inventado dentro de la narrativa de llegada propia de la página. Uno - KAGE - aparece en el lote belga de este blog como un lugar de Bruselas con una descripción casi idéntica."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Neither has visited France, met a pâtissière, or tasted anything.",
+        "translation": "Tampoco ha visitado Francia, ha conocido un pâtissière, o ha probado nada."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-france-story-of-elegance.html",
+    "lang": "pt-br",
+    "source_sha256": "8c95c786328164f7fe6d9e0d2b15ccf334d93b3d492631763a73488608ceebb9",
+    "source_text_fields": 369,
+    "translated_fields": 369,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Caramelised, extremely fatty",
+        "translation": "De teor, em peso, de matérias gordas, superior a 10 %"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 4pm snack, largely for children",
+        "translation": "O lanche das 16h00, em grande parte para crianças"
+      },
+      {
+        "kind": "number-review",
+        "source": "The 5–7pm snack, dinner is late",
+        "translation": "O lanche das 17h00, o jantar está atrasado."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "One was the invented shop from the fabricated arrival narrative. One could not be verified.",
+        "translation": "Uma foi a loja inventada da narrativa de chegada fabricada."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-brazil-story-of-passion.html",
+    "lang": "es",
+    "source_sha256": "99ac78b7aae06d4b3f680bae38c09f8e2269268f2794a40aa4fce3a0a60aa23e",
+    "source_text_fields": 357,
+    "translated_fields": 357,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Siglo XX"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Not one district. Agriculture, then urban migration",
+        "translation": "Agricultura, luego migración urbana"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-brazil-story-of-passion.html",
+    "lang": "pt-br",
+    "source_sha256": "99ac78b7aae06d4b3f680bae38c09f8e2269268f2794a40aa4fce3a0a60aa23e",
+    "source_text_fields": 357,
+    "translated_fields": 357,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Século XX"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-stories-around-world-complete.html",
+    "lang": "es",
+    "source_sha256": "c071c91268ef059ce2acdaefadff9f9bdec49bb487f4f7388d9295c6bcd73c34",
+    "source_text_fields": 377,
+    "translated_fields": 377,
+    "link_elements_preserved": 70,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Matcha Maya and Luna Caju are AI influencer personas created by Beach Lover Global Traveler. Neither has travelled to the places indexed here, visited any café, or tasted any drink. Every link in this index resolves to a published page on this blog.",
+        "translation": "Matcha Maya y Luna Caju son personas de influencia de AI creadas por Beach Lover Global Traveler . Tampoco ha viajado a los lugares indizados aquí, visitado cualquier café, o probado cualquier bebida. Cada enlace en este índice se resuelve a una pági"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-stories-around-world-complete.html",
+    "lang": "pt-br",
+    "source_sha256": "c071c91268ef059ce2acdaefadff9f9bdec49bb487f4f7388d9295c6bcd73c34",
+    "source_text_fields": 377,
+    "translated_fields": 377,
+    "link_elements_preserved": 70,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Maya, fifty-six links is a lot to hand someone. Where should they actually start?",
+        "translation": "Maya, 56 links é muito para entregar a alguém."
+      },
+      {
+        "kind": "number-review",
+        "source": "that work in all fifty-six pages.",
+        "translation": "que funcionam em 56 páginas."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
