@@ -1,0 +1,326 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/new-innovative-matcha-products-in.html",
+    "lang": "es",
+    "source_sha256": "f1e5248fbf038aea9a1e8731c4bf92caf0bd07f5f6f912920e740c87537acaf9",
+    "source_text_fields": 455,
+    "translated_fields": 455,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "From the 12th century",
+        "translation": "Del siglo XII"
+      },
+      {
+        "kind": "number-review",
+        "source": "Late 20th century",
+        "translation": "finales del siglo XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Siglo XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "Founded in Patras in the mid-1990s, so roughly thirty years. Store counts change; treat both figures as approximate",
+        "translation": "Fundada en Patras a mediados de los años noventa, tan aproximadamente treinta años. La tienda cuenta el cambio; tratar ambas figuras como aproximadas"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "is endemic to Crete alone. Both are caffeine-free, both are genuinely local, and neither is a wellness product. References:",
+        "translation": "es endémica de Creta sola. Ambos son libres de cafeína, ambos son genuinamente locales, y tampoco es un producto de bienestar. Referencias:"
+      },
+      {
+        "kind": "negation-review",
+        "source": "Both are endemic and genuinely local. Matcha is neither.",
+        "translation": "Ambos son endémicos y genuinamente locales."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/new-innovative-matcha-products-in.html",
+    "lang": "pt-br",
+    "source_sha256": "f1e5248fbf038aea9a1e8731c4bf92caf0bd07f5f6f912920e740c87537acaf9",
+    "source_text_fields": 455,
+    "translated_fields": 455,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "🌿 Two endemic caffeine-free herbs",
+        "translation": "2 ervas sem cafeína endêmicas"
+      },
+      {
+        "kind": "number-review",
+        "source": "From the 12th century",
+        "translation": "A partir do século XII"
+      },
+      {
+        "kind": "number-review",
+        "source": "Late 20th century",
+        "translation": "Final do século XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Século XX"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Both are endemic and genuinely local. Matcha is neither.",
+        "translation": "Ambos são endêmicos e genuinamente locais."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-germany-english.html",
+    "lang": "es",
+    "source_sha256": "f1da12badd7402220fed70775fa43049be20c7235883113a642d48fa71c5e166",
+    "source_text_fields": 450,
+    "translated_fields": 450,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ", ~3 km south. Tram 6 to Hbf, ~15 min",
+        "translation": "Tram 6 a Hbf, ~15 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~15 km. S13 or S19 to Hbf, ~15 min",
+        "translation": "S13 o S19 a Hbf, ~15 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~13 km east. Shuttle to Hbf, ~25 min",
+        "translation": ", ~13 km al este."
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~9 km north. S2 to Hbf, ~20 min",
+        "translation": "S2 a Hbf, ~20 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~8 km north. S11 to Hbf, ~15 min",
+        "translation": "S11 a Hbf, ~15 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~12 km SW. S8 or S9 to Hbf, ~15 min",
+        "translation": "S8 o S9 a Hbf, ~15 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~8 km. S1 to Hbf, ~25 min",
+        "translation": "S1 a Hbf, ~25 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~11 km north. S5 to Hbf, ~20 min",
+        "translation": "S5 a Hbf, ~20 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~13 km south. S2 or S3 to Hbf, ~30 min",
+        "translation": "S2 o S3 a Hbf, ~30 min"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Germany invented the paper coffee filter in Dresden in 1908. East Frisia drinks more tea per capita than anywhere on earth — and forbids stirring the rock sugar. Neither is in a matcha guide. Both should be. 🍵",
+        "translation": "Alemania inventó el filtro de café de papel en Dresden en 1908. Este Frisia bebe más té per cápita que cualquier lugar en la tierra - y prohíbe agitar el azúcar de roca. Tampoco está en una guía de matcha."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-germany-english.html",
+    "lang": "pt-br",
+    "source_sha256": "f1da12badd7402220fed70775fa43049be20c7235883113a642d48fa71c5e166",
+    "source_text_fields": 450,
+    "translated_fields": 450,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "⚠️ Four errors corrected",
+        "translation": "4 erros corrigidos"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-italy.html",
+    "lang": "es",
+    "source_sha256": "8d3ac4eec643256ece4d17240e5617cac0d74a4af6d5f5de8e948dc2c20737b5",
+    "source_text_fields": 480,
+    "translated_fields": 480,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ", ~4 km. Tram T2 to centre, ~20 min",
+        "translation": "Tram T2 al centro, ~20 min"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "You drink the hot coffee and chocolate through the cold cream. You do not stir it.",
+        "translation": "Bebes el café caliente y el chocolate a través de la crema fría."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-italy.html",
+    "lang": "pt-br",
+    "source_sha256": "8d3ac4eec643256ece4d17240e5617cac0d74a4af6d5f5de8e948dc2c20737b5",
+    "source_text_fields": 480,
+    "translated_fields": 480,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "⚠️ Three errors corrected",
+        "translation": "3 erros corrigidos"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-with-20-interviews.html",
+    "lang": "es",
+    "source_sha256": "9d1d1923a7ca7e084fc1563b1580da1a6f386fb98fdb846cf953d0c91070c790",
+    "source_text_fields": 466,
+    "translated_fields": 466,
+    "link_elements_preserved": 42,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "fourteen of these twenty places are Lisbon or Porto suburbs",
+        "translation": "14 de estos veinte lugares son los suburbios de Lisboa o Oporto"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~7 km. Metro red line, change for Baixa-Chiado, ~25 min",
+        "translation": "Metro línea roja, cambio para Baixa-Chiado, ~25 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~11 km. Metro E to Trindade, ~30 min",
+        "translation": "Metro E a Trindade, ~30 min"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": ", ~70 min total. Not Porto metro alone",
+        "translation": "-70 min en total."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-with-20-interviews.html",
+    "lang": "pt-br",
+    "source_sha256": "9d1d1923a7ca7e084fc1563b1580da1a6f386fb98fdb846cf953d0c91070c790",
+    "source_text_fields": 466,
+    "translated_fields": 466,
+    "link_elements_preserved": 42,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "fourteen of these twenty places are Lisbon or Porto suburbs",
+        "translation": "14 destes vinte lugares são subúrbios de Lisboa ou Porto"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-into-20-biggest-cities.html",
+    "lang": "es",
+    "source_sha256": "73eec179f7ce12ef1decc97256f3d4abc3d50a6a72f790a9912298e990c8cdde",
+    "source_text_fields": 444,
+    "translated_fields": 444,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": ", ~12 km. Rodalies train to Passeig de Gràcia, ~25 min",
+        "translation": "Tren de Rodalies a Passeig de Gràcia, ~25 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~8 km. Cercanías C1 train, ~12 min",
+        "translation": "Cercanías C1 tren, ~12 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~8 km. EMT A1 bus, ~15 min",
+        "translation": "EMT A1 bus, ~15 min"
+      },
+      {
+        "kind": "number-review",
+        "source": ", ~8 km west. Metro L3 or L5 to Colón",
+        "translation": "Metro L3 o L5 a Colón"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-into-20-biggest-cities.html",
+    "lang": "pt-br",
+    "source_sha256": "73eec179f7ce12ef1decc97256f3d4abc3d50a6a72f790a9912298e990c8cdde",
+    "source_text_fields": 444,
+    "translated_fields": 444,
+    "link_elements_preserved": 43,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
