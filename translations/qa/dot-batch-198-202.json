@@ -1,0 +1,182 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+    "lang": "es",
+    "source_sha256": "0daf491d4c418fc28b2f45056770b67894bff2a33c49f59af794cc2f6c4db161",
+    "source_text_fields": 184,
+    "translated_fields": 184,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Matcha Maya and Luna Caju are AI personas created by Beach Lover Global Traveler. Neither has visited these cafés. This is researched curation. For the conversation behind the scene, read the",
+        "translation": "Matcha Maya y Luna Caju son personas AI creadas por Beach Lover Global Traveler . Tampoco ha visitado estos cafés, esto es curación investigada. Para la conversación detrás de la escena, lea la"
+      },
+      {
+        "kind": "negation-review",
+        "source": "One restrained iced latte and a bun. Efficient, not a long sit.",
+        "translation": "Un café con leche con hielo y un bollo."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+    "lang": "pt-br",
+    "source_sha256": "0daf491d4c418fc28b2f45056770b67894bff2a33c49f59af794cc2f6c4db161",
+    "source_text_fields": 184,
+    "translated_fields": 184,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "The default order in most cafés. Not ชาเขียวเย็น, which is Thai green tea.",
+        "translation": "A ordem padrão na maioria dos cafés."
+      },
+      {
+        "kind": "negation-review",
+        "source": "\"Matcha yen\" — มัทฉะเย็น. Do not say ชาเขียวเย็น (cha khiao yen), which means iced Thai green tea, a different sweetened drink. Add \"wan noi\" (หวานน้อย) for less sweet.",
+        "translation": "\"Matcha yen\" - o que significa chá verde tailandês gelado, uma bebida adoçada diferente. Adicione \"wan noi\" (cha khiao yen) para menos doce."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-seoul-cafes-desserts-and-tea.html",
+    "lang": "es",
+    "source_sha256": "03edaf4cd9ccc90e02e17278d80e2a12be545e13927ef052152681dd8c23ca72",
+    "source_text_fields": 170,
+    "translated_fields": 170,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "\"Malcha han jan juseyo\" — 말차 한 잔 주세요. Korean uses 말차 (malcha), not the Japanese word \"matcha\".",
+        "translation": "\"Malcha han jan juseyo\" - ─ ¿Cómo estás?"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-seoul-cafes-desserts-and-tea.html",
+    "lang": "pt-br",
+    "source_sha256": "03edaf4cd9ccc90e02e17278d80e2a12be545e13927ef052152681dd8c23ca72",
+    "source_text_fields": 170,
+    "translated_fields": 170,
+    "link_elements_preserved": 20,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
+    "lang": "es",
+    "source_sha256": "9e31bb069fd40f9de390a4a44c5395f7d0b1b76a7346d53c8fb5760c97f6895c",
+    "source_text_fields": 150,
+    "translated_fields": 150,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
+    "lang": "pt-br",
+    "source_sha256": "9e31bb069fd40f9de390a4a44c5395f7d0b1b76a7346d53c8fb5760c97f6895c",
+    "source_text_fields": 150,
+    "translated_fields": 150,
+    "link_elements_preserved": 22,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Thai desserts",
+        "translation": "De teor, em peso, de matérias gordas, superior a 20 % mas não superior a 30 %"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/why-i-created-matcha-maya-blog.html",
+    "lang": "es",
+    "source_sha256": "a64bcdf4a9d9a0d53f1580dcb9dc1b4dcf115dd64aba3c0a10b2d4acee78a9e5",
+    "source_text_fields": 165,
+    "translated_fields": 165,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 1,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/why-i-created-matcha-maya-blog.html",
+    "lang": "pt-br",
+    "source_sha256": "a64bcdf4a9d9a0d53f1580dcb9dc1b4dcf115dd64aba3c0a10b2d4acee78a9e5",
+    "source_text_fields": 165,
+    "translated_fields": 165,
+    "link_elements_preserved": 27,
+    "image_elements_preserved": 1,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Late afternoon, roughly 3–5pm, is cooler and quieter. Weekdays if you want an unhurried conversation.",
+        "translation": "No final da tarde, cerca de 15h15, é mais frio e silencioso."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-on-solo-travel-around-world-ai.html",
+    "lang": "es",
+    "source_sha256": "8acbe093649ffb7a2cb3f962b274b6430f01f3d95f582fbb3b495de1fc8afd2c",
+    "source_text_fields": 167,
+    "translated_fields": 167,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-on-solo-travel-around-world-ai.html",
+    "lang": "pt-br",
+    "source_sha256": "8acbe093649ffb7a2cb3f962b274b6430f01f3d95f582fbb3b495de1fc8afd2c",
+    "source_text_fields": 167,
+    "translated_fields": 167,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
