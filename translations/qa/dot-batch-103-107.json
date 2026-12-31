@@ -1,0 +1,268 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/bogota-andean-cafes-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "7aeb29fef5c846965085c79eab6f9ca9f1e0a0f2d7403148b67367c9326cb54e",
+    "source_text_fields": 371,
+    "translated_fields": 371,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Both are genuinely Colombian, both are everywhere, neither is a wellness product.",
+        "translation": "Ambos son genuinamente colombianos, ambos están en todas partes, y tampoco es un producto de bienestar."
+      },
+      {
+        "kind": "negation-review",
+        "source": "Everyday starch and fried cheese dough. Salt and fat. Matcha after, not alongside a full plate",
+        "translation": "Todos los días almidón y masa frita de queso. Sal y grasa."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/bogota-andean-cafes-matcha-maya.html",
+    "lang": "pt-br",
+    "source_sha256": "7aeb29fef5c846965085c79eab6f9ca9f1e0a0f2d7403148b67367c9326cb54e",
+    "source_text_fields": 371,
+    "translated_fields": 371,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "oon TEEN-to",
+        "translation": "PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- 1995- PT- PT- 1995- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- 1995- PT- PT- PT- PT- 1995- PT- PT- PT- PT- 1995- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- PT- "
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Bogotá",
+        "translation": "Convidado fictício · Bogotá"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valentina Gómez is a fictional guest and the café is invented.",
+        "translation": "Valentina Gómez é uma convidada fictícia e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Valentina Gómez is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Valentina Gómez é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/bengaluru-garden-cafes-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "afc637dd40dcaae10f105fe146346bd17bead1f64d76c4121f8ad0e711320444",
+    "source_text_fields": 383,
+    "translated_fields": 383,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "rather than 100. Ideal matcha water is 70–80 °C, so cool slightly less than a sea-level guide says. A mild version of the correction that matters much more in Bogotá or Cusco. Reference:",
+        "translation": "agua de matcha ideal es de 70-80 °C, tan fresca ligeramente menos que una guía de nivel del mar dice. Una versión suave de la corrección que importa mucho más en Bogotá o Cusco. Referencia:"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/bengaluru-garden-cafes-matcha-maya.html",
+    "lang": "pt-br",
+    "source_sha256": "afc637dd40dcaae10f105fe146346bd17bead1f64d76c4121f8ad0e711320444",
+    "source_text_fields": 383,
+    "translated_fields": 383,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Bengaluru",
+        "translation": "Convidado fictício · Bengaluru"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Priya Nair is a fictional guest. She is not a real café owner in Indiranagar or anywhere else, and no such business is being recommended.",
+        "translation": "Priya Nair é uma convidada fictícia. Ela não é uma verdadeira dona de café em Indiranagar ou em qualquer outro lugar, e não tal negócio está sendo recomendado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Priya Nair is a fictional guest. She is not a real café owner in Indiranagar, and no business is being recommended. Matcha Maya has no human biography.",
+        "translation": "Priya Nair é uma convidada fictícia. Ela não é uma verdadeira dona de café em Indiranagar, e nenhum negócio está sendo recomendado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/alexandria-coastal-matcha-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "2f19af09067eb9b5478c67d41f106461dfc70193b1464648d74f8a6b2bbfc571",
+    "source_text_fields": 388,
+    "translated_fields": 388,
+    "link_elements_preserved": 30,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Roman-Egyptian catacombs, 2nd century AD. And the pillar is actually Diocletian's —",
+        "translation": "catacumbas romana-egipcia, siglo II d.C. Y el pilar es en realidad Diocleciano -"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/alexandria-coastal-matcha-matcha-maya.html",
+    "lang": "pt-br",
+    "source_sha256": "2f19af09067eb9b5478c67d41f106461dfc70193b1464648d74f8a6b2bbfc571",
+    "source_text_fields": 388,
+    "translated_fields": 388,
+    "link_elements_preserved": 30,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Roman-Egyptian catacombs, 2nd century AD. And the pillar is actually Diocletian's —",
+        "translation": "Catacumbas Romano-Egípcias, século II d.C. e o pilar é, na verdade, Diocleciano..."
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Alexandria",
+        "translation": "Convidado fictício · Alexandria"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Nour El-Masry is a fictional guest. She is not a real café owner in Stanley or anywhere else, and no such business is being recommended.",
+        "translation": "Nour El-Masry é uma convidada fictícia. Ela não é uma verdadeira dona de café em Stanley ou em qualquer outro lugar, e nenhum desses negócios está sendo recomendado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Nour El-Masry is a fictional guest. She is not a real café owner in Stanley, and no business is being recommended. Matcha Maya has no human biography.",
+        "translation": "Nour El-Masry é uma convidada fictícia. Ela não é uma verdadeira dona de café em Stanley, e nenhum negócio está sendo recomendado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-karachi-exploring.html",
+    "lang": "es",
+    "source_sha256": "949deb195bb5c45c51db5146517d389ab0edbbb79d79a6283a534e7e6582dcd5",
+    "source_text_fields": 364,
+    "translated_fields": 364,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-karachi-exploring.html",
+    "lang": "pt-br",
+    "source_sha256": "949deb195bb5c45c51db5146517d389ab0edbbb79d79a6283a534e7e6582dcd5",
+    "source_text_fields": 364,
+    "translated_fields": 364,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Karachi",
+        "translation": "Convidado fictício · Karachi"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zara Khan is a fictional guest. She is not a real café owner in Clifton or anywhere else, and no such business is being recommended.",
+        "translation": "Zara Khan é uma convidada fictícia. Ela não é uma verdadeira dona de café em Clifton ou em qualquer outro lugar, e nenhum desses negócios está sendo recomendado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Zara Khan is a fictional guest. She is not a real café owner in Clifton, and no business is being recommended. Matcha Maya has no human biography.",
+        "translation": "Zara Khan é uma convidada fictícia. Ela não é uma verdadeira dona de café em Clifton, e nenhum negócio está sendo recomendado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers.html",
+    "lang": "es",
+    "source_sha256": "eb766dff3e6dd26f8f790bc29bd0d794fedca37067f08222ca97281c71e9a2f3",
+    "source_text_fields": 378,
+    "translated_fields": 378,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Do not stir. Drink through the cream",
+        "translation": "Bebe a través de la crema"
+      },
+      {
+        "kind": "negation-review",
+        "source": "West, a separate café and cultural district. Not adjacent to Gulshan",
+        "translation": "Oeste, una cafetería y un distrito cultural separados."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers.html",
+    "lang": "pt-br",
+    "source_sha256": "eb766dff3e6dd26f8f790bc29bd0d794fedca37067f08222ca97281c71e9a2f3",
+    "source_text_fields": 378,
+    "translated_fields": 378,
+    "link_elements_preserved": 31,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "disclosure-review",
+        "source": "Fictional guest · Dhaka",
+        "translation": "Convidado fictício · Dhaka"
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Nusrat Rahman is a fictional guest and the café is invented.",
+        "translation": "Nusrat Rahman é um convidado fictício e o café é inventado."
+      },
+      {
+        "kind": "disclosure-review",
+        "source": "Nusrat Rahman is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+        "translation": "Nusrat Rahman é um convidado fictício e o café é inventado. Matcha Maya não tem biografia humana."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
