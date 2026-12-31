@@ -1,0 +1,160 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/ultimate-global-matcha-guide.html",
+    "lang": "es",
+    "source_sha256": "76a916fd61c32431a36d11d485973aecbdabbcbc706e2a637175f90448709006",
+    "source_text_fields": 331,
+    "translated_fields": 331,
+    "link_elements_preserved": 71,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "Matcha Maya and Luna Caju are AI influencer personas created by Beach Lover Global Traveler. Neither has travelled to the places described, visited any café, or tasted any drink. Every link on this page resolves to a published page on this blog.",
+        "translation": "Matcha Maya y Luna Caju son personas de influencia de AI creadas por Beach Lover Global Traveler . Tampoco ha viajado a los lugares descritos, visitado cualquier café, o probado cualquier bebida. Cada enlace en esta página se resuelve a una página pu"
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/ultimate-global-matcha-guide.html",
+    "lang": "pt-br",
+    "source_sha256": "76a916fd61c32431a36d11d485973aecbdabbcbc706e2a637175f90448709006",
+    "source_text_fields": 331,
+    "translated_fields": 331,
+    "link_elements_preserved": 71,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-europe-complete-guide.html",
+    "lang": "es",
+    "source_sha256": "855bb70167a3abd26039a03a6c93d6029c93f45c5625da361a99cd6c6e5729a1",
+    "source_text_fields": 325,
+    "translated_fields": 325,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Step inside a 19th-century Viennese coffeehouse or a sleek pastry atelier in Paris's Le Marais district, and you'll notice an intriguing green hue dominating the marble tables. Europe hasn't just adopted matcha – the continent's world-class bakers an",
+        "translation": "Entrar en una cafetería vienesa del siglo XIX o en un elegante taller de pastelería en el distrito de Le Marais de París, y notarás un intrigante tono verde dominando las mesas de mármol. Europa no acaba de adoptar matcha - los bakers y los baristas "
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-europe-complete-guide.html",
+    "lang": "pt-br",
+    "source_sha256": "855bb70167a3abd26039a03a6c93d6029c93f45c5625da361a99cd6c6e5729a1",
+    "source_text_fields": 325,
+    "translated_fields": 325,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-north-america-complete-guide.html",
+    "lang": "es",
+    "source_sha256": "7980f4c20b38360a078aed1a1d78dcd9164b2efe6fc809405e984c4d27c3cc06",
+    "source_text_fields": 139,
+    "translated_fields": 139,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-north-america-complete-guide.html",
+    "lang": "pt-br",
+    "source_sha256": "7980f4c20b38360a078aed1a1d78dcd9164b2efe6fc809405e984c4d27c3cc06",
+    "source_text_fields": 139,
+    "translated_fields": 139,
+    "link_elements_preserved": 14,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
+    "lang": "es",
+    "source_sha256": "1aa5ced7210a36c846fb65ba5d111e49998f2db46e87ae53cea78600da5ce2fa",
+    "source_text_fields": 204,
+    "translated_fields": 204,
+    "link_elements_preserved": 16,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
+    "lang": "pt-br",
+    "source_sha256": "1aa5ced7210a36c846fb65ba5d111e49998f2db46e87ae53cea78600da5ce2fa",
+    "source_text_fields": 204,
+    "translated_fields": 204,
+    "link_elements_preserved": 16,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-america-complete-guide.html",
+    "lang": "es",
+    "source_sha256": "08c6b1e16f012fb001ccf3b203fba56d8e906406f8f7052a5c1810629bcf1965",
+    "source_text_fields": 268,
+    "translated_fields": 268,
+    "link_elements_preserved": 40,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "A taste endorsement from a persona that hasn't tasted either.",
+        "translation": "Un aval de gusto de una persona que tampoco ha probado."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-america-complete-guide.html",
+    "lang": "pt-br",
+    "source_sha256": "08c6b1e16f012fb001ccf3b203fba56d8e906406f8f7052a5c1810629bcf1965",
+    "source_text_fields": 268,
+    "translated_fields": 268,
+    "link_elements_preserved": 40,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required"
+  }
+]
