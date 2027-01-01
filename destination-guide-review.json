@@ -10,46 +10,54 @@
   "new_guides": [
     {
       "path": "es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/index.html",
-      "title": "Matcha en Kioto y Uji: casas de té, dulces y ceremonia japonesa",
+      "title": "Kioto o Uji: cómo elegir una experiencia de matcha según el tiempo disponible",
       "source_links": [
-        "https://global.ippodo-tea.co.jp/pages/store-kyoto",
-        "https://global.kyoto.travel/en/faq/detail.php?faq_id=1087",
-        "https://www.city.uji.kyoto.jp/uploaded/attachment/40683.pdf",
-        "https://kyoto.travel/en/travel-inspiration/enjoying-kyogashi-the-traditional-sweets-of-kyoto/"
+        "https://www.marukyu-koyamaen.co.jp/english/motoan.html",
+        "https://www.kyototourism.org/en/column/45259/",
+        "https://www.kyoto-uji-kankou.or.jp/taihoan-en.html",
+        "https://www.kyototourism.org/en/sightseeing/24076/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/",
       "status": "new-original-public-source-research-not-personal-experience-noindex"
     },
     {
       "path": "es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/index.html",
-      "title": "Matcha en Singapur: cafeterías de té y un recorrido por centros hawker",
+      "title": "Dónde tomar matcha en el centro de Singapur: dos paradas y alternativas",
       "source_links": [
+        "https://www.hvala.com.sg/pages/hvala-locations",
+        "https://www.hvala.com.sg/pages/outlet-menu",
+        "https://www.nanasgreentea.com/blogs/shoplist",
+        "https://www.capitaland.com/sg/en/shop/malls/stores/nana-s-green-tea.html",
+        "https://journey.smrt.com.sg/journey/station_info/dhoby-ghaut/exits/",
         "https://matchaya.sg/pages/visit-us",
-        "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/",
-        "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/order-coffee-like-a-local/"
+        "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/",
       "status": "new-original-public-source-research-not-personal-experience-noindex"
     },
     {
       "path": "pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/index.html",
-      "title": "Matcha em Quioto e Uji: casas de chá, doces e cerimônia japonesa",
+      "title": "Quioto ou Uji: como escolher uma experiência de matcha conforme o tempo disponível",
       "source_links": [
-        "https://global.ippodo-tea.co.jp/pages/store-kyoto",
-        "https://global.kyoto.travel/en/faq/detail.php?faq_id=1087",
-        "https://www.city.uji.kyoto.jp/uploaded/attachment/40683.pdf",
-        "https://kyoto.travel/en/travel-inspiration/enjoying-kyogashi-the-traditional-sweets-of-kyoto/"
+        "https://www.marukyu-koyamaen.co.jp/english/motoan.html",
+        "https://www.kyototourism.org/en/column/45259/",
+        "https://www.kyoto-uji-kankou.or.jp/taihoan-en.html",
+        "https://www.kyototourism.org/en/sightseeing/24076/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/",
       "status": "new-original-public-source-research-not-personal-experience-noindex"
     },
     {
       "path": "pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/index.html",
-      "title": "Matcha em Singapura: cafeterias de chá e um roteiro pelos hawker centres",
+      "title": "Onde tomar matcha no centro de Singapura: duas paradas e alternativas",
       "source_links": [
+        "https://www.hvala.com.sg/pages/hvala-locations",
+        "https://www.hvala.com.sg/pages/outlet-menu",
+        "https://www.nanasgreentea.com/blogs/shoplist",
+        "https://www.capitaland.com/sg/en/shop/malls/stores/nana-s-green-tea.html",
+        "https://journey.smrt.com.sg/journey/station_info/dhoby-ghaut/exits/",
         "https://matchaya.sg/pages/visit-us",
-        "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/",
-        "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/order-coffee-like-a-local/"
+        "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/",
       "status": "new-original-public-source-research-not-personal-experience-noindex"
@@ -59,5 +67,6 @@
     "singapore": "After approval, distinguish new city guide from existing interview on local beverages; link region, destination directory and appropriate topic pages.",
     "kyoto": "After approval, link new Kyoto/Uji guide from Japan overview, tea/grade guide, and itinerary pages where relevant; keep held source as archive.",
     "sitemap": "Add approved new self-canonical reciprocal locales only; do not add archive or review copies, preserve current 413 eligible entries until approval."
-  }
+  },
+  "review_scope": "Distinct reader decision guides; verified operator, tourist association and mall information; no prices or claimed visits."
 }
