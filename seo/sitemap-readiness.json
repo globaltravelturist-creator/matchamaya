@@ -5,13 +5,16 @@
   "unique_source_articles": 210,
   "indexing_approved": 0,
   "eligible_for_sitemap": 0,
+  "eligible_for_image_sitemap": 0,
+  "original_cover_candidates": 420,
   "exclusion_reasons": {
     "review_noindex": 427,
-    "production_canonical_not_configured": 427,
     "editorial_approval_pending": 420,
     "interactive_qa_pending": 6,
     "semantic_review_flags": 184,
-    "numeric_review_flags": 174
+    "numeric_review_flags": 174,
+    "source_identity_review_required": 4,
+    "duplicate_preferred_canonical": 6
   },
   "notes": [
     "This unpublished review build is deliberately noindex. A public sitemap must not advertise these URLs.",

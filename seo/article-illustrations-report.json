@@ -1,6 +1,6 @@
 {
   "images": 420,
-  "total_bytes": 2662384,
+  "total_bytes": 2662375,
   "art_type": "original procedural editorial vector illustrations; not photographs",
   "width": 1200,
   "height": 675,
@@ -589,12 +589,12 @@
       "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
       "lang": "es",
       "image": "assets/illustrations/es/2026-07-matcha-in-singapore-gardens-skyscrapers.svg",
-      "alt": "Ilustración editorial: cuenco de matcha, hojas y jardín abstracto, en tonos verde bosque y coral. Tema: Singapur · Cultura del té.",
-      "title": "Singapur · Cultura del té — verde bosque y coral",
+      "alt": "Ilustración editorial: cuenco de matcha, hojas y jardín abstracto, en tonos verde bosque y coral. Tema: Canadá · Cultura del té.",
+      "title": "Canadá · Cultura del té — verde bosque y coral",
       "theme": "garden",
-      "subject": "Singapur",
-      "bytes": 5082,
-      "sha256": "b87d58c1936efc21c0a99562461efbf276bbfc9728c59a4d63a9e20cd429071c"
+      "subject": "Canadá",
+      "bytes": 5079,
+      "sha256": "b5f65c462a15f1001e41003f046161bc3712a379b9df2ae563df143a2ad642a5"
     },
     {
       "article": "es/articulos/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi/index.html",
@@ -3109,12 +3109,12 @@
       "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
       "lang": "pt-br",
       "image": "assets/illustrations/pt-br/2026-07-matcha-in-singapore-gardens-skyscrapers.svg",
-      "alt": "Ilustração editorial: tigela de matcha, folhas e jardim abstrato, em tons de verde-pinho e rosa. Tema: Singapura · Cultura do chá.",
-      "title": "Singapura · Cultura do chá — verde-pinho e rosa",
+      "alt": "Ilustração editorial: tigela de matcha, folhas e jardim abstrato, em tons de verde-pinho e rosa. Tema: Canadá · Cultura do chá.",
+      "title": "Canadá · Cultura do chá — verde-pinho e rosa",
       "theme": "garden",
-      "subject": "Singapura",
-      "bytes": 5092,
-      "sha256": "8da71c9d43d1582cba5b4adf14c9ca259c1cccff359dbe37af1fd22d4d0b407a"
+      "subject": "Canadá",
+      "bytes": 5086,
+      "sha256": "791469066206976f23e7cac0fedac95c15350a42609f11c4f357bfcc1c3b0c1a"
     },
     {
       "article": "pt-br/artigos/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi/index.html",

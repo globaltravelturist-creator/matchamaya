@@ -1,0 +1,84 @@
+{
+  "scope": "Only current public review copies, source originals retained in private backup; previous commits and signed provider tokens not revoked.",
+  "files": [
+    {
+      "file": "archive/batch-08/002.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "archive/batch-08/003.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "archive/batch-08/004.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "archive/batch-08/005.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "archive/batch-08/006.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "archive/batch-08/007.json",
+      "redacted_occurrences": 3
+    },
+    {
+      "file": "translations/es/batch-11/003.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/es/batch-11/004.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/es/batch-11/005.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/es/batch-11/006.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/es/batch-11/007.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/es/batch-11/008.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/003.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/004.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/005.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/006.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/007.md",
+      "redacted_occurrences": 1
+    },
+    {
+      "file": "translations/pt-br/batch-11/008.md",
+      "redacted_occurrences": 1
+    }
+  ],
+  "previous_live_preview_pages_with_signed_links": 12,
+  "main_branch_files_with_signed_links": 0,
+  "signed_media_credential_revocation": "not verified: no authorized provider account connection is available",
+  "history": "Do not assume removal from the latest file tree revokes an access token or removes it from older Git commits. Revoke in the original provider; history cleanup requires separate authorization.",
+  "private_source_backup": "Original private recovery archive retained separately.",
+  "new_generated_build_signed_media_urls": 0,
+  "new_generated_build_http_media_urls": 0
+}

@@ -13,7 +13,10 @@ for path in pages:
  if not d.xpath('//meta[@name="robots" and contains(@content,"noindex")]'):metadata.append(relative)
  ids=set(d.xpath('//@id'))|set(d.xpath('//a/@name'))
  for e in d.xpath('//script'):
-  if not (e.get('src') or '').endswith('assets/matcha.js'):scripts.append(relative)
+  if e.get('type')=='application/ld+json' and not e.get('src'):
+   try:json.loads(e.text or '')
+   except (ValueError,TypeError):scripts.append(relative)
+  elif not (e.get('src') or '').endswith('assets/matcha.js'):scripts.append(relative)
  for v in d.xpath('//@href|//@src'):
   if not v:continue
   s=urlsplit(v)

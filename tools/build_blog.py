@@ -8,6 +8,7 @@ from localize_links import rewrite
 from related_articles import recommendations
 from external_citations import improve, load_policy, citation_block
 from article_illustrations import build_illustrations
+from seo_metadata import apply_metadata,load_metadata,head_markup,article_review_notice
 LANGS = ('es','pt-br')
 L={
 'es':{'name':'Español','other':'Português','nav':'Explorar','intro':'Una taza, muchas historias','eyebrow':'MAGAZINE DE TÉ Y VIAJES','sub':'Descubre el mundo del matcha, desde sus orígenes y métodos hasta cafeterías, ciudades y conversaciones imaginadas.','all':'Todos los artículos','search':'Buscar por título, ciudad o tema…','filter':'Tema','found':'artículos encontrados','read':'Leer artículo','guide':'Guías','cities':'Ciudades y viajes','interviews':'Entrevistas','science':'Té y cafeína','culture':'Cultura y recetas','othercat':'Revista','calc':'Calculadora de cafeína','about':'Acerca de Matcha Maya','home':'Inicio','source':'Artículo original','related':'Sigue explorando','review':'EDICIÓN DE REVISIÓN · NO PUBLICADA','notice':'Traducción asistida por IA, pendiente de revisión editorial. Los diálogos ficticios y las limitaciones se indican en los artículos originales.','flag':'Este borrador contiene indicadores de revisión que deben comprobarse antes de publicar.','empty':'No hay resultados para esta búsqueda.','footer':'Matcha Maya · una revista de té, cultura y viajes','disclosure':'Algunos artículos utilizan personajes de IA y conversaciones ficticias. No deben confundirse con entrevistas reales ni visitas personales. Consulta la información y avisos del original.','calc_desc':'Estima un intervalo de cafeína a partir de gramos de matcha.','grams':'Gramos de matcha por bebida','servings':'Número de bebidas','mg':'mg aproximados','estimate':'Estimar','calc_note':'Estimación basada en el intervalo ilustrativo de 30–35 mg por gramo del artículo original. La cafeína real varía considerablemente según el producto y la preparación; no es una medición ni consejo médico.','remove':'Quitar','featured':'Empieza aquí','viewAll':'Ver los 210 artículos','about_desc':'Matcha Maya explora las tradiciones del té, los formatos modernos y el mundo que se abre alrededor de una taza.','noresults':'Mostrar todos','article_type':'Artículo','up':'Volver a todos los artículos','original_notice':'Enlace a la fuente en inglés.','flags':'Indicadores para revisar','interactive':'Las funciones interactivas del original necesitan una revisión independiente.'},
@@ -59,7 +60,7 @@ def sanitize(body,source):
         if not isinstance(e.tag,str):continue
         tag=e.tag.lower()
         if e is root:continue
-        if tag=='img' and credential_url(urljoin(source,e.get('src',''))):
+        if tag=='img' and (e.get('src')=='urn:matchamaya:redacted-signed-media' or credential_url(urljoin(source,e.get('src','')))):
             # Signed storage links are access credentials, not public artwork.
             # Do not publish them or retain the token in an attribute or report.
             # Keep the surrounding caption and rely on the new original cover.
@@ -97,7 +98,7 @@ def sanitize(body,source):
         if e.tag=='a' and e.get('href','').startswith(('http://','https://')):
             e.set('rel',' '.join(sorted({'noopener','noreferrer'} | (set((e.get('rel') or '').lower().split()) & {'nofollow','sponsored','ugc'}))))
     return ''.join(html.tostring(e,encoding='unicode',method='html') for e in root),removed
-def page(path,lang,title,desc,body,other,css=True,article=False):
+def page(path,lang,title,desc,body,other,css=True,article=False,article_data=None):
     loc=L[lang]; home=rel(path,f'{lang}/index.html');calc=rel(path,f'{lang}/calculator/index.html');about=rel(path,f'{lang}/about/index.html');switch=rel(path,other)
     altlang='pt-br' if lang=='es' else 'es'
     cssurl=rel(path,'assets/matcha.css');jsurl=rel(path,'assets/matcha.js');logo=rel(path,'assets/logo.svg')
@@ -105,7 +106,7 @@ def page(path,lang,title,desc,body,other,css=True,article=False):
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Matcha Maya</title><meta name="description" content="{esc(desc)}"><meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:site_name" content="Matcha Maya"><meta property="og:locale" content="{'es_ES' if lang=='es' else 'pt_BR'}">
-<link rel="alternate" hreflang="{lang}" href="./"><link rel="alternate" hreflang="{altlang}" href="{esc(switch)}">
+{head_markup(path,lang,title,desc,other,article_data)}
 <link rel="icon" type="image/svg+xml" href="{logo}"><link rel="stylesheet" href="{cssurl}"><script defer src="{jsurl}"></script></head>
 <body><a class="skip" href="#content">{loc['nav']}</a><header class="masthead"><div class="bar"><a href="{home}" class="brand"><img src="{logo}" alt="" width="42" height="42"><span>Matcha <b>Maya</b><small>{loc['eyebrow']}</small></span></a><nav aria-label="{loc['nav']}"><a href="{home}">{loc['nav']}</a><a href="{calc}">{loc['calc']}</a><a href="{about}">{loc['about']}</a></nav><a class="switch" href="{switch}" lang="{altlang}" hreflang="{altlang}">{loc['other']} ↗</a></div></header>
 <div class="reviewstrip">{loc['review']}</div><main id="content">{body}</main><footer><div><a class="brand-footer" href="{home}">Matcha Maya</a><p>{loc['footer']}</p><p class="fine">{loc['disclosure']}</p><a href="{about}">{loc['about']}</a></div><div class="footer-right"><a href="{switch}">{loc['other']} ↗</a><p class="fine">© Matcha Maya · Review edition</p></div></footer></body></html>'''
@@ -129,6 +130,7 @@ def build(repo,out,assets):
     citation_report=improve(posts,citation_policy)
     out.mkdir(parents=True,exist_ok=True);(out/'assets').mkdir(exist_ok=True)
     image_report=build_illustrations(posts,out)
+    metadata_report=apply_metadata(posts,load_metadata(policy.parent/'localized-metadata.json'))
     for f in assets.iterdir():
         if f.is_file():shutil.copy2(f,out/'assets'/f.name)
     def write(path,body):
@@ -139,7 +141,7 @@ def build(repo,out,assets):
       by_source={p['source']:p for p in posts[lang]}
       def card(p,frompath,featured=False):
         title=esc(p['title']);desc=esc(p['desc']);cat=esc(loc[p['category']]);link=esc(rel(frompath,p['route']))
-        return f'<article class="card" data-category="{p["category"]}" data-search="{esc(p["title"]+" "+p["desc"]+" "+p["source"])}"><div class="cardtop"><span class="category">{cat}</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="{link}">{title}</a></h3><p>{desc}</p><a class="read" href="{link}">{loc["read"]} <span aria-hidden="true">→</span></a></article>'
+        return f'<article class="card" data-category="{p["category"]}" data-search="{esc(p["source"])}"><div class="cardtop"><span class="category">{cat}</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="{link}">{title}</a></h3><p>{desc}</p><a class="read" href="{link}">{loc["read"]} <span aria-hidden="true">→</span></a></article>'
       featured=[]
       for token in ['matcha-grades-explained-what-ceremonial','ultimate-global-matcha-guide','slow-travel-in-brazil']:
         p=next((x for x in posts[lang] if token in x['source']),None)
@@ -154,11 +156,12 @@ def build(repo,out,assets):
         path=p['route'];related=[by_source[s] for s in related_map[p['source']]]
         art=p['illustration'];caption='Ilustración editorial original; no es una fotografía ni documenta una visita.' if lang=='es' else 'Ilustração editorial original; não é uma fotografia nem documenta uma visita.'
         figure=f'<figure class="article-cover"><img src="{esc(rel(path,art['path']))}" alt="{esc(art['alt'])}" title="{esc(art['title'])}" width="1200" height="675" decoding="async" fetchpriority="high"><figcaption>{caption}</figcaption></figure>'
+        dup_notice=article_review_notice(p,lang,rel(path,p['canonical_route']))
         qa=f'<div class="note"><b>{loc["notice"]}</b> {loc["flag"] if p["flags"] else ""} {loc["interactive"] if p["interactive"] else ""}</div>'
         if p['flags']:qa+=f'<div class="qa-count">{loc["flags"]}: {p["flags"]}</div>'
         relatedhtml=''.join(card(x,path) for x in related)
-        content=f'<article class="article-shell"><div class="breadcrumb"><a href="{rel(path,home)}">← {loc["up"]}</a><span>{loc[p["category"]]}</span></div><header class="article-head"><span class="category">{loc[p["category"]]}</span><h1>{esc(p["title"])}</h1><p class="dek">{esc(p["desc"])}</p><a class="source-link" href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a></header>{figure}{qa}<div class="article-body">{p["body"]}</div>{p["citations"]}<div class="source-bottom"><a href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a><p>{loc["original_notice"]}</p></div></article><section class="section related"><div class="section-head"><h2>{loc["related"]}</h2></div><div class="cards">{relatedhtml}</div></section>'
-        write(path,page(path,lang,p['title'],p['desc'],content,other[p['source']],article=True))
+        content=f'<article class="article-shell"><div class="breadcrumb"><a href="{rel(path,home)}">← {loc["up"]}</a><span>{loc[p["category"]]}</span></div><header class="article-head"><span class="category">{loc[p["category"]]}</span><h1>{esc(p["title"])}</h1><p class="dek">{esc(p["desc"])}</p><a class="source-link" href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a></header>{figure}{dup_notice}{qa}<div class="article-body">{p["body"]}</div>{p["citations"]}<div class="source-bottom"><a href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a><p>{loc["original_notice"]}</p></div></article><section class="section related"><div class="section-head"><h2>{loc["related"]}</h2></div><div class="cards">{relatedhtml}</div></section>'
+        write(path,page(path,lang,p['title'],p['desc'],content,other[p['source']],article=True,article_data=p))
       path=f'{lang}/about/index.html';content=f'<section class="simple"><div class="overline">{loc["eyebrow"]}</div><h1>{loc["about"]}</h1><p>{loc["about_desc"]}</p><div class="note">{loc["disclosure"]}</div><p>{loc["notice"]}</p><a class="primary" href="{rel(path,home)}">{loc["viewAll"]}</a></section>'
       write(path,page(path,lang,loc['about'],loc['about_desc'],content,f'{otherlang}/about/index.html'))
       path=f'{lang}/calculator/index.html';article=next(p for p in posts[lang] if 'caffeine-calculator-20-oz' in p['source'])
@@ -166,7 +169,8 @@ def build(repo,out,assets):
       citation_report['counts']['calculator_supplemental_links']=citation_report['counts'].get('calculator_supplemental_links',0)+calc_count
       content=f'<section class="simple calculator"><div class="overline">{loc["eyebrow"]}</div><h1>{loc["calc"]}</h1><p>{loc["calc_desc"]}</p><div class="calc-box"><label for="grams">{loc["grams"]}</label><input id="grams" type="number" min="0" max="20" step="0.1" value="2"><label for="servings">{loc["servings"]}</label><input id="servings" type="number" min="0" max="20" step="1" value="1"><button id="estimate" class="primary">{loc["estimate"]}</button><output id="calc-result" data-unit="{loc["mg"]}" aria-live="polite">60–70 {loc["mg"]}</output></div><div class="note">{loc["calc_note"]}</div>{calc_citations}<p><a href="{rel(path,article["route"])}">{loc["read"]}: {esc(article["title"])} →</a></p></section>'
       write(path,page(path,lang,loc['calc'],loc['calc_desc'],content,f'{otherlang}/calculator/index.html'))
-    root='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Matcha Maya — edition selector</title><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="assets/matcha.css"><link rel="icon" href="assets/logo.svg"></head><body class="landing"><main class="landing-inner"><div class="landing-brand"><img src="assets/logo.svg" alt="" width="80" height="80"><span class="overline">MATCHA MAYA · REVIEW EDITION</span><h1>Una taza.<br>Uma xícara.</h1><p>Dos idiomas, 210 historias.<br>Dois idiomas, 210 histórias.</p><div class="language-cards"><a href="es/index.html" lang="es"><span>ES</span><b>Español</b><small>210 artículos →</small></a><a href="pt-br/index.html" lang="pt-br"><span>BR</span><b>Português</b><small>210 artigos →</small></a></div><p class="fine">Unpublished review drafts · Rascunhos de revisão</p></div></main></body></html>'''
+    root='''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Matcha Maya — Español · Português</title><meta name="description" content="Matcha Maya en español y português do Brasil: té, cultura y viajes. Chá, cultura e viagens."><meta name="robots" content="noindex,nofollow">__ROOT_SEO__<link rel="stylesheet" href="assets/matcha.css"><link rel="icon" href="assets/logo.svg"></head><body class="landing"><main class="landing-inner"><div class="landing-brand"><img src="assets/logo.svg" alt="" width="80" height="80"><span class="overline">MATCHA MAYA · EDICIÓN / EDIÇÃO DE REVISÃO</span><h1>Una taza.<br>Uma xícara.</h1><p>Dos idiomas, 210 historias.<br>Dois idiomas, 210 histórias.</p><div class="language-cards"><a href="es/index.html" lang="es"><span>ES</span><b>Español</b><small>210 artículos →</small></a><a href="pt-br/index.html" lang="pt-br"><span>BR</span><b>Português</b><small>210 artigos →</small></a></div><p class="fine">Borradores de revisión · Rascunhos de revisão</p></div></main></body></html>'''
+    root=root.replace('__ROOT_SEO__',head_markup('index.html','es','Matcha Maya — Español · Português','Matcha Maya en español y português do Brasil: té, cultura y viajes. Chá, cultura e viagens.'))
     write('index.html',root)
     write('robots.txt','User-agent: *\nDisallow: /\n')
     # Preview inventory lists relative URLs, not misleading public/indexed sitemap.
@@ -176,6 +180,8 @@ def build(repo,out,assets):
     (out.parent/'seo/related-article-report.json').write_text(json.dumps(related_report,ensure_ascii=False,indent=2),encoding='utf8')
     (out.parent/'seo/external-citation-report.json').write_text(json.dumps(citation_report,ensure_ascii=False,indent=2),encoding='utf8')
     (out.parent/'seo/article-illustrations-report.json').write_text(json.dumps(image_report,ensure_ascii=False,indent=2),encoding='utf8')
+    (out.parent/'seo/localized-metadata-report.json').write_text(json.dumps(metadata_report,ensure_ascii=False,indent=2),encoding='utf8')
+    print('SEO metadata:',metadata_report['article_metadata_count'],metadata_report['duplicate_routes_canonicalized'],metadata_report['source_review_hold_routes'])
     print('Original image report:',image_report['images'],image_report['total_bytes'])
     print('External citations:',citation_report['counts'])
     print('Related article coverage:',related_report['unique_targets_per_language'])

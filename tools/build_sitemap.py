@@ -10,6 +10,7 @@ from urllib.parse import urlparse,urljoin,quote
 from lxml import html,etree
 SITEMAP='http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML='http://www.w3.org/1999/xhtml'
+IMAGE='http://www.google.com/schemas/sitemap-image/1.1'
 LANGS={'es','pt-br','x-default'}
 def normalize_lang(s):
     return s.lower().strip()
@@ -27,7 +28,7 @@ def read_page(site,route):
         l=normalize_lang(x.get('hreflang'));h=x.get('href','')
         if l in alternates:raise ValueError(f'Duplicate hreflang {l}: {route}')
         alternates[l]=h
-    return {'route':route,'language':normalize_lang(d.get('lang','')),'noindex':bool(re.search(r'\b(noindex|none)\b',robots)),'canonical':canonical,'hreflang':alternates,'title':d.xpath('string(//head/title)').strip(),'description':d.xpath('string(//head/meta[@name="description"]/@content)').strip()}
+    return {'route':route,'language':normalize_lang(d.get('lang','')),'noindex':bool(re.search(r'\b(noindex|none)\b',robots)),'canonical':canonical,'hreflang':alternates,'title':d.xpath('string(//head/title)').strip(),'description':d.xpath('string(//head/meta[@name="description"]/@content)').strip(),'covers':d.xpath('//figure[@class="article-cover"]/img/@src'),'duplicate_notice':bool(d.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," duplicate-notice ")]')),'source_review_hold':bool(d.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," content-review-hold ")]'))}
 def load_inventory(site,repo):
     inv=json.loads((site/'preview-inventory.json').read_text());routes=inv['routes']
     if len(routes)!=420 or len(set(routes))!=420:raise ValueError('Expected 420 unique article routes in this Matcha Maya review inventory')
@@ -53,6 +54,8 @@ def review(site,repo,out):
         p=read_page(site,row['route']);blocked=[]
         if p['noindex']:blocked.append('review_noindex')
         if not p['canonical']:blocked.append('production_canonical_not_configured')
+        if p['duplicate_notice']:blocked.append('duplicate_preferred_canonical')
+        if p['source_review_hold']:blocked.append('source_identity_review_required')
         if row['type']=='article':
             blocked.append('editorial_approval_pending')
             if row['numeric_flags']:blocked.append('numeric_review_flags')
@@ -69,7 +72,7 @@ def review(site,repo,out):
     # Never overwrite a human-reviewed worksheet; write a new review worksheet instead.
     if p.exists():p=out/'indexing-approval-current-review.csv'
     with p.open('w',encoding='utf8',newline='') as f:w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-    report={'status':'review_only_no_active_sitemap','candidate_pages':len(rows),'localized_article_pages':420,'unique_source_articles':210,'indexing_approved':0,'eligible_for_sitemap':0,'exclusion_reasons':reasons,'notes':['This unpublished review build is deliberately noindex. A public sitemap must not advertise these URLs.','An actual production base URL, reviewed editorial approval, self-canonical pages and valid language clusters are required before generation.','Google ranking updates do not require a special XML tag; quality and spam compliance must be established separately.']}
+    report={'status':'review_only_no_active_sitemap','candidate_pages':len(rows),'localized_article_pages':420,'unique_source_articles':210,'indexing_approved':0,'eligible_for_sitemap':0,'eligible_for_image_sitemap':0,'original_cover_candidates':sum(bool(read_page(site,row['route'])['covers']) for row in rows),'exclusion_reasons':reasons,'notes':['This unpublished review build is deliberately noindex. A public sitemap must not advertise these URLs.','An actual production base URL, reviewed editorial approval, self-canonical pages and valid language clusters are required before generation.','Google ranking updates do not require a special XML tag; quality and spam compliance must be established separately.']}
     (out/'sitemap-readiness.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     return report
 def validate_base(base,test=False):
@@ -92,6 +95,7 @@ def production(site,base,approvals,out,test=False):
         if row.get('quality_review')!='passed' or row.get('rights_and_disclosure_review')!='passed':raise ValueError('Missing explicit completed reviews: '+route)
         page=read_page(site,route);u=url_for(base,route)
         if page['noindex']:raise ValueError('Noindex page must not enter sitemap: '+route)
+        if page['duplicate_notice'] or page['source_review_hold']:raise ValueError('Duplicate or source identity hold cannot enter sitemap: '+route)
         if page['canonical']!=[u]:raise ValueError('Expected one absolute self-canonical URL: '+route)
         if not page['title'] or not page['description']:raise ValueError('Missing page title or description: '+route)
         if u in seen_url:raise ValueError('Duplicate canonical URL: '+u)
@@ -101,6 +105,13 @@ def production(site,base,approvals,out,test=False):
         if locale!='x-default' and page['language']!=locale:raise ValueError('HTML language mismatch: '+route)
         if page['hreflang'].get(locale)!=u:raise ValueError('Missing self hreflang: '+route)
         if set(page['hreflang'])-LANGS:raise ValueError('Unsupported hreflang: '+route)
+        if row.get('type')=='article':
+            if len(page['covers'])!=1:raise ValueError('Expected exactly one original image on approved article: '+route)
+            src=page['covers'][0];parsed=urlparse(src)
+            if parsed.scheme or parsed.netloc or parsed.query or parsed.fragment:raise ValueError('Cover must use a local public file: '+route)
+            image=(site/route).parent.joinpath(parsed.path).resolve()
+            if not image.is_relative_to(site.resolve()) or not image.is_file() or image.suffix.lower() not in {'.svg','.png','.jpg','.jpeg','.webp','.avif','.gif'}:raise ValueError('Missing or unsupported local cover: '+route)
+            page['image_url']=urljoin(base,quote(image.relative_to(site.resolve()).as_posix(),safe='/-%'))
         allowed[u]=(row,page)
     for u,(row,p) in allowed.items():
         for lang,target in p['hreflang'].items():
@@ -108,9 +119,16 @@ def production(site,base,approvals,out,test=False):
             partner,pp=allowed[target]
             if normalize_lang(partner['locale'])!=lang or pp['hreflang']!=p['hreflang']:raise ValueError('Hreflang cluster not reciprocal and complete: '+u)
             if row.get('type')=='article' and (not row.get('source_url') or partner.get('source_url')!=row.get('source_url')):raise ValueError('Article locale cluster must share the same canonical original source: '+u)
-    root=etree.Element('{%s}urlset'%SITEMAP,nsmap={None:SITEMAP,'xhtml':XHTML})
+    root=etree.Element('{%s}urlset'%SITEMAP,nsmap={None:SITEMAP,'xhtml':XHTML,'image':IMAGE})
+    image_root=etree.Element('{%s}urlset'%SITEMAP,nsmap={None:SITEMAP,'image':IMAGE})
+    image_count=0
     for u,(row,p) in sorted(allowed.items()):
         e=etree.SubElement(root,'{%s}url'%SITEMAP);etree.SubElement(e,'{%s}loc'%SITEMAP).text=u
+        if p.get('image_url'):
+            image_count+=1
+            image_node=etree.SubElement(e,'{%s}image'%IMAGE);etree.SubElement(image_node,'{%s}loc'%IMAGE).text=p['image_url']
+            separate=etree.SubElement(image_root,'{%s}url'%SITEMAP);etree.SubElement(separate,'{%s}loc'%SITEMAP).text=u
+            second=etree.SubElement(separate,'{%s}image'%IMAGE);etree.SubElement(second,'{%s}loc'%IMAGE).text=p['image_url']
         lastmod=row.get('lastmod','').strip()
         if lastmod:
             if row.get('lastmod_verified_significant','').lower()!='true':raise ValueError('Do not invent or refresh lastmod: '+u)
@@ -124,7 +142,12 @@ def production(site,base,approvals,out,test=False):
     # Check XML structure before writing any file.
     parsed=etree.fromstring(result);assert len(parsed.findall('{%s}url'%SITEMAP))==len(allowed)
     out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(result)
-    return {'status':'generated_locally_not_submitted','urls':len(allowed),'output':str(out)}
+    image_out=None
+    if image_count:
+        image_xml=etree.tostring(image_root,encoding='UTF-8',xml_declaration=True,pretty_print=True)
+        assert len(etree.fromstring(image_xml).findall('{%s}url'%SITEMAP))==image_count
+        image_out=out.parent/'image-sitemap.xml';image_out.write_bytes(image_xml)
+    return {'status':'generated_locally_not_submitted','urls':len(allowed),'image_urls':image_count,'output':str(out),'image_sitemap':str(image_out) if image_out else None}
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--site',type=Path,default=Path('site'));p.add_argument('--repo',type=Path,default=Path('.'));p.add_argument('--out',type=Path,default=Path('seo'));p.add_argument('--production-base');p.add_argument('--approvals',type=Path)
     a=p.parse_args()

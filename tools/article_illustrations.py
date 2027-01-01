@@ -172,6 +172,7 @@ OVERRIDE={
  'dhakas-green-wave-matcha-maya-uncovers_0940718401':('Daca','Daca'),
  'surats-sweet-spot-matcha-maya-discovers':('Surat','Surat'),
  'ai-influencer-matcha-maya-speaks-with':('Brasil ↔ Polonia','Brasil ↔ Polônia'),
+ 'matcha-in-singapore-gardens-skyscrapers':('Canadá','Canadá'), # source body is Canadian, hold route for editorial verification
  'matcha-in-kyoto-traditional-tea-houses':('Ruta mundial del té','Rota mundial do chá'), # archive body is a round-the-world itinerary
 }
 TOPICS=[
