@@ -11,7 +11,8 @@ if(type==="map"){
   for(const city of cities)city.hidden=region!=="all"&&city.dataset.cityRegion!==region;
   for(const marker of markers)marker.hidden=region!=="all"&&marker.dataset.markerRegion!==region;
   for(const btn of buttons)btn.setAttribute("aria-pressed",String(btn.dataset.region===region));
-  output.textContent=(es?"Destinos visibles: ":"Destinos visíveis: ")+cities.filter(c=>!c.hidden).length;
+  const mapLabel={es:"Destinos visibles: ","pt-br":"Destinos visíveis: ",fr:"Destinations visibles : ",it:"Destinazioni visibili: "};
+  output.textContent=(mapLabel[document.documentElement.lang.toLowerCase()]||mapLabel.es)+cities.filter(c=>!c.hidden).length;
  }
  for(const btn of buttons)btn.addEventListener("click",()=>filter(btn.dataset.region));
  for(const m of markers)m.addEventListener("click",()=>{const city=q(m.dataset.marker);if(city&&!city.hidden){city.scrollIntoView({block:"nearest"});city.querySelector("a").focus();}});
