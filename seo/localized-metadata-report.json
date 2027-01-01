@@ -2,7 +2,7 @@
   "production_base": "https://globaltravelturist-creator.github.io/matchamaya/",
   "status": "review-noindex",
   "article_metadata_count": 420,
-  "title_changed": 416,
+  "title_changed": 412,
   "description_changed": 416,
   "duplicate_routes_canonicalized": 6,
   "source_review_hold_routes": 4,
@@ -1775,7 +1775,7 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-berlin-ceremonial-matcha-01116307452/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
+      "title_changed": false,
       "description_changed": true
     },
     {
@@ -1786,7 +1786,7 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-madrid-matcha-cafe-founder-on-01482990752/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
+      "title_changed": false,
       "description_changed": true
     },
     {
@@ -4085,7 +4085,7 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-berlin-ceremonial-matcha-01116307452/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
+      "title_changed": false,
       "description_changed": true
     },
     {
@@ -4096,7 +4096,7 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-madrid-matcha-cafe-founder-on-01482990752/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
+      "title_changed": false,
       "description_changed": true
     },
     {
