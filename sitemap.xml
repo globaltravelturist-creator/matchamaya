@@ -4005,4 +4005,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://globaltravelturist-creator.github.io/matchamaya/fr/outils/carte-mondiale-matcha/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/mappa-mondiale-matcha/"/>
   </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/recetas-matcha/matcha-latte-fresa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/recetas-matcha/matcha-latte-fresa/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/matcha-latte-morango/"/>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/matcha-latte-morango/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/recetas-matcha/matcha-latte-fresa/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/matcha-latte-morango/"/>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

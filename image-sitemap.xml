@@ -2448,4 +2448,16 @@
       <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-12-australia-specialty-cafes.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/recetas-matcha/matcha-latte-fresa/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/matcha-latte-morango/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
