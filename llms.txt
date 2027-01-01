@@ -1,0 +1,85 @@
+# Matcha Maya
+
+> Independent multilingual editorial project about matcha preparation, travel and tea culture. Matcha Maya and Luna Caju are fictional AI-generated characters, not witnesses or personal reviewers. Guides use cited public information, and prices are dated examples, not live quotes.
+
+## Language editions
+- [es](https://globaltravelturist-creator.github.io/matchamaya/es/): es homepage.
+- [pt-BR](https://globaltravelturist-creator.github.io/matchamaya/pt-br/): pt-BR homepage.
+- [fr](https://globaltravelturist-creator.github.io/matchamaya/fr/): fr homepage.
+- [it](https://globaltravelturist-creator.github.io/matchamaya/it/): it homepage.
+
+## Practical recipe hubs
+- [Cómo preparar matcha: 4 recetas para empezar ](https://globaltravelturist-creator.github.io/matchamaya/es/recetas-matcha/): es, four preparation ideas.
+- [Como preparar matcha: 4 receitas fáceis ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/): pt-BR, four preparation ideas.
+- [Recettes de matcha latte : chaud, glacé et maison ](https://globaltravelturist-creator.github.io/matchamaya/fr/recettes-matcha/): fr, four preparation ideas.
+- [Ricetta del matcha latte: 4 modi per prepararlo ](https://globaltravelturist-creator.github.io/matchamaya/it/ricette-matcha/): it, four preparation ideas.
+
+## Free interactive tools (six per edition)
+
+### es
+- [Calculadora de cafeína del matcha ](https://globaltravelturist-creator.github.io/matchamaya/es/calculator/): client-side tool; no live price feed.
+- [Ahorro mensual: matcha frente al café ](https://globaltravelturist-creator.github.io/matchamaya/es/herramientas/ahorro-matcha-cafe/): client-side tool; no live price feed.
+- [Comparador de precios de matcha ](https://globaltravelturist-creator.github.io/matchamaya/es/herramientas/comparador-precios-matcha/): client-side tool; no live price feed.
+- [Mapa mundial interactivo de matcha ](https://globaltravelturist-creator.github.io/matchamaya/es/herramientas/mapa-mundial-matcha/): client-side tool; no live price feed.
+- [Presupuesto de viaje matcha ](https://globaltravelturist-creator.github.io/matchamaya/es/herramientas/presupuesto-viaje-matcha/): client-side tool; no live price feed.
+- [Proporción de matcha y agua ](https://globaltravelturist-creator.github.io/matchamaya/es/herramientas/proporcion-matcha-agua/): client-side tool; no live price feed.
+
+### pt-BR
+- [Calculadora de cafeína do matcha ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/calculator/): client-side tool; no live price feed.
+- [Comparador de preços de matcha ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/ferramentas/comparador-precos-matcha/): client-side tool; no live price feed.
+- [Economia mensal: matcha ou café ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/ferramentas/economia-matcha-cafe/): client-side tool; no live price feed.
+- [Mapa-múndi interativo de matcha ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/ferramentas/mapa-mundial-matcha/): client-side tool; no live price feed.
+- [Orçamento de viagem matcha ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/ferramentas/orcamento-viagem-matcha/): client-side tool; no live price feed.
+- [Proporção de matcha e água ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/ferramentas/proporcao-matcha-agua/): client-side tool; no live price feed.
+
+### fr
+- [Budget de voyage matcha ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/budget-voyage-matcha/): client-side tool; no live price feed.
+- [Calculateur de caféine ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/calculateur-cafeine/): client-side tool; no live price feed.
+- [Comparateur de prix du matcha ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/comparateur-prix-matcha/): client-side tool; no live price feed.
+- [Économie mensuelle : matcha et café ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/economie-matcha-cafe/): client-side tool; no live price feed.
+- [Proportion de matcha et d’eau ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/proportion-matcha-eau/): client-side tool; no live price feed.
+- [Carte mondiale interactive du matcha ](https://globaltravelturist-creator.github.io/matchamaya/fr/outils/carte-mondiale-matcha/): client-side tool; no live price feed.
+
+### it
+- [Budget di viaggio matcha ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/budget-viaggio-matcha/): client-side tool; no live price feed.
+- [Calcolatore della caffeina ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/calcolatore-caffeina/): client-side tool; no live price feed.
+- [Comparatore del prezzo del matcha ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/comparatore-prezzi-matcha/): client-side tool; no live price feed.
+- [Proporzione di matcha e acqua ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/proporzione-matcha-acqua/): client-side tool; no live price feed.
+- [Risparmio mensile: matcha e caffè ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/risparmio-matcha-caffe/): client-side tool; no live price feed.
+- [Mappa mondiale interattiva del matcha ](https://globaltravelturist-creator.github.io/matchamaya/it/strumenti/mappa-mondiale-matcha/): client-side tool; no live price feed.
+
+## Selected destination guides
+
+### es
+- [Matcha en Australia: cinco ciudades y café de especialidad ](https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/12/matcha-in-australia-complete-guide-to-5/): destination guide; consult sources and disclosure.
+- [Matcha en México: guía de Ciudad de México y otras rutas ](https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/12/matcha-in-mexico-starter-guide-mexico/): destination guide; consult sources and disclosure.
+- [Kioto o Uji: cómo elegir una experiencia de matcha según el tiempo disponible ](https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/): destination guide; consult sources and disclosure.
+- [Dónde tomar matcha en el centro de Singapur: dos paradas y alternativas ](https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/): destination guide; consult sources and disclosure.
+
+### pt-BR
+- [Matcha na Austrália: cinco cidades e cafés especiais ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/12/matcha-in-australia-complete-guide-to-5/): destination guide; consult sources and disclosure.
+- [Matcha no México: guia da Cidade do México e outras rotas ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/12/matcha-in-mexico-starter-guide-mexico/): destination guide; consult sources and disclosure.
+- [Quioto ou Uji: como escolher uma experiência de matcha conforme o tempo disponível ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/): destination guide; consult sources and disclosure.
+- [Onde tomar matcha no centro de Singapura: duas paradas e alternativas ](https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/): destination guide; consult sources and disclosure.
+
+### fr
+- [Matcha en Australie : guide de cinq villes ](https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/12/matcha-australie-guide-cinq-villes/): destination guide; consult sources and disclosure.
+- [Matcha au Mexique : un premier guide, de Mexico aux autres régions ](https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/12/matcha-mexique-guide-mexico/): destination guide; consult sources and disclosure.
+- [Kyoto ou Uji : choisir une expérience de matcha selon le temps disponible ](https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2027/01/matcha-kyoto-uji-experience/): destination guide; consult sources and disclosure.
+- [Où boire du matcha dans le centre de Singapour : deux adresses et des alternatives ](https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2027/01/matcha-singapour-centre-cafes/): destination guide; consult sources and disclosure.
+
+### it
+- [Matcha in Australia: guida a cinque città ](https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/12/matcha-australia-guida-cinque-citta/): destination guide; consult sources and disclosure.
+- [Matcha in Messico: una prima guida, da Città del Messico alle altre regioni ](https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/12/matcha-messico-guida-citta-del-messico/): destination guide; consult sources and disclosure.
+- [Kyoto o Uji: come scegliere un’esperienza di matcha in base al tempo ](https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2027/01/matcha-kyoto-uji-esperienza/): destination guide; consult sources and disclosure.
+- [Dove bere matcha nel centro di Singapore: due soste e alternative ](https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2027/01/matcha-singapore-centro-caffe/): destination guide; consult sources and disclosure.
+
+## Site information
+- [XML sitemap](https://globaltravelturist-creator.github.io/matchamaya/sitemap.xml): canonical index-eligible HTML pages.
+- [Image sitemap](https://globaltravelturist-creator.github.io/matchamaya/image-sitemap.xml): article artwork.
+- [Acerca de Matcha Maya](https://globaltravelturist-creator.github.io/matchamaya/es/about/)
+- [Sobre Matcha Maya](https://globaltravelturist-creator.github.io/matchamaya/pt-br/about/)
+- [À propos de Matcha Maya](https://globaltravelturist-creator.github.io/matchamaya/fr/about/)
+- [Informazioni su Matcha Maya](https://globaltravelturist-creator.github.io/matchamaya/it/about/)
+
+This is a curated reading list, not a robots policy, a guarantee of ranking, or a statement of permission to access private material.
