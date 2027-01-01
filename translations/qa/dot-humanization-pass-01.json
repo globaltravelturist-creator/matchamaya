@@ -1,0 +1,3877 @@
+{
+  "status": "partial language cleanup; not an AI-detector score, not full editorial approval",
+  "source_pairs": 210,
+  "drafts_scanned": 420,
+  "changed_drafts": 344,
+  "changed_segments": 2669,
+  "replacements_by_category": {
+    "matcha terminology": 1945,
+    "idiom": 16,
+    "food pairing": 239,
+    "natural phrasing": 6,
+    "disclosure phrasing": 413,
+    "coffee terminology": 15,
+    "beverage accessory": 55,
+    "tea venue": 6,
+    "manual paragraph edit": 6,
+    "Brazilian usage": 98,
+    "literal English": 1,
+    "beverage meaning": 1
+  },
+  "changed_by_locale": {
+    "pt-br": 204,
+    "es": 140
+  },
+  "details": [
+    {
+      "path": "translations/pt-br/batch-01/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-lab-steer-bowl-then-ask-four.html",
+      "segments": 3,
+      "changes": {
+        "matcha terminology": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/how-to-order-matcha-four-questions-and.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-grades-explained-what-ceremonial.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/the-ultimate-global-matcha-guide-every.html",
+      "segments": 2,
+      "changes": {
+        "idiom": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/the-ultimate-global-matcha-guide-every.html",
+      "segments": 4,
+      "changes": {
+        "idiom": 2,
+        "food pairing": 1,
+        "matcha terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-north-america-fresh-country.html",
+      "segments": 1,
+      "changes": {
+        "natural phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-north-america-fresh-country.html",
+      "segments": 1,
+      "changes": {
+        "matcha terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-europe-continent-guide-and.html",
+      "segments": 1,
+      "changes": {
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-europe-continent-guide-and.html",
+      "segments": 5,
+      "changes": {
+        "idiom": 1,
+        "matcha terminology": 3,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-asia-continent-guide-and.html",
+      "segments": 3,
+      "changes": {
+        "idiom": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-asia-continent-guide-and.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 4,
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/travel-matcha-kit-guide-how-to-pack.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/slow-travel-in-brazil-fortaleza.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/slow-travel-in-brazil-fortaleza.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html",
+      "segments": 29,
+      "changes": {
+        "matcha terminology": 31,
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html",
+      "segments": 22,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 21
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/why-is-matcha-so-expensive-farm-to-cup.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/why-is-matcha-so-expensive-farm-to-cup.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/behind-scenes-how-matcha-maya-interview.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/behind-scenes-how-matcha-maya-interview.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 3,
+        "food pairing": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/the-matcha-maya-content-plan-clusters.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 4,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-mexico-starter-guide-mexico.html",
+      "segments": 1,
+      "changes": {
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-mexico-starter-guide-mexico.html",
+      "segments": 2,
+      "changes": {
+        "matcha terminology": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-middle-east-guide-to-5-cities.html",
+      "segments": 4,
+      "changes": {
+        "matcha terminology": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-australia-complete-guide-to-5.html",
+      "segments": 1,
+      "changes": {
+        "matcha terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-01/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-africa-complete-guide-to-11.html",
+      "segments": 1,
+      "changes": {
+        "coffee terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-africa-complete-guide-to-11.html",
+      "segments": 2,
+      "changes": {
+        "matcha terminology": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-01/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/11/the-four-grammar-matcha-reel-pack-15.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 6,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/11/ai-influencer-matcha-maya-speaks-with.html",
+      "segments": 1,
+      "changes": {
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/11/ai-influencer-matcha-maya-speaks-with.html",
+      "segments": 2,
+      "changes": {
+        "matcha terminology": 1,
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/08/the-matcha-content-gear-guide-cameras.html",
+      "segments": 10,
+      "changes": {
+        "matcha terminology": 10
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/08/5-matcha-reel-hook-formulas-that.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/08/tailored-version-why-i-run-every-matcha.html",
+      "segments": 1,
+      "changes": {
+        "matcha terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
+      "segments": 6,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+      "segments": 4,
+      "changes": {
+        "disclosure phrasing": 2,
+        "coffee terminology": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+      "segments": 23,
+      "changes": {
+        "matcha terminology": 19,
+        "disclosure phrasing": 2,
+        "beverage accessory": 1,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-philippines-islands-coconut.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 11
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-philippines-islands-coconut.html",
+      "segments": 19,
+      "changes": {
+        "matcha terminology": 6,
+        "disclosure phrasing": 11,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-malaysia-tropical-fruits.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-malaysia-tropical-fruits.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 9,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-china-ancient-tea-houses.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-china-ancient-tea-houses.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-korea-k-pop-bingsu-and.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-japan-where-it-all-began-my.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-czech-republic-prague-castles.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 7,
+        "tea venue": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-finland-saunas-northern.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sweden-nordic-design-fika-my.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 11,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-romania-transylvanian-charm.html",
+      "segments": 8,
+      "changes": {
+        "food pairing": 1,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-belgium-chocolate-waffles-and.html",
+      "segments": 12,
+      "changes": {
+        "matcha terminology": 15,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-netherlands-canals.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-netherlands-canals.html",
+      "segments": 19,
+      "changes": {
+        "disclosure phrasing": 3,
+        "matcha terminology": 13,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-germany-story-of-precision.html",
+      "segments": 5,
+      "changes": {
+        "disclosure phrasing": 2,
+        "coffee terminology": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-germany-story-of-precision.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 9,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-italy-story-of-passion-gelato.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-italy-story-of-passion-gelato.html",
+      "segments": 24,
+      "changes": {
+        "matcha terminology": 21,
+        "disclosure phrasing": 2,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-02/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-colombia-coffee-color-and.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 2,
+        "coffee terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-02/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-colombia-coffee-color-and.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-peru-where-incas-meet-green.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-peru-where-incas-meet-green.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 12,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-chile-where-andes-meet-green.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-chile-where-andes-meet-green.html",
+      "segments": 18,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 14,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-argentina-tango-malbec-my.html",
+      "segments": 14,
+      "changes": {
+        "beverage accessory": 11,
+        "disclosure phrasing": 2,
+        "manual paragraph edit": 1
+      },
+      "examples": [
+        [
+          "Matcha in Argentina: One Gourd for Everyone, One Bowl for You",
+          "Matcha en Argentina: Un Gourd para todos, Un Bowl para ti",
+          "Matcha en Argentina: Un Calabaza de mate para todos, Un Bowl para ti"
+        ],
+        [
+          "Mate passes around a circle from a single gourd, refilled by one person. Matcha is one bowl for one person. That is the real tension — not tango. Plus medialunas, submarino, and th",
+          "El compañero pasa alrededor de un círculo de un solo gourd, rellenado por una persona. Matcha es un cuenco para una persona. Esa es la tensión real - no el tango. Más medialunas, s",
+          "El compañero pasa alrededor de un círculo de un solo calabaza de mate, rellenado por una persona. Matcha es un cuenco para una persona. Esa es la tensión real - no el tango. Más me"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-argentina-tango-malbec-my.html",
+      "segments": 17,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 13,
+        "food pairing": 3,
+        "manual paragraph edit": 1
+      },
+      "examples": [
+        [
+          "AI persona · host",
+          "AI persona · host",
+          "Personagem de IA · host"
+        ],
+        [
+          "AI persona · asking",
+          "AI persona · pergunta",
+          "Personagem de IA · pergunta"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-canada-maple-syrup-mountains.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-canada-maple-syrup-mountains.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-florida-sunshine-beaches-my.html",
+      "segments": 6,
+      "changes": {
+        "disclosure phrasing": 2,
+        "coffee terminology": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-florida-sunshine-beaches-my.html",
+      "segments": 17,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 13,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-california-sunshine-wellness.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-california-sunshine-wellness.html",
+      "segments": 18,
+      "changes": {
+        "food pairing": 6,
+        "disclosure phrasing": 2,
+        "matcha terminology": 11
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-new-york-city-that-never.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-new-york-city-that-never.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 10,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-singapore-gardens-skyscrapers.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 2,
+        "food pairing": 6,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-vietnam-coffee-pho-my-hanoi.html",
+      "segments": 17,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 10,
+        "food pairing": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
+      "segments": 14,
+      "changes": {
+        "matcha terminology": 11,
+        "disclosure phrasing": 2,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-indonesia-islands-coconut-my.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-indonesia-islands-coconut-my.html",
+      "segments": 11,
+      "changes": {
+        "matcha terminology": 7,
+        "disclosure phrasing": 2,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-india-spices-chai-my-mumbai.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-india-spices-chai-my-mumbai.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 4,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-norway-fjords-northern-lights.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 2,
+        "coffee terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-norway-fjords-northern-lights.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 11,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-bulgaria-balkan-charm-yogurt.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-bulgaria-balkan-charm-yogurt.html",
+      "segments": 19,
+      "changes": {
+        "disclosure phrasing": 2,
+        "food pairing": 5,
+        "matcha terminology": 12
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-greece-ancient-history.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-greece-ancient-history.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 2,
+        "food pairing": 4,
+        "matcha terminology": 9
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-austria-coffeehouses.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-austria-coffeehouses.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 11,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-pasteis-coastlines.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-pasteis-coastlines.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 10,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-uk-afternoon-tea-meets-green.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-uk-afternoon-tea-meets-green.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 6,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-spain-story-of-sunshine.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-spain-story-of-sunshine.html",
+      "segments": 18,
+      "changes": {
+        "matcha terminology": 14,
+        "disclosure phrasing": 2,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-03/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-france-story-of-elegance.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-03/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-france-story-of-elegance.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-brazil-story-of-passion.html",
+      "segments": 5,
+      "changes": {
+        "disclosure phrasing": 2,
+        "beverage accessory": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-brazil-story-of-passion.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-stories-around-world-complete.html",
+      "segments": 4,
+      "changes": {
+        "disclosure phrasing": 2,
+        "beverage accessory": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-stories-around-world-complete.html",
+      "segments": 6,
+      "changes": {
+        "disclosure phrasing": 2,
+        "food pairing": 3,
+        "matcha terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/ultimate-global-matcha-guide.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 2,
+        "beverage accessory": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/ultimate-global-matcha-guide.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 4,
+        "disclosure phrasing": 2,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-europe-complete-guide.html",
+      "segments": 46,
+      "changes": {
+        "matcha terminology": 56
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-north-america-complete-guide.html",
+      "segments": 24,
+      "changes": {
+        "matcha terminology": 28
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
+      "segments": 31,
+      "changes": {
+        "matcha terminology": 35
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-america-complete-guide.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-america-complete-guide.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 6,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-brazil-matcha-mayas.html",
+      "segments": 42,
+      "changes": {
+        "matcha terminology": 45
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-chile-matcha-mayas.html",
+      "segments": 20,
+      "changes": {
+        "matcha terminology": 23
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-argentina-matcha-mayas.html",
+      "segments": 26,
+      "changes": {
+        "matcha terminology": 27
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-across-peru-matcha-mayas.html",
+      "segments": 32,
+      "changes": {
+        "matcha terminology": 39
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-start-in-caribbean-region.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-start-in-caribbean-region.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 12
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-mexican-california-start.html",
+      "segments": 4,
+      "changes": {
+        "beverage accessory": 2,
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-mexican-california-start.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 10
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-canada-matcha-mayas-canadian.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-canada-matcha-mayas-canadian.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-in-every-state-of-usa.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-in-every-state-of-usa.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-all-50-states-complete-us.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-all-50-states-complete-us.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-czech-republic-english.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-czech-republic-english.html",
+      "segments": 23,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "Brazilian usage": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/finland-matcha-tour-with-ai-influencer.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/finland-matcha-tour-with-ai-influencer.html",
+      "segments": 21,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "Brazilian usage": 9,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/sweden-with-matcha-maya-and-20.html",
+      "segments": 13,
+      "changes": {
+        "Brazilian usage": 5,
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-04/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-norway-english.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-04/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-norway-english.html",
+      "segments": 20,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 12,
+        "Brazilian usage": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-matcha-romania-with-ai.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-matcha-romania-with-ai.html",
+      "segments": 19,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 10,
+        "food pairing": 2,
+        "Brazilian usage": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-bulgaria-english.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-bulgaria-english.html",
+      "segments": 22,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 12,
+        "food pairing": 3,
+        "Brazilian usage": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/new-innovative-matcha-products-in.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/new-innovative-matcha-products-in.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 9,
+        "Brazilian usage": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-germany-english.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-germany-english.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-italy.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-italy.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "Brazilian usage": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-with-20-interviews.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-portugal-with-20-interviews.html",
+      "segments": 25,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 1,
+        "Brazilian usage": 14
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-into-20-biggest-cities.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-goes-into-20-biggest-cities.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-matcha-maya-tour-de-france-with.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/20-matcha-maya-tour-de-france-with.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 8,
+        "food pairing": 5,
+        "Brazilian usage": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-belgium-maya-goes-around-belgium.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-belgium-maya-goes-around-belgium.html",
+      "segments": 21,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 9,
+        "Brazilian usage": 10
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/netherlands-tour-with-matcah-maya-ai.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 2,
+        "beverage accessory": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/netherlands-tour-with-matcah-maya-ai.html",
+      "segments": 23,
+      "changes": {
+        "disclosure phrasing": 2,
+        "matcha terminology": 9,
+        "food pairing": 1,
+        "Brazilian usage": 11
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/jeddah-red-sea-matcha-matcha-maya.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 1,
+        "coffee terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/jeddah-red-sea-matcha-matcha-maya.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 5,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/hyderabad-royal-cafes-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/hyderabad-royal-cafes-matcha-maya.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/harbin-ice-city-matcha-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/harbin-ice-city-matcha-matcha-maya.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6,
+        "Brazilian usage": 1,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/hangzhou-tea-heritage-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/hangzhou-tea-heritage-matcha-maya.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/guangzhou-yum-cha-matcha-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/guangzhou-yum-cha-matcha-matcha-maya.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 5,
+        "food pairing": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/foshan-heritage-matcha-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/foshan-heritage-matcha-matcha-maya.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 7,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/faisalabad-textile-hub-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/faisalabad-textile-hub-matcha-maya.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dongguan-cafe-innovations-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dongguan-cafe-innovations-matcha-maya.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers_0940718401.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers_0940718401.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 5,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-05/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dar-es-salaam-coastal-matcha-matcha.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-05/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dar-es-salaam-coastal-matcha-matcha.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/chengdu-teahouse-culture-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/chengdu-teahouse-culture-matcha-maya.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/changsha-entertainment-hubs-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/changsha-entertainment-hubs-matcha-maya.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/bogota-andean-cafes-matcha-maya.html",
+      "segments": 3,
+      "changes": {
+        "natural phrasing": 2,
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/bogota-andean-cafes-matcha-maya.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/bengaluru-garden-cafes-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/bengaluru-garden-cafes-matcha-maya.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/alexandria-coastal-matcha-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/alexandria-coastal-matcha-matcha-maya.html",
+      "segments": 4,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-karachi-exploring.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-karachi-exploring.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/dhakas-green-wave-matcha-maya-uncovers.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/mountain-city-matcha-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/mountain-city-matcha-matcha-maya.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/coastal-sips-matcha-maya-tastes-matcha.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/coastal-sips-matcha-maya-tastes-matcha.html",
+      "segments": 6,
+      "changes": {
+        "disclosure phrasing": 1,
+        "food pairing": 1,
+        "matcha terminology": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/tianjins-green-vibe-matcha-maya-vlogs.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/tianjins-green-vibe-matcha-maya-vlogs.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/canals-and-green-tea-matcha-maya.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/canals-and-green-tea-matcha-maya.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 9,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/surats-sweet-spot-matcha-maya-discovers.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/surats-sweet-spot-matcha-maya-discovers.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/tech-hub-matcha-matcha-maya-explores.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/tech-hub-matcha-matcha-maya-explores.html",
+      "segments": 6,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/sipping-matcha-in-shenyang-matcha-mayas.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/sipping-matcha-in-shenyang-matcha-mayas.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-riyadh-finding-authentic.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-riyadh-finding-authentic.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-interview-rio-de-janeiro.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 1,
+        "beverage accessory": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-interview-rio-de-janeiro.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 5,
+        "beverage accessory": 1,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-qingdao-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-qingdao-matcha-host-on-local.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-pune-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-pune-matcha-host-on-local.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "beverage accessory": 1,
+        "matcha terminology": 6,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-osaka-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-osaka-matcha-host-on-local.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-06/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nanjing-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-06/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nanjing-matcha-host-on-local.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "food pairing": 1,
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-moscow-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-moscow-matcha-host-on-local.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-luanda-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-luanda-matcha-host-on-local.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 14,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lima-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lima-matcha-host-on-local.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 14,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lahore-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lahore-matcha-host-on-local.html",
+      "segments": 4,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kolkata-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kolkata-matcha-host-on-local.html",
+      "segments": 5,
+      "changes": {
+        "disclosure phrasing": 1,
+        "food pairing": 2,
+        "matcha terminology": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zhengzhou-matcha-host-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zhengzhou-matcha-host-on.html",
+      "segments": 7,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yokohama-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yokohama-matcha-host-on-local.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 12
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yangon-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-yangon-matcha-host-on-local.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 10,
+        "Brazilian usage": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-xian-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-xian-matcha-host-on-local.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-wuhan-matcha-host-on-local.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-wuhan-matcha-host-on-local.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-biggest-cities-in-india.html",
+      "segments": 1,
+      "changes": {
+        "beverage accessory": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-sydney-matcha-cafe-founder-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-sydney-matcha-cafe-founder-on.html",
+      "segments": 18,
+      "changes": {
+        "matcha terminology": 16,
+        "disclosure phrasing": 1,
+        "beverage accessory": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-istanbul-matcha-host-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-istanbul-matcha-host-on-tea.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-taipei-matcha-designer-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-taipei-matcha-designer-on.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 12,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-america-interview.html",
+      "segments": 6,
+      "changes": {
+        "matcha terminology": 5,
+        "Brazilian usage": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kuala-lumpur-matcha-cafe.html",
+      "segments": 2,
+      "changes": {
+        "disclosure phrasing": 1,
+        "natural phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-kuala-lumpur-matcha-cafe.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 12
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hanoi-matcha-host-on-street.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hanoi-matcha-host-on-street.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 13,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-in-europe-interview-vienna.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/match-maya-in-europe-interview-vienna.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "food pairing": 1,
+        "Brazilian usage": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/019.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-buenos-aires-matcha-host-on.html",
+      "segments": 11,
+      "changes": {
+        "beverage accessory": 9,
+        "disclosure phrasing": 1,
+        "literal English": 1
+      },
+      "examples": [
+        [
+          "This country grows a great deal of tea and exports almost all of it — much of it to the United States, where it becomes iced tea. At home people drink mate instead, from one shared",
+          "Este país cultiva una gran cantidad de té y exporta casi todo - gran parte de él a los Estados Unidos, donde se convierte en té helado. En el hogar la gente bebe mate en lugar, de ",
+          "Este país cultiva una gran cantidad de té y exporta casi todo - gran parte de él a los Estados Unidos, donde se convierte en té helado. En el hogar la gente bebe mate en lugar, de "
+        ],
+        [
+          "— AI persona · host",
+          "- AI persona · host",
+          "- Personaje de IA · host"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-buenos-aires-matcha-host-on.html",
+      "segments": 24,
+      "changes": {
+        "beverage accessory": 8,
+        "disclosure phrasing": 1,
+        "matcha terminology": 14,
+        "beverage meaning": 1,
+        "food pairing": 1
+      },
+      "examples": [
+        [
+          "This country grows a great deal of tea and exports almost all of it — much of it to the United States, where it becomes iced tea. At home people drink mate instead, from one shared",
+          "Este país cresce uma grande quantidade de chá e exporta quase tudo - muito dele para os Estados Unidos, onde se torna chá gelado. Em casa as pessoas bebem mate em vez disso, de uma",
+          "Este país cresce uma grande quantidade de chá e exporta quase tudo - muito dele para os Estados Unidos, onde se torna chá gelado. Em casa as pessoas bebem mate em vez disso, de uma"
+        ],
+        [
+          "— AI persona · host",
+          "- AI persona · host",
+          "- Personagem de IA · host"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-07/020.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-accra-matcha.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-07/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-accra-matcha.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 10
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-santiago-matcha-host-on-andes.html",
+      "segments": 5,
+      "changes": {
+        "disclosure phrasing": 1,
+        "beverage accessory": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-santiago-matcha-host-on-andes.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 10
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-tel-aviv-matcha-host-on-light.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-tel-aviv-matcha-host-on-light.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 13,
+        "Brazilian usage": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/003.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-montreal-matcha-cafe-owner-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-montreal-matcha-cafe-owner-on.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "Brazilian usage": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/004.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zurich-matcha-host-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-zurich-matcha-host-on.html",
+      "segments": 20,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 15,
+        "food pairing": 3,
+        "Brazilian usage": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-oslo-matcha-cafe-founder-on.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-oslo-matcha-cafe-founder-on.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 14,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-08/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hong-kong-matcha-tea-house.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hong-kong-matcha-tea-house.html",
+      "segments": 16,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 15
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-tokyo-tea.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 9,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-jakarta-matcha-creator-on-tea_01687624284.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 10,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-delhi-matcha-cafe-owner-on_02057030685.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-mumbai-matcha-dessert-maker_0294475069.html",
+      "segments": 4,
+      "changes": {
+        "matcha terminology": 3,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-shanghai-matcha-designer-on_02046165838.html",
+      "segments": 3,
+      "changes": {
+        "matcha terminology": 3,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/shanghai-matcha-designer-on-tea-detail.html",
+      "segments": 3,
+      "changes": {
+        "matcha terminology": 3,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cairo-matcha-pastry-chef-on_01495791129.html",
+      "segments": 6,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lagos-matcha-community_02049265659.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 10,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-kinshasa-matcha.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-johannesburg-matcha-roaster_0305434278.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brisbane-matcha-brunch-host_0910374331.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-perth-matcha-beach-cafe-owner_02016389823.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 9,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-adelaide-matcha-pastry-maker_01417468289.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 7,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-08/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-paris-matcha-pastry-chef-on_01269055775.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 9,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-berlin-ceremonial-matcha_01116307452.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 4,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-madrid-matcha-cafe-founder-on_01482990752.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 6,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-rome-matcha-gelato-maker-on_01122186584.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder_01476824206.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 10,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-los-angeles-matcha-wellness_0890118904.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-chicago-matcha-community-cafe_01094098046.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-miami-matcha-local-on-tea.html",
+      "segments": 3,
+      "changes": {
+        "disclosure phrasing": 1,
+        "beverage accessory": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-miami-matcha-local-on-tea.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "beverage accessory": 2,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/san-francisco-matcha-local-on-tea-place.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/san-francisco-matcha-local-on-tea-place.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 9,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-amsterdam-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-amsterdam-matcha-local-on-tea.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 10,
+        "food pairing": 2,
+        "Brazilian usage": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-barcelona-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-barcelona-matcha-local-on-tea.html",
+      "segments": 9,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/011.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lisbon-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lisbon-matcha-local-on-tea.html",
+      "segments": 12,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 9,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/012.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-marrakech-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-marrakech-matcha-local-on-tea.html",
+      "segments": 13,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 11,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/013.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-matcha-local-on-tea.html",
+      "segments": 14,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 8,
+        "beverage accessory": 1,
+        "food pairing": 3,
+        "Brazilian usage": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/014.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-beijing-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-beijing-matcha-local-on-tea.html",
+      "segments": 8,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 6,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/015.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-manila-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-manila-matcha-local-on-tea.html",
+      "segments": 15,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 12,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/016.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-ho-chi-minh-city.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-ho-chi-minh-city.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 9
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-09/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-singapore-matcha-local-on-tea.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-singapore-matcha-local-on-tea.html",
+      "segments": 10,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 9
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/melbourne-matcha-interview-with-local.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 4,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
+      "segments": 11,
+      "changes": {
+        "matcha terminology": 13
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-09/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-grades-explained-ceremonial-vs.html",
+      "segments": 17,
+      "changes": {
+        "matcha terminology": 21
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/the-ultimate-global-matcha-guide-where.html",
+      "segments": 2,
+      "changes": {
+        "matcha terminology": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/002.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/how-to-start-matcha-travel-blog-from.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-nairobi-tea-educator-on.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 9
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-new-york-matcha-brand-founder.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 8,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/005.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-melbourne-matcha-cafe-founder.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-melbourne-matcha-cafe-founder.html",
+      "segments": 27,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 24,
+        "food pairing": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/006.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-wellness-cafe.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/006.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-wellness-cafe.html",
+      "segments": 18,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 16,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/007.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-mexico-city-cafes-and.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/007.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-mexico-city-cafes-and.html",
+      "segments": 21,
+      "changes": {
+        "disclosure phrasing": 1,
+        "food pairing": 5,
+        "matcha terminology": 20
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/008.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brazilian-matcha-dessert.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/008.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brazilian-matcha-dessert.html",
+      "segments": 22,
+      "changes": {
+        "food pairing": 5,
+        "disclosure phrasing": 1,
+        "matcha terminology": 17
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sao-paulo-brazils-japanese.html",
+      "segments": 6,
+      "changes": {
+        "tea venue": 4,
+        "disclosure phrasing": 1,
+        "manual paragraph edit": 1
+      },
+      "examples": [
+        [
+          "A fictional tea counter in São Paulo's historic centre, looking across at the Sampaio Moreira Building — the city's first skyscraper. Japanese tea, warm pão de queijo, and a centur",
+          "Un contador de té ficticio en el centro histórico de São Paulo, mirando al otro lado del edificio Sampaio Moreira - el primer rascacielos de la ciudad. Té japonés, pão de queijo cá",
+          "Un mostrador de té ficticio en el centro histórico de São Paulo, mirando al otro lado del edificio Sampaio Moreira - el primer rascacielos de la ciudad. Té japonés, pão de queijo c"
+        ],
+        [
+          "AI persona · host",
+          "AI persona · host",
+          "Personaje de IA · host"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sao-paulo-brazils-japanese.html",
+      "segments": 16,
+      "changes": {
+        "tea venue": 1,
+        "disclosure phrasing": 1,
+        "food pairing": 3,
+        "manual paragraph edit": 1,
+        "matcha terminology": 11
+      },
+      "examples": [
+        [
+          "A fictional tea counter in São Paulo's historic centre, looking across at the Sampaio Moreira Building — the city's first skyscraper. Japanese tea, warm pão de queijo, and a centur",
+          "Um contador de chá fictício no centro histórico de São Paulo, olhando para o Edifício Sampaio Moreira - o primeiro arranha-céu da cidade. Chá japonês, pão de queijo quente e um séc",
+          "Um balcão de chá fictício no centro histórico de São Paulo, olhando para o Edifício Sampaio Moreira - o primeiro arranha-céu da cidade. Chá japonês, pão de queijo quente e um sécul"
+        ],
+        [
+          "AI persona · host",
+          "AI persona · host",
+          "Personagem de IA · host"
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/010.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
+      "segments": 1,
+      "changes": {
+        "disclosure phrasing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/010.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
+      "segments": 11,
+      "changes": {
+        "disclosure phrasing": 1,
+        "matcha terminology": 12
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/011.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-dubai-matcha-girl.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 9
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/012.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-with-samara-european-bali.html",
+      "segments": 29,
+      "changes": {
+        "matcha terminology": 29,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/013.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-london-matcha-barista-by.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/014.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bali-solo.html",
+      "segments": 8,
+      "changes": {
+        "matcha terminology": 8
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/015.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-korean-matcha-dessert-chef.html",
+      "segments": 18,
+      "changes": {
+        "matcha terminology": 21,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/016.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/interview-article-how-to-order-matcha.html",
+      "segments": 6,
+      "changes": {
+        "matcha terminology": 5,
+        "food pairing": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/017.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
+      "segments": 1,
+      "changes": {
+        "coffee terminology": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/017.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
+      "segments": 7,
+      "changes": {
+        "matcha terminology": 5,
+        "food pairing": 3
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-10/018.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+      "segments": 2,
+      "changes": {
+        "manual paragraph edit": 1,
+        "coffee terminology": 1
+      },
+      "examples": [
+        [
+          "Bangkok's matcha scene stopped being sweet green lattes a while ago. Now it's single-origin leaf, Thai pairings, and rooms designed as carefully as the drinks. Matcha Maya and Luna",
+          "La escena matcha de Bangkok dejó de ser dulces cafés verdes hace un tiempo. Ahora es hoja de un solo orígen, pares tailandeses, y habitaciones diseñadas tan cuidadosamente como las",
+          "La oferta de matcha en Bangkok dejó hace tiempo de limitarse a los lattes verdes y dulces. Hoy destacan el té de origen único, las combinaciones con sabores tailandeses y los local"
+        ],
+        [
+          "Nana Coffee Roasters (a long-established Bangkok roaster that also takes matcha seriously) and Kaizen Coffee.",
+          "Nana Coffee Roasters (un asador de Bangkok de larga data que también toma matcha seriamente) y Kaizen Coffee.",
+          "Nana Coffee Roasters (un tostador de café de Bangkok de larga data que también toma matcha seriamente) y Kaizen Coffee."
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/018.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+      "segments": 11,
+      "changes": {
+        "manual paragraph edit": 1,
+        "matcha terminology": 9,
+        "food pairing": 1
+      },
+      "examples": [
+        [
+          "Bangkok's matcha scene stopped being sweet green lattes a while ago. Now it's single-origin leaf, Thai pairings, and rooms designed as carefully as the drinks. Matcha Maya and Luna",
+          "A cena do fósforo de Bangkok deixou de ser doce lattes verdes há algum tempo. Agora é folha de origem única, emparelhamentos tailandeses, e quartos projetados com tanto cuidado qua",
+          "Faz tempo que o matcha em Bangkok deixou de se resumir a lattes verdes e doces. Hoje há chás de origem única, harmonizações com sabores tailandeses e ambientes planejados com o mes"
+        ],
+        [
+          "Luna, every city now has good matcha. What's actually distinctive here?",
+          "Luna, todas as cidades têm um bom fósforo.",
+          "Luna, todas as cidades têm um bom matcha."
+        ]
+      ],
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/019.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-seoul-cafes-desserts-and-tea.html",
+      "segments": 16,
+      "changes": {
+        "food pairing": 4,
+        "matcha terminology": 14
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-10/020.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
+      "segments": 7,
+      "changes": {
+        "food pairing": 1,
+        "matcha terminology": 7
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/why-i-created-matcha-maya-blog.html",
+      "segments": 6,
+      "changes": {
+        "matcha terminology": 4,
+        "food pairing": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/002.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-on-solo-travel-around-world-ai.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/003.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-kyoto-traditional-tea-houses.html",
+      "segments": 6,
+      "changes": {
+        "matcha terminology": 6
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/004.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/round-world-fares-build-matcha-global.html",
+      "segments": 4,
+      "changes": {
+        "matcha terminology": 4
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/005.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/07/the-matcha-nomad-why-this-ai-influencer.html",
+      "segments": 2,
+      "changes": {
+        "matcha terminology": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/batch-11/009.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2025/02/wyoming.html",
+      "segments": 3,
+      "changes": {
+        "natural phrasing": 1,
+        "disclosure phrasing": 1,
+        "idiom": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/batch-11/009.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2025/02/wyoming.html",
+      "segments": 9,
+      "changes": {
+        "matcha terminology": 7,
+        "natural phrasing": 1,
+        "disclosure phrasing": 1,
+        "idiom": 2
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/es/standalone/001.md",
+      "language": "es",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/caffeine-calculator-20-oz-matcha-latte.html",
+      "segments": 1,
+      "changes": {
+        "beverage accessory": 1
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    },
+    {
+      "path": "translations/pt-br/standalone/001.md",
+      "language": "pt-br",
+      "source": "https://matchainfluencer.blogspot.com/2026/12/caffeine-calculator-20-oz-matcha-latte.html",
+      "segments": 5,
+      "changes": {
+        "matcha terminology": 5
+      },
+      "status": "source-aligned terminology and targeted style repairs only; full editorial review still required"
+    }
+  ]
+}
