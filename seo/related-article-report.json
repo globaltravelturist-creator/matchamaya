@@ -7,7 +7,7 @@
   "initial_coverage_before_balancing": 206,
   "no_incoming_related_links_per_language": 0,
   "max_incoming_per_language": 7,
-  "mean_similarity": 0.355,
+  "mean_similarity": 0.356,
   "min_similarity": 0.101,
   "examples": [
     {
@@ -25,7 +25,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html",
-          "score": 0.172,
+          "score": 0.173,
           "rank": 4
         }
       ]
@@ -40,7 +40,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
-          "score": 0.292,
+          "score": 0.295,
           "rank": 2
         },
         {
@@ -135,7 +135,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
-          "score": 0.348,
+          "score": 0.347,
           "rank": 1
         },
         {
@@ -146,7 +146,7 @@
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-hong-kong-matcha-tea-house.html",
           "score": 0.155,
-          "rank": 6
+          "rank": 5
         }
       ]
     },
@@ -200,7 +200,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-lab-steer-bowl-then-ask-four.html",
-          "score": 0.172,
+          "score": 0.173,
           "rank": 4
         },
         {
@@ -235,7 +235,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-grades-explained-what-ceremonial.html",
-          "score": 0.205,
+          "score": 0.204,
           "rank": 1
         },
         {
@@ -300,7 +300,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-mexican-california-start.html",
-          "score": 0.453,
+          "score": 0.452,
           "rank": 2
         },
         {
@@ -360,7 +360,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/11/ai-influencer-matcha-maya-speaks-with.html",
-          "score": 0.142,
+          "score": 0.143,
           "rank": 6
         },
         {
@@ -495,7 +495,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bali-solo.html",
-          "score": 0.438,
+          "score": 0.435,
           "rank": 3
         }
       ]
@@ -625,7 +625,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/20-blog-posts-czech-republic-english.html",
-          "score": 0.562,
+          "score": 0.563,
           "rank": 1
         },
         {
@@ -695,7 +695,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-czech-republic-prague-castles.html",
-          "score": 0.195,
+          "score": 0.196,
           "rank": 4
         }
       ]
@@ -810,7 +810,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lima-matcha-host-on-local.html",
-          "score": 0.333,
+          "score": 0.334,
           "rank": 2
         },
         {
@@ -985,12 +985,12 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
-          "score": 0.417,
+          "score": 0.415,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
-          "score": 0.412,
+          "score": 0.411,
           "rank": 2
         },
         {
@@ -1010,7 +1010,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bali-solo.html",
-          "score": 0.43,
+          "score": 0.428,
           "rank": 2
         },
         {
@@ -1330,7 +1330,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-south-korea-k-pop-bingsu-and.html",
-          "score": 0.197,
+          "score": 0.196,
           "rank": 3
         },
         {
@@ -1445,12 +1445,12 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-mexico-city-cafes-and.html",
-          "score": 0.494,
+          "score": 0.493,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/12/matcha-in-mexico-starter-guide-mexico.html",
-          "score": 0.453,
+          "score": 0.452,
           "rank": 2
         },
         {
@@ -1525,7 +1525,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-czech-republic-prague-castles.html",
-          "score": 0.562,
+          "score": 0.563,
           "rank": 1
         },
         {
@@ -1790,7 +1790,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-amsterdam-matcha-local-on-tea.html",
-          "score": 0.327,
+          "score": 0.328,
           "rank": 2
         },
         {
@@ -2030,7 +2030,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/mountain-city-matcha-matcha-maya.html",
-          "score": 0.351,
+          "score": 0.352,
           "rank": 2
         },
         {
@@ -2145,7 +2145,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/changsha-entertainment-hubs-matcha-maya.html",
-          "score": 0.351,
+          "score": 0.352,
           "rank": 1
         },
         {
@@ -2295,7 +2295,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
-          "score": 0.152,
+          "score": 0.153,
           "rank": 3
         }
       ]
@@ -2375,8 +2375,8 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
-          "score": 0.286,
-          "rank": 9
+          "score": 0.279,
+          "rank": 10
         }
       ]
     },
@@ -2445,7 +2445,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-peru-where-incas-meet-green.html",
-          "score": 0.333,
+          "score": 0.334,
           "rank": 1
         },
         {
@@ -2670,7 +2670,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/shanghai-matcha-designer-on-tea-detail.html",
-          "score": 0.256,
+          "score": 0.257,
           "rank": 2
         },
         {
@@ -2905,7 +2905,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-shanghai-matcha-designer-on_02046165838.html",
-          "score": 0.187,
+          "score": 0.186,
           "rank": 1
         },
         {
@@ -2925,7 +2925,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
-          "score": 0.486,
+          "score": 0.505,
           "rank": 1
         },
         {
@@ -2955,7 +2955,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-with-samara-european-bali.html",
-          "score": 0.287,
+          "score": 0.288,
           "rank": 4
         }
       ]
@@ -3125,12 +3125,12 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-perth-matcha-beach-cafe-owner_02016389823.html",
-          "score": 0.459,
+          "score": 0.458,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-adelaide-matcha-pastry-maker_01417468289.html",
-          "score": 0.456,
+          "score": 0.455,
           "rank": 2
         },
         {
@@ -3145,7 +3145,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brisbane-matcha-brunch-host_0910374331.html",
-          "score": 0.459,
+          "score": 0.458,
           "rank": 1
         },
         {
@@ -3170,7 +3170,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-brisbane-matcha-brunch-host_0910374331.html",
-          "score": 0.456,
+          "score": 0.455,
           "rank": 2
         },
         {
@@ -3210,7 +3210,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-madrid-matcha-cafe-founder-on_01482990752.html",
-          "score": 0.304,
+          "score": 0.305,
           "rank": 3
         },
         {
@@ -3225,7 +3225,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-berlin-ceremonial-matcha_01116307452.html",
-          "score": 0.304,
+          "score": 0.305,
           "rank": 2
         },
         {
@@ -3370,12 +3370,12 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-lisbon-matcha-local-on-tea.html",
-          "score": 0.344,
+          "score": 0.345,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/netherlands-tour-with-matcah-maya-ai.html",
-          "score": 0.327,
+          "score": 0.328,
           "rank": 4
         }
       ]
@@ -3435,7 +3435,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-manila-matcha-local-on-tea.html",
-          "score": 0.205,
+          "score": 0.206,
           "rank": 6
         }
       ]
@@ -3445,7 +3445,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-wellness-cafe.html",
-          "score": 0.771,
+          "score": 0.77,
           "rank": 1
         },
         {
@@ -3565,18 +3565,18 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-tokyo-tea.html",
-          "score": 0.486,
+          "score": 0.505,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
-          "score": 0.306,
+          "score": 0.303,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-osaka-matcha-host-on-local.html",
-          "score": 0.286,
-          "rank": 6
+          "score": 0.279,
+          "rank": 5
         }
       ]
     },
@@ -3705,7 +3705,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cape-town-matcha-local-on-tea.html",
-          "score": 0.771,
+          "score": 0.77,
           "rank": 1
         },
         {
@@ -3730,7 +3730,7 @@
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-in-mexican-california-start.html",
-          "score": 0.494,
+          "score": 0.493,
           "rank": 2
         },
         {
@@ -3785,7 +3785,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-dubai-matcha-girl.html",
-          "score": 0.625,
+          "score": 0.623,
           "rank": 1
         },
         {
@@ -3805,12 +3805,12 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-interview-dubai-japanese.html",
-          "score": 0.625,
+          "score": 0.623,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-maya-girl-interview-tokyo-tea.html",
-          "score": 0.18,
+          "score": 0.179,
           "rank": 2
         },
         {
@@ -3825,7 +3825,7 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bali-solo.html",
-          "score": 0.492,
+          "score": 0.489,
           "rank": 1
         },
         {
@@ -3865,17 +3865,17 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/interview-with-samara-european-bali.html",
-          "score": 0.492,
+          "score": 0.489,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
-          "score": 0.438,
+          "score": 0.435,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-indonesia-islands-coconut-my.html",
-          "score": 0.43,
+          "score": 0.428,
           "rank": 3
         }
       ]
@@ -3925,17 +3925,17 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
-          "score": 0.721,
+          "score": 0.72,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
-          "score": 0.619,
+          "score": 0.622,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
-          "score": 0.412,
+          "score": 0.411,
           "rank": 4
         }
       ]
@@ -3945,17 +3945,17 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
-          "score": 0.619,
+          "score": 0.622,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
-          "score": 0.541,
+          "score": 0.543,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-thailand-street-food-thai-tea.html",
-          "score": 0.383,
+          "score": 0.384,
           "rank": 3
         }
       ]
@@ -3985,17 +3985,17 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
-          "score": 0.721,
+          "score": 0.72,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/why-i-created-matcha-maya-blog.html",
-          "score": 0.57,
+          "score": 0.568,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
-          "score": 0.541,
+          "score": 0.543,
           "rank": 3
         }
       ]
@@ -4005,17 +4005,17 @@
       "related": [
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-interview.html",
-          "score": 0.57,
+          "score": 0.568,
           "rank": 1
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
-          "score": 0.435,
+          "score": 0.434,
           "rank": 2
         },
         {
           "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
-          "score": 0.375,
+          "score": 0.378,
           "rank": 4
         }
       ]
