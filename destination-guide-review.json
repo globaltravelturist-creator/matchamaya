@@ -1,12 +1,12 @@
 {
-  "status": "draft-only-noindex-not-in-sitemap",
+  "status": "owner-approved-four-new-guides-prepared-for-production",
   "based_on_live_commit": "d393b4cb83995cd4ce041e6a535a2621084d5a27",
   "original_content": true,
   "source_archive_holds": [
     "matcha-in-singapore-gardens-skyscrapers",
     "matcha-in-kyoto-traditional-tea-houses"
   ],
-  "rule": "Do not overwrite held source bodies, publish, index, add to sitemap or redirect contextual links until Dawid approves. Do not report actual index status based on eligibility.",
+  "rule": "Only new original guide locales made eligible. Preserve held source and duplicate exclusions. No editorial translation branch deployment.",
   "new_guides": [
     {
       "path": "es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/index.html",
@@ -18,7 +18,7 @@
         "https://www.kyototourism.org/en/sightseeing/24076/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/",
-      "status": "new-original-public-source-research-not-personal-experience-noindex"
+      "status": "owner-approved-original-public-source-research-index-eligible"
     },
     {
       "path": "es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/index.html",
@@ -33,7 +33,7 @@
         "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/",
-      "status": "new-original-public-source-research-not-personal-experience-noindex"
+      "status": "owner-approved-original-public-source-research-index-eligible"
     },
     {
       "path": "pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/index.html",
@@ -45,7 +45,7 @@
         "https://www.kyototourism.org/en/sightseeing/24076/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/",
-      "status": "new-original-public-source-research-not-personal-experience-noindex"
+      "status": "owner-approved-original-public-source-research-index-eligible"
     },
     {
       "path": "pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/index.html",
@@ -60,13 +60,14 @@
         "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/"
       ],
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/",
-      "status": "new-original-public-source-research-not-personal-experience-noindex"
+      "status": "owner-approved-original-public-source-research-index-eligible"
     }
   ],
   "future_contextual_updates": {
-    "singapore": "After approval, distinguish new city guide from existing interview on local beverages; link region, destination directory and appropriate topic pages.",
-    "kyoto": "After approval, link new Kyoto/Uji guide from Japan overview, tea/grade guide, and itinerary pages where relevant; keep held source as archive.",
-    "sitemap": "Add approved new self-canonical reciprocal locales only; do not add archive or review copies, preserve current 413 eligible entries until approval."
+    "singapore": "Added links from homepage, region and Singapore interview; old held body preserved.",
+    "kyoto": "Added links from homepage, region and Japan overview; old held body preserved.",
+    "sitemap": "Four new self-canonical reciprocal locales included; noindex old archive excluded."
   },
-  "review_scope": "Distinct reader decision guides; verified operator, tourist association and mall information; no prices or claimed visits."
+  "review_scope": "Distinct reader decision guides; verified operator, tourist association and mall information; no prices or claimed visits.",
+  "approval": "User approved publishing four guides, relevant navigation and sitemap while keeping old held URLs excluded."
 }
