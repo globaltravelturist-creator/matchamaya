@@ -3723,4 +3723,16 @@
       <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/pt-br/2026-12-why-is-matcha-so-expensive-farm-to-cup.svg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/calculator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/calculator/"/>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/calculator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/calculator/"/>
+  </url>
 </urlset>

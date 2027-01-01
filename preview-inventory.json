@@ -1,5 +1,5 @@
 {
-  "status": "user-authorized-canonical-article-indexing-editorial-review-ongoing",
+  "status": "owner-authorized-indexing-technical-audit-editorial-review-ongoing",
   "articles": 420,
   "sources": 210,
   "routes": [
@@ -425,13 +425,7 @@
     "pt-br/artigos/2026/12/caffeine-calculator-20-oz-matcha-latte/index.html"
   ],
   "removed_untrusted_nodes": 620,
-  "indexable_structural_routes": [
-    "",
-    "es/",
-    "pt-br/",
-    "es/about/",
-    "pt-br/about/"
-  ],
+  "indexable_structural_routes": 7,
   "article_status": "410 canonical article routes indexable; 10 duplicate/source-identity routes noindex",
   "indexable_articles": 410,
   "excluded_article_routes": [
@@ -496,6 +490,6 @@
       ]
     }
   ],
-  "sitemap_urls": 415,
+  "sitemap_urls": 417,
   "image_sitemap_urls": 410
 }
