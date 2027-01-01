@@ -4,6 +4,7 @@ import argparse, csv, html as h, json, os, re, shutil
 from pathlib import Path
 from urllib.parse import urlparse,urljoin,unquote
 from lxml import html, etree
+from localize_links import rewrite
 LANGS = ('es','pt-br')
 L={
 'es':{'name':'Español','other':'Português','nav':'Explorar','intro':'Una taza, muchas historias','eyebrow':'MAGAZINE DE TÉ Y VIAJES','sub':'Descubre el mundo del matcha, desde sus orígenes y métodos hasta cafeterías, ciudades y conversaciones imaginadas.','all':'Todos los artículos','search':'Buscar por título, ciudad o tema…','filter':'Tema','found':'artículos encontrados','read':'Leer artículo','guide':'Guías','cities':'Ciudades y viajes','interviews':'Entrevistas','science':'Té y cafeína','culture':'Cultura y recetas','othercat':'Revista','calc':'Calculadora de cafeína','about':'Acerca de Matcha Maya','home':'Inicio','source':'Artículo original','related':'Sigue explorando','review':'EDICIÓN DE REVISIÓN · NO PUBLICADA','notice':'Traducción asistida por IA, pendiente de revisión editorial. Los diálogos ficticios y las limitaciones se indican en los artículos originales.','flag':'Este borrador contiene indicadores de revisión que deben comprobarse antes de publicar.','empty':'No hay resultados para esta búsqueda.','footer':'Matcha Maya · una revista de té, cultura y viajes','disclosure':'Algunos artículos utilizan personajes de IA y conversaciones ficticias. No deben confundirse con entrevistas reales ni visitas personales. Consulta la información y avisos del original.','calc_desc':'Estima un intervalo de cafeína a partir de gramos de matcha.','grams':'Gramos de matcha por bebida','servings':'Número de bebidas','mg':'mg aproximados','estimate':'Estimar','calc_note':'Estimación basada en el intervalo ilustrativo de 30–35 mg por gramo del artículo original. La cafeína real varía considerablemente según el producto y la preparación; no es una medición ni consejo médico.','remove':'Quitar','featured':'Empieza aquí','viewAll':'Ver los 210 artículos','about_desc':'Matcha Maya explora las tradiciones del té, los formatos modernos y el mundo que se abre alrededor de una taza.','noresults':'Mostrar todos','article_type':'Artículo','up':'Volver a todos los artículos','original_notice':'Enlace a la fuente en inglés.','flags':'Indicadores para revisar','interactive':'Las funciones interactivas del original necesitan una revisión independiente.'},
@@ -108,6 +109,8 @@ def build(repo,out,assets):
         content,removed=sanitize(body,source)
         posts[lang].append({'source':source,'route':route(source,lang),'title':title,'desc':desc,'body':content,'category':category(source,title),'flags':int(fm.get('numeric_review_flags',0) or 0)+int(fm.get('semantic_review_flags',0) or 0),'interactive':item.get('interactive_review_required','').lower()=='true','removed':removed})
     if len({p['route'] for l in LANGS for p in posts[l]})!=420:raise ValueError('route collision')
+    policy=Path(__file__).resolve().parent.parent/'seo/legacy-link-policy.json'
+    link_report=rewrite(posts,policy)
     out.mkdir(parents=True,exist_ok=True);(out/'assets').mkdir(exist_ok=True)
     for f in assets.iterdir():
         if f.is_file():shutil.copy2(f,out/'assets'/f.name)
@@ -147,6 +150,9 @@ def build(repo,out,assets):
     write('robots.txt','User-agent: *\nDisallow: /\n')
     # Preview inventory lists relative URLs, not misleading public/indexed sitemap.
     write('preview-inventory.json',json.dumps({'status':'review-noindex','articles':420,'sources':210,'routes':[x['route'] for l in LANGS for x in posts[l]],'removed_untrusted_nodes':sum(x['removed'] for l in LANGS for x in posts[l])},ensure_ascii=False,indent=2))
+    (out.parent/'seo').mkdir(exist_ok=True)
+    (out.parent/'seo/internal-link-report.json').write_text(json.dumps(link_report,ensure_ascii=False,indent=2),encoding='utf8')
+    print('Link audit:',link_report['counts'])
     print('Generated:',len(list(out.rglob('*.html'))),'HTML documents, 420 article pages.')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--repo',type=Path,default=Path('.'));p.add_argument('--out',type=Path,default=Path('site'));p.add_argument('--assets',type=Path,default=Path('blog-assets'));a=p.parse_args();build(a.repo,a.out,a.assets)

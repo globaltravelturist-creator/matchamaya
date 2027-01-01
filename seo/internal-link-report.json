@@ -1,0 +1,140 @@
+{
+  "counts": {
+    "exact_manifest_match": 9398,
+    "verified_404_replacement": 138,
+    "dead_links_unlinked_no_equivalent": 12,
+    "preserved_source_or_query": 18
+  },
+  "modified_article_pages": 410,
+  "unique_cross_article_pairs": 6038,
+  "unlinked_no_equivalent": {
+    "https://matchainfluencer.blogspot.com/2026/12/family-by-family-audit-sheet.html": 6,
+    "https://matchainfluencer.blogspot.com/2026/07/matcha-in-poland-matcha-mayas-complete.html": 2,
+    "https://matchainfluencer.blogspot.com/2026/07/kolkata-city-of-joys-matcha-renaissance.html": 2,
+    "https://matchainfluencer.blogspot.com/2026/07/chennai-where-filter-coffee-meets-matcha.html": 2
+  },
+  "examples": [
+    {
+      "page": "es/articulos/2026/12/matcha-lab-steer-bowl-then-ask-four/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/matcha-lab-steer-bowl-then-ask-four.html#ml-counter",
+      "to": "index.html#ml-counter",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/matcha-grades-explained-ceremonial-vs.html",
+      "to": "../../07/matcha-grades-explained-ceremonial-vs/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html",
+      "to": "../matcha-vs-coffee-caffeine-crash-and/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/matcha-grades-explained-ceremonial-vs.html",
+      "to": "../../07/matcha-grades-explained-ceremonial-vs/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html",
+      "to": "../matcha-names-decoded-usucha-koicha/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html",
+      "to": "../matcha-vs-coffee-caffeine-crash-and/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/travel-matcha-kit-guide-how-to-pack.html",
+      "to": "../travel-matcha-kit-guide-how-to-pack/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/bogota-andean-cafes-matcha-maya.html",
+      "to": "../../07/bogota-andean-cafes-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/changsha-entertainment-hubs-matcha-maya.html",
+      "to": "../../07/changsha-entertainment-hubs-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/mountain-city-matcha-matcha-maya.html",
+      "to": "../../07/mountain-city-matcha-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/bengaluru-garden-cafes-matcha-maya.html",
+      "to": "../../07/bengaluru-garden-cafes-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+      "to": "../../07/matcha-in-texas-everything-is-bigger-in/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-asia-complete-guide.html",
+      "to": "../../07/matcha-in-asia-complete-guide/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-europe-complete-guide.html",
+      "to": "../../07/matcha-in-europe-complete-guide/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/how-to-order-matcha-four-questions-and/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/ultimate-global-matcha-guide.html",
+      "to": "../../07/ultimate-global-matcha-guide/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/matcha-grades-explained-what-ceremonial/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html",
+      "to": "../matcha-vs-coffee-caffeine-crash-and/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/matcha-grades-explained-what-ceremonial/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/hangzhou-tea-heritage-matcha-maya.html",
+      "to": "../../07/hangzhou-tea-heritage-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/matcha-grades-explained-what-ceremonial/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/canals-and-green-tea-matcha-maya.html",
+      "to": "../../07/canals-and-green-tea-matcha-maya/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/matcha-grades-explained-what-ceremonial/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/interview-qingdao-matcha-host-on-local.html",
+      "to": "../../07/interview-qingdao-matcha-host-on-local/index.html",
+      "reason": "exact_manifest_match"
+    },
+    {
+      "page": "es/articulos/2026/12/matcha-grades-explained-what-ceremonial/index.html",
+      "from": "https://matchainfluencer.blogspot.com/2026/07/interview-nanjing-matcha-host-on-local.html",
+      "to": "../../07/interview-nanjing-matcha-host-on-local/index.html",
+      "reason": "exact_manifest_match"
+    }
+  ],
+  "verified_404_urls": 38,
+  "legacy_url_mappings": 34
+}

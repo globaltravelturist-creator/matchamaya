@@ -7,6 +7,7 @@ from lxml import html
 p=argparse.ArgumentParser();p.add_argument('--site',type=Path,default=Path('site'));a=p.parse_args();root=a.site.resolve()
 bad=[];anchors=[];scripts=[];metadata=[];external=0
 pages=list(root.rglob('*.html'))
+ids_by_page={p:set(html.fromstring(p.read_bytes()).xpath('//@id | //a/@name')) for p in pages}
 for path in pages:
  d=html.fromstring(path.read_bytes());relative=str(path.relative_to(root))
  if not d.xpath('//meta[@name="robots" and contains(@content,"noindex")]'):metadata.append(relative)
@@ -23,6 +24,7 @@ for path in pages:
   f=(path.parent/unquote(s.path)).resolve()
   if f.is_dir():f=f/'index.html'
   if not f.exists():bad.append((relative,v))
+  elif s.fragment and f in ids_by_page and unquote(s.fragment) not in ids_by_page[f]:anchors.append((relative,v))
 inventory=json.loads((root/'preview-inventory.json').read_text())
 assert len(inventory['routes'])==len(set(inventory['routes']))==420
 assert len(pages)==427 and all((root/r).is_file() for r in inventory['routes'])
