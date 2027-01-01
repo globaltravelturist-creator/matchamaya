@@ -1,0 +1,1 @@
+Review-only automated CSS visual checks. This directory and workflow are intentionally excluded from production.

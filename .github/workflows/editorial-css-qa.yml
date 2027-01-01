@@ -1,0 +1,43 @@
+name: Matcha Maya editorial CSS review
+on:
+  push:
+    branches:
+      - review/framer-editorial-css-qa-2027-01-01
+permissions:
+  contents: read
+jobs:
+  visual-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install free browser test tools
+        run: |
+          python -m pip install playwright tinycss2
+          python -m playwright install --with-deps chromium
+      - name: Validate CSS and responsive site
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import tinycss2
+          def check(nodes):
+            errors=[]
+            for n in nodes:
+              if n.type=='error': errors.append(n.message)
+              if n.type=='at-rule' and n.content and n.lower_at_keyword in ('media','container','supports','layer'): errors+=check(tinycss2.parse_rule_list(n.content,skip_whitespace=True,skip_comments=True))
+              elif n.type=='qualified-rule': errors += [x.message for x in tinycss2.parse_declaration_list(n.content,skip_comments=True,skip_whitespace=True) if x.type=='error']
+            return errors
+          e=check(tinycss2.parse_stylesheet(Path('assets/matcha.css').read_text(),skip_comments=True,skip_whitespace=True)); print(e); assert not e
+          PY
+          python qa/test_framer_css.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-css-qa
+          path: |
+            qa-screens/
+            qa-results.json
+          retention-days: 3
