@@ -13,176 +13,175 @@
      NO personal safe limit. NO verdict light. Clinician deferral.
      Paste in HTML view. Do NOT switch to Compose.
      ============================================================ -->
-<div id="caff" role="region" aria-label="Calculadora de cafeína - aritmética de dose e um diário de bordo">
+<div id="caff" role="region" aria-label="Calculadora de cafeína: aritmética e registro (controles inativos)">
 
 
-<a class="cf-skip" href="#cf-log-sec">Saltar para o registo de hoje</a>
+<a class="cf-skip" href="#cf-log-sec">Ir ao registro do dia</a>
 <div class="cf-amb"></div>
 <div class="cf-in">
 
 <div class="cf-top">
-  <div class="cf-brand"><span class="cf-mark">Cafeína</span><span class="cf-t">Faça a aritmética</span></div>
+  <div class="cf-brand"><span class="cf-mark">Cafeína</span><span class="cf-t">Vamos fazer as contas</span></div>
   
-    <a href="#cf-build">Compilar</a><a href="#cf-log-sec">Hoje</a><a href="#cf-stack">Empilhamento</a><a href="#cf-timing">Calendário</a><a href="#cf-zero">Zero</a><a href="#cf-table">Quadro</a>
+    <a href="#cf-build">Bebida</a><a href="#cf-log-sec">Hoje</a><a href="#cf-stack">Acúmulo</a><a href="#cf-timing">Horários</a><a href="#cf-zero">Sem cafeína</a><a href="#cf-table">Tabela</a>
   
 </div>
 
 <div class="cf-hero">
-  <span class="cf-kick"><i></i>O número que ninguém indica no menu</span>
-  <h2>Um latte de 20 onças duplo-matcha é dois cafés em uma xícara.</h2>
-  <p>Matcha carrega aproximadamente <b>30-35 mg de cafeína por grama</b> de pó, porque você bebe toda a folha moída em vez de uma infusão. Um latte grande precisa de 4-5 g para sabor como chá - que é <b>120-175 mg</b>, e desce rápido porque é frio e doce.</p>
-  <p>Isto faz a aritmética e mantém um total de dias em execução. <b>Não te diz o que é seguro para ti.</b></p>
+  <span class="cf-kick"><i></i> A quantidade que nem sempre aparece no cardápio</span>
+  <h2>Um latte duplo de matcha de 20 oz pode ter tanta cafeína quanto dois cafés pequenos.</h2>
+  <p>Para esta conta usamos <b>30–35 mg de cafeína por grama</b> de matcha, uma bebida de folha moída, não uma infusão coada. Um latte grande pode levar 4–5 g de pó: <b>120–175 mg</b> com essas hipóteses. A dose real depende do produto e da receita; o tamanho sozinho não determina.</p>
+  <p>O artigo mostra como somar a cafeína do dia. <b>Não determina qual quantidade é segura para você.</b></p>
 </div>
 
 <div class="cf-med">
-  <span class="hd">Leia isto primeiro</span>
-  <b>Nada aqui é conselho médico e nenhum limite pessoal é dado.</b> Os números são comumente citados, não medições de qualquer produto - cafeína real varia amplamente por folha, cultivar, cerveja, tamanho de serviço e preparação. <b>Se você está grávida ou amamentando, tem um problema cardíaco, uma ansiedade ou distúrbio do sono, tem menos de 18 anos, ou tomar qualquer medicação, fale com um clínico em vez de uma calculadora.</b> A sensibilidade à cafeína varia enormemente entre as pessoas. Os pontos de referência mostrados abaixo são números de nível populacional publicados e não são uma recomendação para você.
-</div>
+  <span class="hd">Leia primeiro</span>
+  <b>Não é orientação médica nem estabelece limite pessoal.</b> Os valores são estimativas, não medições de produtos; variam conforme folha, cultivar, preparo e porção.<b>Se estiver grávida ou amamentando, tiver condição cardíaca, ansiedade ou distúrbio do sono, for menor de 18 anos ou usar medicamentos, consulte um profissional de saúde.</b> A sensibilidade varia muito de pessoa para pessoa. As referências são populacionais, não recomendações pessoais.</div>
 
 
 
 <p class="cf-sr" id="cf-live" role="status"></p>
 
 <section class="cf-blk" id="cf-build" aria-labelledby="cf-build-h">
-  <div class="cf-h"><span class="no">01</span><h3 id="cf-build-h">Construir uma bebida</h3><span class="ax">Escolha · ajustar · adicionar a hoje</span></div>
+  <div class="cf-h"><span class="no">01</span><h3 id="cf-build-h">Calcular uma bebida</h3><span class="ax">Exemplo de bebida · controles inativos</span></div>
   <div class="cf-grid">
     <div class="cf-panel">
-      <div class="cf-ph"><b>Bebe.</b><span class="cf-c" id="cf-srcNote">Gama comummente citada</span></div>
+      <div class="cf-ph"><b>Bebida</b><span class="cf-c" id="cf-srcNote">Faixa estimada</span></div>
       <div class="cf-pb">
-        <div class="cf-ctl"><div class="cf-lab">O que estás a beber?</div>
+        <div class="cf-ctl"><div class="cf-lab">Qual bebida?</div>
           </div>
         <div id="cf-dynamic"></div>
-        <div class="cf-chips" id="cf-presets" role="group" aria-label="Predefinições rápidas"></div>
-        <span>Adicionar a hoje</span>
+        <div class="cf-chips" id="cf-presets" role="group" aria-label="Opções de exemplo (inativas)"></div>
+        <span>Adicionar ao dia (inativo)</span>
       </div>
     </div>
     <div>
       <div class="cf-big">
-        <span class="k">Esta bebida.</span>
+        <span class="k">Esta bebida</span>
         <div class="n" id="cf-thisN">65<small>mg</small></div>
-        <div class="r" id="cf-thisR">2 g matcha · ~32 mg/g</div>
+        <div class="r" id="cf-thisR">2 g de matcha · estimativa de ~32 mg/g</div>
       </div>
       <div class="cf-equiv">
-        <div class="cf-eq"><span class="k">Cafés filtrantes</span><div class="v" id="cf-eqCoffee">0.7</div></div>
-        <div class="cf-eq"><span class="k">Espresso</span><div class="v" id="cf-eqEsp">1.0</div></div>
-        <div class="cf-eq"><span class="k">Colas</span><div class="v" id="cf-eqCola">1.9</div></div>
+        <div class="cf-eq"><span class="k">Cafés coados</span><div class="v" id="cf-eqCoffee">0.7</div></div>
+        <div class="cf-eq"><span class="k">Espressos</span><div class="v" id="cf-eqEsp">1.0</div></div>
+        <div class="cf-eq"><span class="k">Latas de cola</span><div class="v" id="cf-eqCola">1.9</div></div>
       </div>
-      <p class="cf-refnote"><b>Equivalentes são aritméticas, não conselhos.</b> Um café filtro é tomado como 95 mg e um expresso como 63 mg - ambos são pontos médios de ampla gama. Um café pode servir muito mais ou muito menos.</p>
+      <p class="cf-refnote"><b>Os equivalentes são cálculos, não recomendações.</b> Usamos 95 mg por café coado e 63 mg por espresso como exemplos; na cafeteria pode haver muito mais ou menos.</p>
     </div>
   </div>
 </section>
 
 <section class="cf-blk" id="cf-log-sec" aria-labelledby="cf-log-h">
-  <div class="cf-h"><span class="no">02</span><h3 id="cf-log-h">Hoje é o total da corrida</h3><span class="ax">A parte que é fácil de perder o controle de</span></div>
-  <p class="cf-lede">Um matcha no café da manhã, um café às onze, um café com leite grande às três e uma tigela de açaí guaraná-toped depois do ginásio. <b>Nada disso parece muito. Juntos eles são muitas vezes passado 400 mg.</b> Adicione cada um e observe o total.</p>
+  <div class="cf-h"><span class="no">02</span><h3 id="cf-log-h">Total acumulado do dia</h3><span class="ax">A parte que costuma ser esquecida</span></div>
+  <p class="cf-lede">Um matcha no café da manhã, um café às onze, um latte grande às três e açaí com guaraná depois da academia. <b>Somando todas as fontes, é possível ultrapassar 400 mg.</b> Confira as doses reais e some as quantidades.</p>
   <div class="cf-grid">
     <div class="cf-panel">
-      <div class="cf-ph"><b>Registo</b><span class="cf-c" id="cf-count">0 pontos</span></div>
-      <div class="cf-pb"><ul class="cf-log" id="cf-log"></ul><p class="cf-empty" id="cf-empty">Nada registado ainda. Construa uma bebida acima e adicione-a.</p></div>
-      <div class="cf-logfoot"><span>Dia limpo</span><span>Copiar o registo</span><span>Exportar o JSON</span></div>
+      <div class="cf-ph"><b>Registro</b><span class="cf-c" id="cf-count">0 registros</span></div>
+      <div class="cf-pb"><ul class="cf-log" id="cf-log"></ul><p class="cf-empty" id="cf-empty">Sem registros. Os controles do diário não funcionam nesta revisão.</p></div>
+      <div class="cf-logfoot"><span>Limpar dia (inativo)</span><span>Copiar registro (inativo)</span><span>Exportar JSON (inativo)</span></div>
     </div>
     <div>
       <div class="cf-big">
-        <span class="k">Hoje até agora</span>
+        <span class="k">Total do dia</span>
         <div class="n" id="cf-totalN">0<small>mg</small></div>
-        <div class="r" id="cf-totalR">Nada registrado</div>
+        <div class="r" id="cf-totalR">Sem registros</div>
       </div>
       <div class="cf-meter">
-        <div class="cf-track" role="img" aria-label="Total do dia em relação a uma referência populacional publicada" id="cf-meterBar">
+        <div class="cf-track" role="img" aria-label="Total do dia diante de uma referência populacional, não um limite pessoal" id="cf-meterBar">
           <div class="cf-fill" id="cf-fill"></div>
           <div class="cf-mark400"></div>
         </div>
-        <div class="cf-scale"><span>0</span><span>Referência de 400 mg</span><span>800</span></div>
+        <div class="cf-scale"><span>0</span><span>400 mg: referência populacional</span><span>800</span></div>
       </div>
-      <p class="cf-refnote"><b>A marca de 400 mg é uma referência populacional publicada, não o seu limite.</b> Os reguladores geralmente citam cerca de 400 mg por dia para a maioria dos adultos saudáveis e cerca de 200 mg na gravidez. <b>Esses números não se aplicam a todos</b> - não para crianças, nem para ninguém com uma doença cardíaca, ansiedade ou distúrbio do sono, e não para ninguém sob medicação. Não há nenhum veredicto seguro aqui. Pergunte a um clínico sobre a sua própria situação.</p>
+      <p class="cf-refnote"><b>Os 400 mg são uma referência populacional, não seu limite.</b> A FDA cita 400 mg diários para a maioria dos adultos saudáveis; a EFSA usa 200 mg diários como referência na gravidez, somando todas as fontes. <b>Não são recomendações individuais</b> nem se aplicam a todo mundo. Se for menor de idade, tiver sensibilidade, condição cardíaca, ansiedade ou distúrbio do sono, ou usar medicamentos, consulte um profissional de saúde.</p>
       <div class="cf-equiv">
-        <div class="cf-eq"><span class="k">Cafés filtrantes</span><div class="v" id="cf-tCoffee">0.0</div></div>
-        <div class="cf-eq"><span class="k">Espresso</span><div class="v" id="cf-tEsp">0.0</div></div>
+        <div class="cf-eq"><span class="k">Cafés coados</span><div class="v" id="cf-tCoffee">0.0</div></div>
+        <div class="cf-eq"><span class="k">Espressos</span><div class="v" id="cf-tEsp">0.0</div></div>
       </div>
     </div>
   </div>
 </section>
 
 <section class="cf-blk" id="cf-stack" aria-labelledby="cf-stack-h">
-  <div class="cf-h"><span class="no">03</span><h3 id="cf-stack-h">Onde a cafeína se esconde</h3><span class="ax">As armadilhas de empilhamento</span></div>
-  <p class="cf-lede">As bebidas que apanham as pessoas são as que não se parecem com cafeína. <b>Uma tigela de açaí é fruta. Um smoothie verde é saúde. Um latte gelado grande é um deleite.</b> Os três podem carregar mais do que um expresso.</p>
+  <div class="cf-h"><span class="no">03</span><h3 id="cf-stack-h">Onde pode haver cafeína</h3><span class="ax">Fontes que se acumulam</span></div>
+  <p class="cf-lede">Às vezes não é óbvio quais bebidas têm cafeína. <b>Um açaí parece só fruta, um smoothie verde parece leve e um latte gelado grande parece um agrado.</b> Se contiverem guaraná, chá ou café, podem fornecer mais que um espresso; depende da receita.</p>
   <div class="cf-stack">
-    <div class="cf-sc"><h4>Xarope de guaraná no açaí</h4><p>A própria polpa de açaí tem <b>sem cafeína</b>. Mas a tigela geralmente carrega xarope de guaraná, e sementes de guaraná corre aproximadamente duas vezes cafeína de café em peso seco. Adicione um matcha ao lado e o par pode passar 150 mg sem olhar como um estimulante.</p><span class="calc">Pergunta: "tem guaraná nisso?"</span></div>
-    <div class="cf-sc"><h4>O latte de grande formato</h4><p>Muitos cafés colocam a mesma colher em todos os tamanhos, então um copo grande tem gosto fraco - e a correção é mais pó. <b>Duplo jogo em 20 oz é 4-5 g.</b> Essa é a xícara de dois cafés, e é a maneira mais comum de superar sem notar.</p><span class="calc">2 g → ~65 mg · 5 g → ~160 mg</span></div>
-    <div class="cf-sc"><h4>Amigo, bêbado como uma sessão.</h4><p>Um único copo de mate é moderado. <b>Uma sessão de cabaça reenchida vinte vezes não é uma só xícara</b> - é uma grande dose cumulativa durante uma tarde, e a etiqueta torna mais fácil continuar a dizer sim.</p><span class="calc">Contar recargas, não copos</span></div>
-    <div class="cf-sc"><h4>Chocolate, cola, bebidas energéticas</h4><p>Chocolate escuro, uma lata de cola, uma bebida energética "vitamina" e alguns pós pré-treino todos contribuem. <b>Nenhum deles é café, por isso, nenhum deles é contado.</b> quando as pessoas estimam a sua própria ingestão.</p><span class="calc">Registre-os também.</span></div>
-    <div class="cf-sc"><h4>Descafeinado não é zero</h4><p>O café descafeinado normalmente retém alguns miligramas por xícara. <b>Cinco descafeinados não é zero.</b> Se você está rastreando de perto, ele pertence ao registro.</p><span class="calc">~2-5 mg por copo</span></div>
-    <div class="cf-sc"><h4>Verde escalonado é mais baixo</h4><p>A mesma folha íngreme e descartada entrega menos do que matcha batido e consumido inteiro. <b>Hojicha está mais baixo outra vez.</b> — torrado, e por isso uma bebida habitual do fim de tarde em Kansai. Menos cafeína não significa cafeína zero.</p><span class="calc">Arlington &gt; Sencha &gt; Hojicha</span></div>
+    <div class="cf-sc"><h4>Xarope de guaraná no açaí</h4><p>A polpa de açaí pura <b>não contém cafeína naturalmente</b>; receitas podem acrescentar xarope de guaraná. A semente de guaraná pode conter aproximadamente o dobro de cafeína da de café por peso seco. Conforme as quantidades, açaí com guaraná e matcha podem juntos passar de 150 mg.</p><span class="calc">Pergunte: “Tem guaraná nisso?”</span></div>
+    <div class="cf-sc"><h4>O latte de tamanho grande</h4><p>Algumas cafeterias usam a mesma medida de pó em tamanhos diferentes, outras acrescentam mais. <b>Um latte duplo de 20 oz pode levar 4–5 g de matcha.</b> Com os valores ilustrativos, pode equivaler a dois cafés pequenos; pergunte a quantidade real de pó.</p><span class="calc">2 g → ~65 mg · 5 g → ~160 mg (exemplos)</span></div>
+    <div class="cf-sc"><h4>Mate: uma sessão não é uma xícara</h4><p>Uma xícara de mate tem quantidade variável de cafeína. <b>Uma sessão com vinte recargas da cuia não equivale a uma só xícara.</b> A quantidade acumulada depende da erva, água, tempo e recargas.</p><span class="calc">Conte as recargas, não só as xícaras</span></div>
+    <div class="cf-sc"><h4>Chocolate, cola, bebidas energéticas</h4><p>Chocolate amargo, refrigerante de cola, energéticos e alguns suplementos pré-treino podem fornecer cafeína. <b>Embora nenhum seja café, todos contam</b> ao estimar o total consumido.</p><span class="calc">Inclua no total</span></div>
+    <div class="cf-sc"><h4>Descafeinado não significa zero</h4><p>O café descafeinado costuma reter cafeína: a FDA indica de 2 a 15 mg em uma xícara de 8 oz. <b>Cinco descafeinados não equivalem a zero.</b> Se controla o consumo, leve-os em conta.</p><span class="calc">~2–5 mg por xícara (exemplo)</span></div>
+    <div class="cf-sc"><h4>O chá verde em infusão pode fornecer menos</h4><p>Uma infusão de folhas descartadas depois pode fornecer menos cafeína que o matcha, em que se consome o pó. <b>O hojicha pode ter menos cafeína</b>, embora varie conforme o produto e o preparo; em Kansai também é tomado à tarde. Menos não significa zero.</p><span class="calc">Matcha, sencha e hojicha: quantidades variáveis</span></div>
   </div>
 </section>
 
 <section class="cf-blk" id="cf-timing" aria-labelledby="cf-timing-h">
-  <div class="cf-h"><span class="no">04</span><h3 id="cf-timing-h">O que ainda está em você na hora de dormir</h3><span class="ax">Decaimento ilustrativo · não uma predição</span></div>
-  <p class="cf-lede">A meia-vida da cafeína é comumente citada em torno de cinco horas, mas varia enormemente - gravidez, medicação, função hepática e tabagismo tudo muda substancialmente. <b>Esta curva é aritmética numa meia-vida fixa, não uma previsão sobre o seu corpo.</b> Explica porque é que um café com leite às quatro horas ainda pode estar contigo à meia-noite.</p>
+  <div class="cf-h"><span class="no">04</span><h3 id="cf-timing-h">Quanta cafeína pode restar na hora de dormir</h3><span class="ax">Redução ilustrativa · não uma previsão · controles inativos</span></div>
+  <p class="cf-lede">A EFSA estima meia-vida de cerca de quatro horas em adultos saudáveis (intervalo de duas a oito); varia com gravidez, medicamentos, função hepática e tabagismo. O exemplo original usa cinco horas. <b>A curva representa um modelo matemático fixo, não uma previsão sobre seu corpo.</b> Uma bebida com cafeína às quatro da tarde ainda pode afetar você à meia-noite.</p>
   <div class="cf-decay">
     <div class="cf-drow">
-      <div class="cf-ctl"><div class="cf-lab">Cafeína tomada<span class="v" id="cf-doseTV">160</span><span class="u">mg</span></div></div>
-      <div class="cf-ctl"><div class="cf-lab">Tomado em</div></div>
+      <div class="cf-ctl"><div class="cf-lab">Cafeína consumida<span class="v" id="cf-doseTV">160</span><span class="u">mg</span></div></div>
+      <div class="cf-ctl"><div class="cf-lab">Hora do consumo</div></div>
       <div class="cf-ctl"><div class="cf-lab">Hora de dormir</div></div>
-      <div class="cf-ctl"><div class="cf-lab">Meia- vida<span class="v" id="cf-halfV">5</span><span class="u">horas</span></div></div>
+      <div class="cf-ctl"><div class="cf-lab">Meia-vida<span class="v" id="cf-halfV">5</span><span class="u">horas</span></div></div>
     </div>
     
-    <p class="cf-dout" id="cf-decayOut">Ajuste os controles para ver a aritmética.</p>
+    <p class="cf-dout" id="cf-decayOut">Os controles da curva estão inativos nesta revisão.</p>
   </div>
 </section>
 
 <section class="cf-blk" id="cf-zero" aria-labelledby="cf-zero-h">
-  <div class="cf-h"><span class="no">05</span><h3 id="cf-zero-h">As ordens honestas da cafeína zero</h3><span class="ax">A partir da coleção · todos locais</span></div>
-  <p class="cf-lede">Se você não quiser nenhum, matcha é simplesmente a ordem errada - e cada um destes é uma bebida local real em vez de um saco de chá de ervas. <b>Esta é toda a conclusão da coleção em uma grade.</b></p>
+  <div class="cf-h"><span class="no">05</span><h3 id="cf-zero-h">Opções de bebidas normalmente sem cafeína</h3><span class="ax">Bebidas locais da coleção</span></div>
+  <p class="cf-lede">Se quer evitar cafeína, matcha não é a escolha indicada. Há bebidas locais que normalmente não a contêm. <b>Confira os ingredientes: algumas versões podem levar chá, café, cacau ou guaraná.</b></p>
   <div class="cf-zeros">
-    <div class="cf-z"><span class="w">Egito · Sudão</span><b>Karkadeh</b><span>Hibisco, quente ou gelado, a mesma planta que a jamaica do México, o bissap do Senegal, o zobo da Nigéria.</span></div>
-    <div class="cf-z"><span class="w">África do Sul</span><b>Rooibos · bush</b><span>Endêmico para o Cederberg, não para a fábrica de chá.</span></div>
-    <div class="cf-z"><span class="w">Valência</span><b>Horchata de chufa</b><span>Leite de chufa, protegido por DOP, acompanhado de fartons. Não é de arroz — essa é a versão mexicana.</span></div>
-    <div class="cf-z"><span class="w">Pune · Maharashtra</span><b>Solkadhi</b><span>Kokum e coco, frio, salgado-tarte, servido após uma refeição como um digestivo.</span></div>
-    <div class="cf-z"><span class="w">Moscovo · Rússia</span><b>Ivan-chai</b><span>Erva de fogo fermentada, exportada de Koporye antes do chá chinês a ter deslocado.</span></div>
-    <div class="cf-z"><span class="w">China · Coreia · Japão</span><b>Chá de cevada torrado</b><span>Damai cha, boricha, mugicha, muitas vezes servidos de graça, mesmo grão que orzo italiano.</span></div>
-    <div class="cf-z"><span class="w">Lahore · Punjab</span><b>Lassi · sattu</b><span>Lassi com uma laje de malai; sattu é grão torrado em água. Mecanismos diferentes, ambos zero.</span></div>
-    <div class="cf-z"><span class="w">Gujarat · Tamil Nadu</span><b>Chaas · neer mor</b><span>Leitelho salgado com folha de caril e gengibre. Parte de uma família de doze membros.</span></div>
-    <div class="cf-z"><span class="w">Chennai</span><b>Sukku kaapi</b><span>Seco de gengibre "café" sem café nele. O nome é a armadilha.</span></div>
-    <div class="cf-z"><span class="w">Rio · Brasil</span><b>Água de coco</b><span>Coco verde, aberto no carrinho. Polpa de açaí muito - liso, sem o xarope.</span></div>
-    <div class="cf-z"><span class="w">Norte da China</span><b>Suanmeitang</b><span>Ameixa fumada, espinheiro, alcaçuz, açúcar de pedra.</span></div>
-    <div class="cf-z"><span class="w">Japão · Kansai</span><b>Mugicha · kombu-cha</b><span>Cevada no verão; chá de algas é salgado e é <b>não</b> Kombucha.</span></div>
+    <div class="cf-z"><span class="w">Egito · Sudão</span><b>Karkadeh</b><span>Hibisco quente ou gelado: a mesma planta da jamaica do México, do bissap do Senegal e do zobo da Nigéria.</span></div>
+    <div class="cf-z"><span class="w">África do Sul</span><b>Rooibos · honeybush</b><span>Infusões sul-africanas de plantas diferentes do chá; o rooibos é característico de Cederberg.</span></div>
+    <div class="cf-z"><span class="w">Valência</span><b>Horchata de chufa</b><span>Bebida de chufa, protegida por DOP em Valência e acompanhada de fartons. A horchata mexicana costuma ser de arroz.</span></div>
+    <div class="cf-z"><span class="w">Pune · Maharashtra</span><b>Solkadhi</b><span>Kokum e coco: bebida fria, salgada e ácida, servida após a refeição em algumas tradições.</span></div>
+    <div class="cf-z"><span class="w">Moscou · Rússia</span><b>Ivan-chai</b><span>Infusão fermentada de epilóbio, associada a Koporye na tradição russa; a história comercial exata ainda precisa ser verificada.</span></div>
+    <div class="cf-z"><span class="w">China · Coreia · Japão</span><b>Chá de cevada torrada</b><span>Damai cha, boricha e mugicha: cevada torrada, às vezes servida como cortesia. É o mesmo cereal do orzo italiano de cevada.</span></div>
+    <div class="cf-z"><span class="w">Lahore · Punjab</span><b>Lassi · sattu</b><span>Lassi com malai (nata); sattu de farinha torrada misturada com água. Receitas sem ingredientes com cafeína normalmente não a contêm.</span></div>
+    <div class="cf-z"><span class="w">Gujarat · Tamil Nadu</span><b>Chaas · neer mor</b><span>Leitelho salgado com folhas de curry e gengibre; são versões de uma família de bebidas lácteas.</span></div>
+    <div class="cf-z"><span class="w">Chennai</span><b>Sukku kaapi</b><span>Bebida de gengibre seco que pode ser feita sem café; confira os ingredientes de cada versão.</span></div>
+    <div class="cf-z"><span class="w">Rio · Brasil</span><b>Água de coco</b><span>Coco verde aberto na barraca. Também polpa de açaí pura, sem xarope de guaraná.</span></div>
+    <div class="cf-z"><span class="w">Norte da China</span><b>Suanmeitang</b><span>Ameixa defumada, espinheiro-chinês, alcaçuz e açúcar cristalizado. Bebida fria e ácida tradicional do verão.</span></div>
+    <div class="cf-z"><span class="w">Japão · Kansai</span><b>Mugicha · kombu-cha</b><span> Cevada no verão; o chá salgado de alga kombu<b>não</b> é kombucha.</span></div>
   </div>
 </section>
 
 <section class="cf-blk" id="cf-table" aria-labelledby="cf-table-h">
-  <div class="cf-h"><span class="no">06</span><h3 id="cf-table-h">Quadro de referência</h3><span class="ax">Funciona sem JavaScript</span></div>
+  <div class="cf-h"><span class="no">06</span><h3 id="cf-table-h">Tabela de referência</h3><span class="ax">Consulta estática sem JavaScript</span></div>
   <div class="cf-tw"><div class="cf-ts"><table>
-    <caption>Pontos médios e intervalos frequentemente citados - não medições</caption>
-    <thead><tr><th scope="col">Bebe.</th><th scope="col">A servir</th><th scope="col">Típico</th><th scope="col">Intervalo</th></tr></thead>
+    <caption>Valores ilustrativos e faixas estimadas, não medições</caption>
+    <thead><tr><th scope="col">Bebida</th><th scope="col">Porção</th><th scope="col">Exemplo</th><th scope="col">Faixa estimada</th></tr></thead>
     <tbody>
-      <tr><td><b>Matha, cozida</b></td><td>2 g / 60- 70 ml</td><td class="mg">~65 mg</td><td>60–70</td></tr>
-      <tr><td><b>Matcha latte, 8 onças</b></td><td>~2 g</td><td class="mg">~65 mg</td><td>60–70</td></tr>
-      <tr><td><b>Matcha latte, 12 onças</b></td><td>~3 g</td><td class="mg">~96 mg</td><td>90–105</td></tr>
-      <tr><td><b>Matcha latte, 20 onças duplo</b></td><td>~4-5 g</td><td class="mg">~145 mg</td><td>120–175</td></tr>
-      <tr><td><b>Koicha, espesso</b></td><td>~4 g / 30 ml</td><td class="mg">~130 mg</td><td>120–140</td></tr>
-      <tr><td><b>Sencha, mergulhada</b></td><td>1 xícara</td><td class="mg">~30 mg</td><td>20–45</td></tr>
-      <tr><td><b>Hojicha, torrado</b></td><td>1 xícara</td><td class="mg">~20 mg</td><td>10–30</td></tr>
-      <tr><td><b>Café filtrante</b></td><td>240 ml</td><td class="mg">~95 mg</td><td>70–140</td></tr>
-      <tr><td><b>Espresso</b></td><td>30 ml de solução única</td><td class="mg">~63 mg</td><td>50–75</td></tr>
-      <tr><td><b>Beterraba fria</b></td><td>350 ml</td><td class="mg">~155 mg</td><td>100–200</td></tr>
-      <tr><td><b>Café instantâneo</b></td><td>1 xícara</td><td class="mg">~65 mg</td><td>30–90</td></tr>
+      <tr><td><b>Matcha batido</b></td><td>2 g / 60- 70 ml</td><td class="mg">~65 mg</td><td>60–70</td></tr>
+      <tr><td><b>Matcha latte, 8 oz</b></td><td>~2 g</td><td class="mg">~65 mg</td><td>60–70</td></tr>
+      <tr><td><b>Matcha latte, 12 oz</b></td><td>~3 g</td><td class="mg">~96 mg</td><td>90–105</td></tr>
+      <tr><td><b>Matcha latte duplo, 20 oz</b></td><td>~4-5 g</td><td class="mg">~145 mg</td><td>120–175</td></tr>
+      <tr><td><b>Koicha (matcha espesso)</b></td><td>~4 g / 30 ml</td><td class="mg">~130 mg</td><td>120–140</td></tr>
+      <tr><td><b>Sencha em infusão</b></td><td>1 xícara</td><td class="mg">~30 mg</td><td>20–45</td></tr>
+      <tr><td><b>Hojicha torrado</b></td><td>1 xícara</td><td class="mg">~20 mg</td><td>10–30</td></tr>
+      <tr><td><b>Café coado</b></td><td>240 ml</td><td class="mg">~95 mg</td><td>70–140</td></tr>
+      <tr><td><b>Espresso</b></td><td>30 ml (simples)</td><td class="mg">~63 mg</td><td>50–75</td></tr>
+      <tr><td><b>Café de extração a frio (cold brew)</b></td><td>350 ml</td><td class="mg">~155 mg</td><td>100–200</td></tr>
+      <tr><td><b>Café solúvel</b></td><td>1 xícara</td><td class="mg">~65 mg</td><td>30–90</td></tr>
       <tr><td><b>Chá preto</b></td><td>1 xícara</td><td class="mg">~47 mg</td><td>25–60</td></tr>
-      <tr><td><b>Chai · doodh patti</b></td><td>1 vidro</td><td class="mg">~50 mg</td><td>30–70</td></tr>
+      <tr><td><b>Chai · doodh patti</b></td><td>1 copo</td><td class="mg">~50 mg</td><td>30–70</td></tr>
       <tr><td><b>Yerba mate</b></td><td>1 xícara, não uma sessão</td><td class="mg">~80 mg</td><td>30–120</td></tr>
-      <tr><td><b>Cola</b></td><td>330 ml de lata</td><td class="mg">~35 mg</td><td>30–45</td></tr>
+      <tr><td><b>Cola</b></td><td>Lata de 330 ml</td><td class="mg">~35 mg</td><td>30–45</td></tr>
       <tr><td><b>Bebidas energéticas</b></td><td>250 ml</td><td class="mg">~80 mg</td><td>70–160</td></tr>
-      <tr><td><b>Chocolate escuro</b></td><td>50 g, 70%+</td><td class="mg">~40 mg</td><td>20–60</td></tr>
-      <tr><td><b>Café descafeinado</b></td><td>1 xícara</td><td class="mg">~3 mg</td><td>2–5</td></tr>
-      <tr><td><b>Xarope de guaraná</b></td><td>em uma tigela de açaí</td><td class="mg">varia</td><td>significativo</td></tr>
-      <tr><td><b>Roibos, cevada, hibisco, ivan-chai, solkadhi, lassi, sattu, açaí simples</b></td><td>qualquer</td><td class="z">0 mg</td><td>nenhum</td></tr>
+      <tr><td><b>Chocolate amargo</b></td><td>50 g, 70%+</td><td class="mg">~40 mg</td><td>20–60</td></tr>
+      <tr><td><b>Café descafeinado</b></td><td>1 xícara</td><td class="mg">~3 mg</td><td>2–5 (exemplo; FDA: 2–15 mg/8 oz)</td></tr>
+      <tr><td><b>Xarope de guaraná</b></td><td>Em uma tigela de açaí</td><td class="mg">Variável</td><td>Depende do xarope</td></tr>
+      <tr><td><b>Rooibos, cevada, hibisco, ivan-chai, solkadhi, lassi, sattu e açaí sem ingredientes estimulantes</b></td><td>Receita tradicional</td><td class="z">0 mg (sem ingredientes com cafeína)</td><td>Depende dos ingredientes</td></tr>
     </tbody>
   </table></div>
-  <p class="cf-note">Os pontos médios são usados para a aritmética. <b>As porções reais variam muito</b> - um café expresso pode ser duplo, um "cup" de café filtro pode ser 350 ml, e a dose de matcha é raramente divulgada. Trate cada figura como uma estimativa. <b>Nada aqui é um conselho médico.</b></p>
+  <p class="cf-note">Para calcular usamos valores ilustrativos. <b>As porções reais variam muito</b>: um espresso pode ser duplo, um café coado pode ter 350 ml e nem sempre se informa a dose de matcha. Trate cada número como estimativa. <b>Não é orientação médica.</b></p>
   </div>
 </section>
 
-<p class="cf-foot"><b>Esta calculadora faz aritmética, não medicina.</b> Cada figura é uma faixa ou ponto médio comumente citado, não uma medição de qualquer produto, e o conteúdo de cafeína real varia substancialmente com folha, cultivar, moagem, água, tempo de cerveja, tamanho de serviço e preparação. A curva de decaimento é aritmética ilustrativa em uma meia-vida fixa; metabolismo de cafeína real varia amplamente com gravidez, medicação, função hepática, idade e tabagismo. Os números de 400 mg e 200 mg são publicados pontos de referência de nível populacional e são explicitamente <b>não</b> um limite pessoal ou uma recomendação. <b>Nenhuma marca, varejista ou produto é endossado, nenhum preço é citado, e nenhuma alegação é feita sobre calma, foco, energia ou qualquer outro efeito.</b> Se a cafeína importa para a sua saúde, fale com um clínico. Matcha Maya e Luna Caju são AI influenciador personas criado por Beach Lover Global Traveler ; nem viajou, provou ou testou nada.</p>
+<p class="cf-foot"><b>Este recurso apresenta cálculos, não medicina.</b> Cada número é estimativa ou valor ilustrativo, não medição do produto. O teor real varia conforme folha, cultivar, moagem, água, tempo, porção e preparo. O modelo de redução usa meia-vida fixa; o metabolismo real varia com gravidez, medicamentos, função hepática, idade e tabagismo. As referências populacionais de 400 e 200 mg explicitamente <b>não</b> são limites pessoais nem recomendações. <b>Não há endosso a marca, loja ou produto, não há cotações de preços nem promessas de calma, foco, energia ou outros efeitos.</b> Consulte um profissional de saúde se a cafeína afeta sua saúde. Matcha Maya e Luna Caju são personagens de IA criadas por Beach Lover Global Traveler; não viajaram, degustaram nem testaram nada.</p>
 
 </div>
 <div class="cf-toast" id="cf-toast"></div>
@@ -191,4 +190,6 @@
 
 <!-- ==================== END CAFFEINE CALCULATOR ==================== -->
 </div>
-</div><aside class="note external-citations" aria-label="Referências complementares"><h2>Referências complementares</h2><p>A faixa de cafeína do artigo é ilustrativa; a quantidade real varia com o produto e o preparo. Estas fontes oferecem informações gerais sobre cafeína, não medições do produto nem orientação médica personalizada.</p><ul><li><a href="https://www.efsa.europa.eu/es/topics/topic/caffeine" rel="noopener noreferrer" hreflang="es">EFSA — segurança da cafeína (espanhol)</a></li><li><a href="https://bvsms.saude.gov.br/bvs/publicacoes/desmistificando_duvidas_sobre_alimenta%C3%A7%C3%A3o_nutricao.pdf#page=79" rel="noopener noreferrer" hreflang="pt">Ministério da Saúde — alimentação, café e cafeína</a></li><li><a href="https://www.agenciabrasilia.df.gov.br/w/consumo-de-chas-sem-orientacao-pode-ser-prejudicial-a-saude" rel="noopener noreferrer" hreflang="pt">Agência Brasília — cuidados com o consumo de chás</a></li></ul></aside><div class="source-bottom"><a href="https://matchainfluencer.blogspot.com/2026/12/caffeine-calculator-20-oz-matcha-latte.html" rel="noopener noreferrer">Artigo original ↗</a><p>Link para a fonte em inglês.</p></div></article><section class="section related"><div class="section-head"><h2>Continue explorando</h2></div><div class="cards"><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../matcha-vs-coffee-caffeine-crash-and/index.html">Matcha e café: cafeína e custo</a></h3><p>Compare faixas de cafeína, custo por bebida e diferenças de preparo sem presumir uma dose pessoal segura.</p><a class="read" href="../matcha-vs-coffee-caffeine-crash-and/index.html">Ler artigo <span aria-hidden="true">→</span></a></article><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/07/matcha-belgium-maya-goes-around-belgium.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../../07/matcha-belgium-maya-goes-around-belgium/index.html">Matcha pela Bélgica: vinte cidades e dois tipos de waffle</a></h3><p>Conheça diferenças entre waffles de Bruxelas e Liège, chocolate quente e contextos urbanos belgas.</p><a class="read" href="../../07/matcha-belgium-maya-goes-around-belgium/index.html">Ler artigo <span aria-hidden="true">→</span></a></article><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../matcha-names-decoded-usucha-koicha/index.html">Nomes do matcha: usucha, koicha e outras bebidas</a></h3><p>Decifre 26 termos de cardápio, técnicas de preparo e rótulos de matcha com explicações práticas.</p><a class="read" href="../matcha-names-decoded-usucha-koicha/index.html">Ler artigo <span aria-hidden="true">→</span></a></article></div></section></main><footer><div><a class="brand-footer" href="../../../../index.html">Matcha Maya</a><p>Matcha Maya · uma revista de chá, cultura e viagens</p><p class="fine">Alguns artigos usam personagens de IA e conversas fictícias. Não devem ser confundidos com entrevistas reais nem visitas pessoais. Consulte as informações e avisos do original.</p><a href="../../../../about/index.html">Sobre Matcha Maya</a></div><div class="footer-right"><a href="../../../../../es/articulos/2026/12/caffeine-calculator-20-oz-matcha-latte/index.html">Español ↗</a><p class="fine">© Matcha Maya · Review edition</p></div></footer></body></html>
+
+
+</div><aside class="note external-citations" aria-label="Referências complementares"><h2>Referências complementares</h2><p>A faixa de cafeína do artigo é ilustrativa; a quantidade real varia com o produto e o preparo. Estas fontes oferecem informações gerais sobre cafeína, não medições do produto nem orientação médica personalizada.</p><ul><li><a href="https://www.efsa.europa.eu/es/topics/topic/caffeine" rel="noopener noreferrer" hreflang="es">EFSA — segurança da cafeína (espanhol)</a></li><li><a href="https://bvsms.saude.gov.br/bvs/publicacoes/desmistificando_duvidas_sobre_alimenta%C3%A7%C3%A3o_nutricao.pdf#page=79" rel="noopener noreferrer" hreflang="pt">Ministério da Saúde — alimentação, café e cafeína</a></li><li><a href="https://www.agenciabrasilia.df.gov.br/w/consumo-de-chas-sem-orientacao-pode-ser-prejudicial-a-saude" rel="noopener noreferrer" hreflang="pt">Agência Brasília — cuidados com o consumo de chás</a></li></ul></aside><div class="source-bottom"><a href="https://matchainfluencer.blogspot.com/2026/12/caffeine-calculator-20-oz-matcha-latte.html" rel="noopener noreferrer">Artigo original ↗</a><p>Link para a fonte em inglês.</p></div></article><section class="section related"><div class="section-head"><h2>Continue explorando</h2></div><div class="cards"><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/12/matcha-vs-coffee-caffeine-crash-and.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../matcha-vs-coffee-caffeine-crash-and/index.html">Matcha e café: cafeína e custo</a></h3><p>Compare faixas de cafeína, custo por bebida e diferenças de preparo sem presumir uma dose pessoal segura.</p><a class="read" href="../matcha-vs-coffee-caffeine-crash-and/index.html">Ler artigo <span aria-hidden="true">→</span></a></article><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/12/matcha-names-decoded-usucha-koicha.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../matcha-names-decoded-usucha-koicha/index.html">Nomes do matcha: usucha, koicha e outras bebidas</a></h3><p>Decifre 26 termos de cardápio, técnicas de preparo e rótulos de matcha com explicações práticas.</p><a class="read" href="../matcha-names-decoded-usucha-koicha/index.html">Ler artigo <span aria-hidden="true">→</span></a></article><article class="card" data-category="science" data-search="https://matchainfluencer.blogspot.com/2026/07/matcha-belgium-maya-goes-around-belgium.html"><div class="cardtop"><span class="category">Chá e cafeína</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="../../07/matcha-belgium-maya-goes-around-belgium/index.html">Matcha pela Bélgica: vinte cidades e dois tipos de waffle</a></h3><p>Conheça diferenças entre waffles de Bruxelas e Liège, chocolate quente e contextos urbanos belgas.</p><a class="read" href="../../07/matcha-belgium-maya-goes-around-belgium/index.html">Ler artigo <span aria-hidden="true">→</span></a></article></div></section></main><footer><div><a class="brand-footer" href="../../../../index.html">Matcha Maya</a><p>Matcha Maya · uma revista de chá, cultura e viagens</p><p class="fine">Alguns artigos usam personagens de IA e conversas fictícias. Não devem ser confundidos com entrevistas reais nem visitas pessoais. Consulte as informações e avisos do original.</p><a href="../../../../about/index.html">Sobre Matcha Maya</a></div><div class="footer-right"><a href="../../../../../es/articulos/2026/12/caffeine-calculator-20-oz-matcha-latte/index.html">Español ↗</a><p class="fine">© Matcha Maya · Review edition</p></div></footer></body></html>
