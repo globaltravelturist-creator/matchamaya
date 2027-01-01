@@ -2,8 +2,8 @@
   "production_base": "https://globaltravelturist-creator.github.io/matchamaya/",
   "status": "review-noindex",
   "article_metadata_count": 420,
-  "title_changed": 420,
-  "description_changed": 420,
+  "title_changed": 416,
+  "description_changed": 416,
   "duplicate_routes_canonicalized": 6,
   "source_review_hold_routes": 4,
   "records": [
@@ -1731,8 +1731,8 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-brisbane-matcha-brunch-host-0910374331/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
-      "description_changed": true
+      "title_changed": false,
+      "description_changed": false
     },
     {
       "route": "es/articulos/2026/07/interview-perth-matcha-beach-cafe-owner-02016389823/index.html",
@@ -1742,8 +1742,8 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-perth-matcha-beach-cafe-owner-02016389823/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
-      "description_changed": true
+      "title_changed": false,
+      "description_changed": false
     },
     {
       "route": "es/articulos/2026/07/interview-adelaide-matcha-pastry-maker-01417468289/index.html",
@@ -4041,8 +4041,8 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-brisbane-matcha-brunch-host-0910374331/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
-      "description_changed": true
+      "title_changed": false,
+      "description_changed": false
     },
     {
       "route": "pt-br/artigos/2026/07/interview-perth-matcha-beach-cafe-owner-02016389823/index.html",
@@ -4052,8 +4052,8 @@
       "canonical": "https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-perth-matcha-beach-cafe-owner-02016389823/",
       "duplicate": false,
       "source_review_hold": "",
-      "title_changed": true,
-      "description_changed": true
+      "title_changed": false,
+      "description_changed": false
     },
     {
       "route": "pt-br/artigos/2026/07/interview-adelaide-matcha-pastry-maker-01417468289/index.html",
