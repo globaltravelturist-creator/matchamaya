@@ -25,3 +25,7 @@ Open `http://localhost:8000/`. The generated static pages can also be opened off
 ## Prior to publishing
 
 Resolve numerical, negation, factual, disclosure and language-quality review flags. Verify links, image rights and localized interactive behavior. Rebuild and rerun checks after any draft modifications. Confirm final hosting and production base URL. No publishing workflow is included in this branch.
+
+## Sitemap and indexing guard
+
+See [SEO-SITEMAP.md](SEO-SITEMAP.md) for the Google-aligned release sitemap generator and [readiness report](seo/sitemap-readiness.json). All 427 current review routes remain noindex, and this branch deliberately does not supply a live sitemap.xml.
