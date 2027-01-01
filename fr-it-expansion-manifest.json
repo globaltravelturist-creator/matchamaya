@@ -1,5 +1,5 @@
 {
-  "status": "review-only-noindex-unpublished",
+  "status": "owner-approved-starter-release",
   "base_live_commit": "d0227349ff6cfac4b6c6e7b1e835d88956dc7ed9",
   "source_catalog": {
     "archive_sources": 210,
@@ -21,14 +21,16 @@
       "source_pair": "sg",
       "fr": "fr/articles/2027/01/matcha-singapour-centre-cafes/index.html",
       "it": "it/articoli/2027/01/matcha-singapore-centro-caffe/index.html",
-      "status": "source-aligned-reviewed-noindex"
+      "status": "source-aligned-reviewed-indexable"
     },
     {
       "source_pair": "ky",
       "fr": "fr/articles/2027/01/matcha-kyoto-uji-experience/index.html",
       "it": "it/articoli/2027/01/matcha-kyoto-uji-esperienza/index.html",
-      "status": "source-aligned-reviewed-noindex"
+      "status": "source-aligned-reviewed-indexable"
     }
   ],
-  "remaining": "210 archived sources remain for FR/IT; some are held/excluded. Preserve every source and label drafts separately; do not index held content. Map not released until sufficient localized equivalents exist."
+  "remaining": "210 archived sources remain for FR/IT; some are held/excluded. Preserve every source and label drafts separately; do not index held content. Map not released until sufficient localized equivalents exist.",
+  "publication_approval": "2027-01-01",
+  "released_at": "2027-01-01T13:14:25Z"
 }
