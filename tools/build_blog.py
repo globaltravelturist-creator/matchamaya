@@ -6,6 +6,7 @@ from urllib.parse import urlparse,urljoin,unquote
 from lxml import html, etree
 from localize_links import rewrite
 from related_articles import recommendations
+from external_citations import improve, load_policy, citation_block
 LANGS = ('es','pt-br')
 L={
 'es':{'name':'Español','other':'Português','nav':'Explorar','intro':'Una taza, muchas historias','eyebrow':'MAGAZINE DE TÉ Y VIAJES','sub':'Descubre el mundo del matcha, desde sus orígenes y métodos hasta cafeterías, ciudades y conversaciones imaginadas.','all':'Todos los artículos','search':'Buscar por título, ciudad o tema…','filter':'Tema','found':'artículos encontrados','read':'Leer artículo','guide':'Guías','cities':'Ciudades y viajes','interviews':'Entrevistas','science':'Té y cafeína','culture':'Cultura y recetas','othercat':'Revista','calc':'Calculadora de cafeína','about':'Acerca de Matcha Maya','home':'Inicio','source':'Artículo original','related':'Sigue explorando','review':'EDICIÓN DE REVISIÓN · NO PUBLICADA','notice':'Traducción asistida por IA, pendiente de revisión editorial. Los diálogos ficticios y las limitaciones se indican en los artículos originales.','flag':'Este borrador contiene indicadores de revisión que deben comprobarse antes de publicar.','empty':'No hay resultados para esta búsqueda.','footer':'Matcha Maya · una revista de té, cultura y viajes','disclosure':'Algunos artículos utilizan personajes de IA y conversaciones ficticias. No deben confundirse con entrevistas reales ni visitas personales. Consulta la información y avisos del original.','calc_desc':'Estima un intervalo de cafeína a partir de gramos de matcha.','grams':'Gramos de matcha por bebida','servings':'Número de bebidas','mg':'mg aproximados','estimate':'Estimar','calc_note':'Estimación basada en el intervalo ilustrativo de 30–35 mg por gramo del artículo original. La cafeína real varía considerablemente según el producto y la preparación; no es una medición ni consejo médico.','remove':'Quitar','featured':'Empieza aquí','viewAll':'Ver los 210 artículos','about_desc':'Matcha Maya explora las tradiciones del té, los formatos modernos y el mundo que se abre alrededor de una taza.','noresults':'Mostrar todos','article_type':'Artículo','up':'Volver a todos los artículos','original_notice':'Enlace a la fuente en inglés.','flags':'Indicadores para revisar','interactive':'Las funciones interactivas del original necesitan una revisión independiente.'},
@@ -14,7 +15,7 @@ L={
 CATS=['guide','cities','interviews','science','culture','othercat']
 DROP={'script','style','iframe','object','embed','link','meta','base','noscript','template','canvas','svg','math','form','input','textarea','select','button','video','audio'}
 SAFE_TAGS={'div','section','article','aside','header','footer','main','p','h1','h2','h3','h4','h5','h6','span','strong','b','em','i','u','s','sub','sup','small','a','img','figure','figcaption','picture','source','blockquote','ul','ol','li','dl','dt','dd','table','thead','tbody','tfoot','tr','th','td','caption','colgroup','col','hr','br','pre','code','kbd','samp','var','details','summary','mark','time','abbr','cite','address'}
-SAFE_ATTRS={'href','src','srcset','alt','title','width','height','colspan','rowspan','scope','datetime','id','class','role','aria-label','aria-labelledby','aria-describedby','lang','dir','start','type'}
+SAFE_ATTRS={'href','src','srcset','alt','title','rel','width','height','colspan','rowspan','scope','datetime','id','class','role','aria-label','aria-labelledby','aria-describedby','lang','dir','start','type'}
 def esc(x):return h.escape(str(x),quote=True)
 def rel(frompath,topath):return os.path.relpath(topath,Path(frompath).parent).replace(os.sep,'/')
 def safe_url(v,base):
@@ -83,7 +84,7 @@ def sanitize(body,source):
             e.set('loading','lazy');e.set('decoding','async')
             if e.get('alt') is None:e.set('alt','')
         if e.tag=='a' and e.get('href','').startswith(('http://','https://')):
-            e.set('rel','noopener noreferrer')
+            e.set('rel',' '.join(sorted({'noopener','noreferrer'} | (set((e.get('rel') or '').lower().split()) & {'nofollow','sponsored','ugc'}))))
     return ''.join(html.tostring(e,encoding='unicode',method='html') for e in root),removed
 def page(path,lang,title,desc,body,other,css=True,article=False):
     loc=L[lang]; home=rel(path,f'{lang}/index.html');calc=rel(path,f'{lang}/calculator/index.html');about=rel(path,f'{lang}/about/index.html');switch=rel(path,other)
@@ -113,6 +114,8 @@ def build(repo,out,assets):
     policy=Path(__file__).resolve().parent.parent/'seo/legacy-link-policy.json'
     link_report=rewrite(posts,policy)
     related_map,related_report=recommendations(posts)
+    citation_policy=load_policy(policy.parent/'external-citation-policy.json')
+    citation_report=improve(posts,citation_policy)
     out.mkdir(parents=True,exist_ok=True);(out/'assets').mkdir(exist_ok=True)
     for f in assets.iterdir():
         if f.is_file():shutil.copy2(f,out/'assets'/f.name)
@@ -140,12 +143,14 @@ def build(repo,out,assets):
         qa=f'<div class="note"><b>{loc["notice"]}</b> {loc["flag"] if p["flags"] else ""} {loc["interactive"] if p["interactive"] else ""}</div>'
         if p['flags']:qa+=f'<div class="qa-count">{loc["flags"]}: {p["flags"]}</div>'
         relatedhtml=''.join(card(x,path) for x in related)
-        content=f'<article class="article-shell"><div class="breadcrumb"><a href="{rel(path,home)}">← {loc["up"]}</a><span>{loc[p["category"]]}</span></div><header class="article-head"><span class="category">{loc[p["category"]]}</span><h1>{esc(p["title"])}</h1><p class="dek">{esc(p["desc"])}</p><a class="source-link" href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a></header>{qa}<div class="article-body">{p["body"]}</div><div class="source-bottom"><a href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a><p>{loc["original_notice"]}</p></div></article><section class="section related"><div class="section-head"><h2>{loc["related"]}</h2></div><div class="cards">{relatedhtml}</div></section>'
+        content=f'<article class="article-shell"><div class="breadcrumb"><a href="{rel(path,home)}">← {loc["up"]}</a><span>{loc[p["category"]]}</span></div><header class="article-head"><span class="category">{loc[p["category"]]}</span><h1>{esc(p["title"])}</h1><p class="dek">{esc(p["desc"])}</p><a class="source-link" href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a></header>{qa}<div class="article-body">{p["body"]}</div>{p["citations"]}<div class="source-bottom"><a href="{esc(p["source"])}" rel="noopener noreferrer">{loc["source"]} ↗</a><p>{loc["original_notice"]}</p></div></article><section class="section related"><div class="section-head"><h2>{loc["related"]}</h2></div><div class="cards">{relatedhtml}</div></section>'
         write(path,page(path,lang,p['title'],p['desc'],content,other[p['source']],article=True))
       path=f'{lang}/about/index.html';content=f'<section class="simple"><div class="overline">{loc["eyebrow"]}</div><h1>{loc["about"]}</h1><p>{loc["about_desc"]}</p><div class="note">{loc["disclosure"]}</div><p>{loc["notice"]}</p><a class="primary" href="{rel(path,home)}">{loc["viewAll"]}</a></section>'
       write(path,page(path,lang,loc['about'],loc['about_desc'],content,f'{otherlang}/about/index.html'))
       path=f'{lang}/calculator/index.html';article=next(p for p in posts[lang] if 'caffeine-calculator-20-oz' in p['source'])
-      content=f'<section class="simple calculator"><div class="overline">{loc["eyebrow"]}</div><h1>{loc["calc"]}</h1><p>{loc["calc_desc"]}</p><div class="calc-box"><label for="grams">{loc["grams"]}</label><input id="grams" type="number" min="0" max="20" step="0.1" value="2"><label for="servings">{loc["servings"]}</label><input id="servings" type="number" min="0" max="20" step="1" value="1"><button id="estimate" class="primary">{loc["estimate"]}</button><output id="calc-result" data-unit="{loc["mg"]}" aria-live="polite">60–70 {loc["mg"]}</output></div><div class="note">{loc["calc_note"]}</div><p><a href="{rel(path,article["route"])}">{loc["read"]}: {esc(article["title"])} →</a></p></section>'
+      calc_citations,calc_count=citation_block(citation_policy,citation_policy['calculator']['sources'],citation_policy['calculator']['note'],lang)
+      citation_report['counts']['calculator_supplemental_links']=citation_report['counts'].get('calculator_supplemental_links',0)+calc_count
+      content=f'<section class="simple calculator"><div class="overline">{loc["eyebrow"]}</div><h1>{loc["calc"]}</h1><p>{loc["calc_desc"]}</p><div class="calc-box"><label for="grams">{loc["grams"]}</label><input id="grams" type="number" min="0" max="20" step="0.1" value="2"><label for="servings">{loc["servings"]}</label><input id="servings" type="number" min="0" max="20" step="1" value="1"><button id="estimate" class="primary">{loc["estimate"]}</button><output id="calc-result" data-unit="{loc["mg"]}" aria-live="polite">60–70 {loc["mg"]}</output></div><div class="note">{loc["calc_note"]}</div>{calc_citations}<p><a href="{rel(path,article["route"])}">{loc["read"]}: {esc(article["title"])} →</a></p></section>'
       write(path,page(path,lang,loc['calc'],loc['calc_desc'],content,f'{otherlang}/calculator/index.html'))
     root='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Matcha Maya — edition selector</title><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="assets/matcha.css"><link rel="icon" href="assets/logo.svg"></head><body class="landing"><main class="landing-inner"><div class="landing-brand"><img src="assets/logo.svg" alt="" width="80" height="80"><span class="overline">MATCHA MAYA · REVIEW EDITION</span><h1>Una taza.<br>Uma xícara.</h1><p>Dos idiomas, 210 historias.<br>Dois idiomas, 210 histórias.</p><div class="language-cards"><a href="es/index.html" lang="es"><span>ES</span><b>Español</b><small>210 artículos →</small></a><a href="pt-br/index.html" lang="pt-br"><span>BR</span><b>Português</b><small>210 artigos →</small></a></div><p class="fine">Unpublished review drafts · Rascunhos de revisão</p></div></main></body></html>'''
     write('index.html',root)
@@ -155,6 +160,8 @@ def build(repo,out,assets):
     (out.parent/'seo').mkdir(exist_ok=True)
     (out.parent/'seo/internal-link-report.json').write_text(json.dumps(link_report,ensure_ascii=False,indent=2),encoding='utf8')
     (out.parent/'seo/related-article-report.json').write_text(json.dumps(related_report,ensure_ascii=False,indent=2),encoding='utf8')
+    (out.parent/'seo/external-citation-report.json').write_text(json.dumps(citation_report,ensure_ascii=False,indent=2),encoding='utf8')
+    print('External citations:',citation_report['counts'])
     print('Related article coverage:',related_report['unique_targets_per_language'])
     print('Link audit:',link_report['counts'])
     print('Generated:',len(list(out.rglob('*.html'))),'HTML documents, 420 article pages.')

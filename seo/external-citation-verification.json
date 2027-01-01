@@ -1,0 +1,429 @@
+{
+  "checked": "2027-01-01",
+  "scope": "Manually verified public Spanish and Portuguese new or replacement citations only. HTTP check does not certify article claims. Original sources in other languages intentionally left unchanged.",
+  "total_urls": 42,
+  "statuses": {
+    "200": 39,
+    "403": 2,
+    "429": 1
+  },
+  "results": [
+    {
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/desmistificando_duvidas_sobre_alimenta%C3%A7%C3%A3o_nutricao.pdf#page=79",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://bvsms.saude.gov.br/bvs/publicacoes/desmistificando_duvidas_sobre_alimenta%C3%A7%C3%A3o_nutricao.pdf#page=79",
+      "title": "",
+      "document_language": "",
+      "content_type": "application/pdf",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://clientebancario.bportugal.pt/pt-pt/onde-trocar-moeda",
+      "expected_language": "pt",
+      "status": 403,
+      "reason": "HTTP Error 403: Forbidden",
+      "verification": "official_web_search_confirmed_direct_access_limited"
+    },
+    {
+      "url": "https://colombia.travel/es/encanto/sabores/ruta-del-cafe-colombiano",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://colombia.travel/es/encanto/sabores/ruta-del-cafe-colombiano",
+      "title": "Ruta del Café Colombiano | Colombia Travel",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://colombia.travel/pt/encanto/destinos-con-experiencias-que-emocionan/uma-viagem-inesquecivel-pela",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://colombia.travel/pt/encanto/destinos-con-experiencias-que-emocionan/uma-viagem-inesquecivel-pela",
+      "title": "Descubra a rota do café colombiano | Colômbia Viagens",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://ich.unesco.org/es/RL/la-cultura-de-los-hawkers-en-singapur-practicas-culinarias-y-comidas-en-comun-en-un-contexto-urbano-multicultural-01568",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://ich.unesco.org/es/RL/la-cultura-de-los-hawkers-en-singapur-practicas-culinarias-y-comidas-en-comun-en-un-contexto-urbano-multicultural-01568",
+      "title": "",
+      "document_language": "",
+      "content_type": "text/html",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://parquesnaturais.visitbrasil.com/es/parques/jericoacoara",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://parquesnaturais.visitbrasil.com/es/parques/jericoacoara",
+      "title": "Parques Naturais do Brasil — Visit Brasil",
+      "document_language": "pt-BR",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish official search result; direct region-served Portuguese variant also complies with approved language scope."
+    },
+    {
+      "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=550358",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://spanish.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=550358",
+      "title": "Un recorrido a pie para disfrutar de la comida y la cultura tradicional en un palacio y una aldea de casas hanok- VISITKOREA",
+      "document_language": "es",
+      "content_type": "text/html;charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=104074",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://spanish.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=104074",
+      "title": "Museo del Té Areumdaun (Beautiful Tea Museum) (아름다운 차박물관)- VISITKOREA",
+      "document_language": "es",
+      "content_type": "text/html;charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://turismo.buenosaires.gob.ar/es/article/bares-notables",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://turismo.buenosaires.gob.ar/es/article/bares-notables",
+      "title": "Bares Notables | Sitio oficial de turismo de la Ciudad de Buenos Aires",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://visitmexico.com/es/estado/9/ciudad-de-mexico",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://visitmexico.com/es/estado/9/ciudad-de-mexico",
+      "title": "Visit Mexico",
+      "document_language": "es-MX",
+      "content_type": "text/html; charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.agenciabrasilia.df.gov.br/w/consumo-de-chas-sem-orientacao-pode-ser-prejudicial-a-saude",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.agenciabrasilia.df.gov.br/w/consumo-de-chas-sem-orientacao-pode-ser-prejudicial-a-saude",
+      "title": "Consumo de chás sem orientação pode ser prejudicial à saúde",
+      "document_language": "pt-BR",
+      "content_type": "text/html;charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-valor-efetivo-total-vet",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-valor-efetivo-total-vet",
+      "title": "Banco Central do Brasil",
+      "document_language": "pt-BR",
+      "content_type": "text/html",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.bcb.gov.br/meubc/faqs/p/qual-a-taxa-de-cambio-cobrada-quando-faco-compras-de-bens-e-servicos-no-exterior-em-moeda-estrangeira-utilizando-cartao-de-credito",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.bcb.gov.br/meubc/faqs/p/qual-a-taxa-de-cambio-cobrada-quando-faco-compras-de-bens-e-servicos-no-exterior-em-moeda-estrangeira-utilizando-cartao-de-credito",
+      "title": "Banco Central do Brasil",
+      "document_language": "pt-BR",
+      "content_type": "text/html",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.br.emb-japan.go.jp/files/000164247.pdf#page=19",
+      "expected_language": "pt",
+      "status": 403,
+      "reason": "HTTP Error 403: Forbidden",
+      "verification": "official_web_search_confirmed_direct_access_limited"
+    },
+    {
+      "url": "https://www.efsa.europa.eu/es/topics/topic/caffeine",
+      "expected_language": "es",
+      "status": 429,
+      "reason": "HTTP Error 429: Too Many Requests",
+      "verification": "official_web_search_confirmed_direct_access_limited"
+    },
+    {
+      "url": "https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/al-grano-cuanta-cafeina-es-demasiada",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/al-grano-cuanta-cafeina-es-demasiada",
+      "title": "Al grano: ¿cuánta cafeína es demasiada? | FDA",
+      "document_language": "en",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish page content; generic English HTML language attribute."
+    },
+    {
+      "url": "https://www.japan.travel/es/es/travel-stories/el-sabor-del-te/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.japan.travel/es/es/travel-stories/el-sabor-del-te/",
+      "title": "El sabor del té",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.japan.travel/es/guide/tea-ceremony/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/guide/tea-ceremony/",
+      "title": "A Cerimônia do Chá Japonesa | Guide | Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish official search result; direct region-served Portuguese variant also complies with approved language scope."
+    },
+    {
+      "url": "https://www.japan.travel/es/spot/1653/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/1653/",
+      "title": "Jardins Hamarikyu| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish official search result; direct region-served Portuguese variant also complies with approved language scope."
+    },
+    {
+      "url": "https://www.japan.travel/es/spot/1693/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/1693/",
+      "title": "Jardim Rikugien| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish official search result; direct region-served Portuguese variant also complies with approved language scope."
+    },
+    {
+      "url": "https://www.japan.travel/es/spot/2017/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/2017/",
+      "title": "Uji| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok",
+      "language_note": "Spanish official search result; direct region-served Portuguese variant also complies with approved language scope."
+    },
+    {
+      "url": "https://www.japan.travel/pt/br/japao-para-brasileiros/cultura-e-gastronomia-conheca-destaques-de-viagem-com-o-cha-japones/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/br/japao-para-brasileiros/cultura-e-gastronomia-conheca-destaques-de-viagem-com-o-cha-japones/",
+      "title": "Cultura e gastronomia: conheça destaques de viagem com o chá japonês",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.japan.travel/pt/guide/tea-ceremony/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/guide/tea-ceremony/",
+      "title": "A Cerimônia do Chá Japonesa | Guide | Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.japan.travel/pt/spot/1653/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/1653/",
+      "title": "Jardins Hamarikyu| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.japan.travel/pt/spot/1693/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/1693/",
+      "title": "Jardim Rikugien| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.japan.travel/pt/spot/2017/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.japan.travel/pt/spot/2017/",
+      "title": "Uji| Travel Japan - Organização Nacional de Turismo do Japão Ano (Site Oficial)",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.medlineplus.gov/spanish/caffeine.html",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.medlineplus.gov/spanish/caffeine.html",
+      "title": "Cafeína: MedlinePlus en español Lock",
+      "document_language": "es",
+      "content_type": "text/html",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.peru.travel/es/experiencias/tour-gastronomico-en-lima",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.peru.travel/es/experiencias/tour-gastronomico-en-lima",
+      "title": "Tour Gastronómico en Lima: Una de las mejores experiencias",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.riotur.rio/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.riotur.rio/",
+      "title": "Riotur — descubra hotéis, restaurantes e passeios no Rio",
+      "document_language": "pt-BR",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.spain.info/es/descubrir-espana/experiencias-gourmet-barcelona/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.spain.info/es/descubrir-espana/experiencias-gourmet-barcelona/",
+      "title": "Restaurantes de alta cocina y mercados gourmet en Barcelona | spain.info",
+      "document_language": "es",
+      "content_type": "text/html;charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.spain.info/es/destino/madrid/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.spain.info/es/destino/madrid/",
+      "title": "Turismo en Madrid: quÃ© hacer en Madrid | spain.info",
+      "document_language": "es",
+      "content_type": "text/html;charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.spain.info/pt_BR/roteiro/madri-dois-dias/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.spain.info/pt_BR/roteiro/madri-dois-dias/",
+      "title": "O que ver em Madri em dois dias | spain.info",
+      "document_language": "pt_BR",
+      "content_type": "text/html;charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.turismotailandes.com/donde-ir/bangkok/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.turismotailandes.com/donde-ir/bangkok/",
+      "title": "Bangkok - Turismo de Tailandia",
+      "document_language": "es",
+      "content_type": "text/html; charset=UTF-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/es/location/fortaleza/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/es/location/fortaleza/",
+      "title": "Fortaleza | Visit Brasil",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/es/location/rio-de-janeiro-es/",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/es/location/rio-de-janeiro-es/",
+      "title": "Rio de Janeiro | Visit Brasil",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/location/fortaleza/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/location/fortaleza/",
+      "title": "Fortaleza | Visit Brasil",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/location/jericoacoara-pt/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/location/jericoacoara-pt/",
+      "title": "Jericoacoara | Visit Brasil",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/location/rio-de-janeiro-pt/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/location/rio-de-janeiro-pt/",
+      "title": "Rio de Janeiro | Visit Brasil",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitbrasil.com/location/sao-paulo/",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitbrasil.com/location/sao-paulo/",
+      "title": "São Paulo | Visit Brasil",
+      "document_language": "pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+      "title": "Pastel de Nata | Visit Lisboa",
+      "document_language": "pt-pt",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "direct_ok"
+    },
+    {
+      "url": "https://www.visitportugal.com/es/content/san-miguel-la-isla-verde",
+      "expected_language": "es",
+      "status": 200,
+      "final": "https://www.visitportugal.com/es/content/san-miguel-la-isla-verde",
+      "title": "Â¡AsegurÃ¡ndonos de que no eres un robot!",
+      "document_language": "es",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "official_web_search_confirmed_direct_access_limited"
+    },
+    {
+      "url": "https://www.visitportugal.com/pt-pt/content/sao-miguel-a-ilha-verde",
+      "expected_language": "pt",
+      "status": 200,
+      "final": "https://www.visitportugal.com/pt-pt/content/sao-miguel-a-ilha-verde",
+      "title": "Certificando de que vocÃª nÃ£o Ã© um bot!",
+      "document_language": "pt-BR",
+      "content_type": "text/html; charset=utf-8",
+      "verification": "official_web_search_confirmed_direct_access_limited"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "supplemental_article_links": 138,
+    "repaired_external_instances": 2,
+    "original_nofollow_preserved": 60,
+    "repaired_or_unlinked_article_pages": 2,
+    "supplemented_article_pages": 88,
+    "calculator_supplemental_links": 6
+  },
+  "supplemental_source_ids": 28,
+  "replacement_urls": 1,
+  "unlinked_urls": 0,
+  "examples": [
+    {
+      "page": "es/articulos/2026/07/match-maya-interview-rio-de-janeiro/index.html",
+      "old": "https://www.riotur.com.br/en",
+      "new": "https://www.riotur.rio/"
+    },
+    {
+      "page": "pt-br/artigos/2026/07/match-maya-interview-rio-de-janeiro/index.html",
+      "old": "https://www.riotur.com.br/en",
+      "new": "https://www.riotur.rio/"
+    }
+  ]
+}

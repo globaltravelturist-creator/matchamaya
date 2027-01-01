@@ -1,0 +1,727 @@
+{
+  "checked": "2027-01-01",
+  "scope": "Spanish and Portuguese sources only; supplemental references, not a complete fact check. Sources in the other requested language are labeled. Original citations in other languages remain preserved.",
+  "sources": {
+    "efsa": {
+      "es": {
+        "label": "EFSA — seguridad de la cafeína",
+        "url": "https://www.efsa.europa.eu/es/topics/topic/caffeine",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "EFSA — segurança da cafeína (espanhol)",
+        "url": "https://www.efsa.europa.eu/es/topics/topic/caffeine",
+        "language": "es"
+      },
+      "scope": "Official risk assessment; general caffeine guidance, not personal safety advice."
+    },
+    "fda": {
+      "es": {
+        "label": "FDA — cafeína y salud",
+        "url": "https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/al-grano-cuanta-cafeina-es-demasiada",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Ministério da Saúde — alimentação, café e cafeína",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/desmistificando_duvidas_sobre_alimenta%C3%A7%C3%A3o_nutricao.pdf#page=79",
+        "language": "pt"
+      },
+      "scope": "Official caffeine safety and individual variation; Brazilian nutrition guidance."
+    },
+    "ceremony": {
+      "es": {
+        "label": "JNTO — ceremonia japonesa del té",
+        "url": "https://www.japan.travel/es/guide/tea-ceremony/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "JNTO — cerimônia japonesa do chá",
+        "url": "https://www.japan.travel/pt/guide/tea-ceremony/",
+        "language": "pt"
+      },
+      "scope": "Official tourism guide to tea ceremony."
+    },
+    "uji": {
+      "es": {
+        "label": "JNTO — Uji, región del té de Kioto",
+        "url": "https://www.japan.travel/es/spot/2017/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "JNTO — Uji, região do chá de Quioto",
+        "url": "https://www.japan.travel/pt/spot/2017/",
+        "language": "pt"
+      },
+      "scope": "Official destination guide and local tea culture; not verification of listed cafe timings."
+    },
+    "rikugien": {
+      "es": {
+        "label": "JNTO — jardines Rikugien y casa de té",
+        "url": "https://www.japan.travel/es/spot/1693/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "JNTO — jardins Rikugien e casa de chá",
+        "url": "https://www.japan.travel/pt/spot/1693/",
+        "language": "pt"
+      },
+      "scope": "Official Tokyo tea house visitor guide."
+    },
+    "hamarikyu": {
+      "es": {
+        "label": "JNTO — jardines Hama-rikyu y matcha",
+        "url": "https://www.japan.travel/es/spot/1653/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "JNTO — jardins Hama-rikyu e matcha",
+        "url": "https://www.japan.travel/pt/spot/1653/",
+        "language": "pt"
+      },
+      "scope": "Official Tokyo tea house visitor guide."
+    },
+    "bcb": {
+      "es": {
+        "label": "Banco Central de Brasil — coste efectivo total del cambio (portugués)",
+        "url": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-valor-efetivo-total-vet",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Banco Central do Brasil — valor efetivo total do câmbio",
+        "url": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-valor-efetivo-total-vet",
+        "language": "pt"
+      },
+      "scope": "Official VET definition including exchange rate, fees, taxes."
+    },
+    "bcbcard": {
+      "es": {
+        "label": "Banco Central de Brasil — tipo de cambio en compras internacionales (portugués)",
+        "url": "https://www.bcb.gov.br/meubc/faqs/p/qual-a-taxa-de-cambio-cobrada-quando-faco-compras-de-bens-e-servicos-no-exterior-em-moeda-estrangeira-utilizando-cartao-de-credito",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Banco Central do Brasil — taxa de câmbio em compras internacionais",
+        "url": "https://www.bcb.gov.br/meubc/faqs/p/qual-a-taxa-de-cambio-cobrada-quando-faco-compras-de-bens-e-servicos-no-exterior-em-moeda-estrangeira-utilizando-cartao-de-credito",
+        "language": "pt"
+      },
+      "scope": "Official guidance on Brazilian international credit card conversion; not bank-specific rates."
+    },
+    "fortaleza": {
+      "es": {
+        "label": "Visit Brasil — guía oficial de Fortaleza",
+        "url": "https://www.visitbrasil.com/es/location/fortaleza/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Visit Brasil — guia oficial de Fortaleza",
+        "url": "https://www.visitbrasil.com/location/fortaleza/",
+        "language": "pt"
+      },
+      "scope": "Official destination information, not verification of transport estimates."
+    },
+    "jeri": {
+      "es": {
+        "label": "Visit Brasil — guía oficial de Jericoacoara",
+        "url": "https://parquesnaturais.visitbrasil.com/es/parques/jericoacoara",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Visit Brasil — guia oficial de Jericoacoara",
+        "url": "https://www.visitbrasil.com/location/jericoacoara-pt/",
+        "language": "pt"
+      },
+      "scope": "Official destination information, not verification of transfer duration."
+    },
+    "saopaulo": {
+      "es": {
+        "label": "Visit Brasil — São Paulo y Liberdade (portugués)",
+        "url": "https://www.visitbrasil.com/location/sao-paulo/",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Visit Brasil — São Paulo e Liberdade",
+        "url": "https://www.visitbrasil.com/location/sao-paulo/",
+        "language": "pt"
+      },
+      "scope": "Official guide including the Japanese community in Liberdade."
+    },
+    "rio": {
+      "es": {
+        "label": "Visit Brasil — guía oficial de Río de Janeiro",
+        "url": "https://www.visitbrasil.com/es/location/rio-de-janeiro-es/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Visit Brasil — guia oficial do Rio de Janeiro",
+        "url": "https://www.visitbrasil.com/location/rio-de-janeiro-pt/",
+        "language": "pt"
+      },
+      "scope": "Official city guide; not verification of fictional interviews."
+    },
+    "seoul": {
+      "es": {
+        "label": "VisitKorea — Museo del Té Areumdaun",
+        "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=104074",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "VisitKorea — Museu do Chá Areumdaun (espanhol)",
+        "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=104074",
+        "language": "es"
+      },
+      "scope": "Official Korea tourism guide to tea museum and culture."
+    },
+    "seoul2": {
+      "es": {
+        "label": "VisitKorea — ruta de té y cultura tradicional en Seúl",
+        "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=550358",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "VisitKorea — roteiro de chá e cultura tradicional em Seul (espanhol)",
+        "url": "https://spanish.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=550358",
+        "language": "es"
+      },
+      "scope": "Official walking route including tea and traditional food."
+    },
+    "unesco": {
+      "es": {
+        "label": "UNESCO — cultura de los hawkers en Singapur",
+        "url": "https://ich.unesco.org/es/RL/la-cultura-de-los-hawkers-en-singapur-practicas-culinarias-y-comidas-en-comun-en-un-contexto-urbano-multicultural-01568",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "UNESCO — cultura dos hawkers em Singapura (espanhol)",
+        "url": "https://ich.unesco.org/es/RL/la-cultura-de-los-hawkers-en-singapur-practicas-culinarias-y-comidas-en-comun-en-un-contexto-urbano-multicultural-01568",
+        "language": "es"
+      },
+      "scope": "UNESCO inscription; supports cultural context."
+    },
+    "bangkok": {
+      "es": {
+        "label": "Turismo de Tailandia — Bangkok",
+        "url": "https://www.turismotailandes.com/donde-ir/bangkok/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Turismo da Tailândia — Bangkok (espanhol)",
+        "url": "https://www.turismotailandes.com/donde-ir/bangkok/",
+        "language": "es"
+      },
+      "scope": "Official Bangkok destination guide, not confirmation of café recommendations."
+    },
+    "health_general": {
+      "es": {
+        "label": "MedlinePlus — cafeína, efectos y cantidades orientativas",
+        "url": "https://www.medlineplus.gov/spanish/caffeine.html",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Agência Brasília — cuidados com o consumo de chás",
+        "url": "https://www.agenciabrasilia.df.gov.br/w/consumo-de-chas-sem-orientacao-pode-ser-prejudicial-a-saude",
+        "language": "pt"
+      },
+      "scope": "Government health references on caffeine variation and tea safety; not a laboratory measurement of matcha."
+    },
+    "tea_embassy": {
+      "es": {
+        "label": "Embajada de Japón en Brasil — cultivo y elaboración de matcha (portugués)",
+        "url": "https://www.br.emb-japan.go.jp/files/000164247.pdf#page=19",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Embaixada do Japão — cultivo e produção do matcha",
+        "url": "https://www.br.emb-japan.go.jp/files/000164247.pdf#page=19",
+        "language": "pt"
+      },
+      "scope": "Official Japanese embassy publication describing shading, tencha and milling; not standards or pricing."
+    },
+    "tea_culture": {
+      "es": {
+        "label": "JNTO — el sabor del té japonés",
+        "url": "https://www.japan.travel/es/es/travel-stories/el-sabor-del-te/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "JNTO — cultura e gastronomia do chá japonês",
+        "url": "https://www.japan.travel/pt/br/japao-para-brasileiros/cultura-e-gastronomia-conheca-destaques-de-viagem-com-o-cha-japones/",
+        "language": "pt"
+      },
+      "scope": "Official tea culture and preparation information, not pricing or grading certification."
+    },
+    "bportugal": {
+      "es": {
+        "label": "Banco de Portugal — cambio de moneda y costes (portugués)",
+        "url": "https://clientebancario.bportugal.pt/pt-pt/onde-trocar-moeda",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Banco de Portugal — câmbio e custos",
+        "url": "https://clientebancario.bportugal.pt/pt-pt/onde-trocar-moeda",
+        "language": "pt"
+      },
+      "scope": "Official comparison of currency exchange reference rates and provider fees; not binding prices."
+    },
+    "azores": {
+      "es": {
+        "label": "Visit Portugal — San Miguel y plantaciones de té",
+        "url": "https://www.visitportugal.com/es/content/san-miguel-la-isla-verde",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Visit Portugal — São Miguel e plantações de chá",
+        "url": "https://www.visitportugal.com/pt-pt/content/sao-miguel-a-ilha-verde",
+        "language": "pt"
+      },
+      "scope": "Official Portugal tourism context for Gorreana and Porto Formoso."
+    },
+    "lisboa": {
+      "es": {
+        "label": "Visit Lisboa — pastel de nata y café (portugués)",
+        "url": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+        "language": "pt"
+      },
+      "pt-br": {
+        "label": "Visit Lisboa — pastel de nata e café",
+        "url": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+        "language": "pt"
+      },
+      "scope": "Official Lisbon pastry and espresso culture."
+    },
+    "baires": {
+      "es": {
+        "label": "Turismo de Buenos Aires — bares y cafés históricos",
+        "url": "https://turismo.buenosaires.gob.ar/es/article/bares-notables",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Turismo de Buenos Aires — bares e cafés históricos (espanhol)",
+        "url": "https://turismo.buenosaires.gob.ar/es/article/bares-notables",
+        "language": "es"
+      },
+      "scope": "Official historic café guide."
+    },
+    "mexico": {
+      "es": {
+        "label": "Visit México — Ciudad de México",
+        "url": "https://visitmexico.com/es/estado/9/ciudad-de-mexico",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Visit México — Cidade do México (espanhol)",
+        "url": "https://visitmexico.com/es/estado/9/ciudad-de-mexico",
+        "language": "es"
+      },
+      "scope": "Official Mexico City destination guide."
+    },
+    "colombia": {
+      "es": {
+        "label": "Colombia Travel — ruta del café colombiano",
+        "url": "https://colombia.travel/es/encanto/sabores/ruta-del-cafe-colombiano",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Colombia Travel — rota do café colombiano",
+        "url": "https://colombia.travel/pt/encanto/destinos-con-experiencias-que-emocionan/uma-viagem-inesquecivel-pela",
+        "language": "pt"
+      },
+      "scope": "Official coffee culture, regional origins and travel context."
+    },
+    "lima": {
+      "es": {
+        "label": "Perú Travel — ruta gastronómica de Lima",
+        "url": "https://www.peru.travel/es/experiencias/tour-gastronomico-en-lima",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Perú Travel — roteiro gastronômico de Lima (espanhol)",
+        "url": "https://www.peru.travel/es/experiencias/tour-gastronomico-en-lima",
+        "language": "es"
+      },
+      "scope": "Official Lima food culture guide."
+    },
+    "madrid": {
+      "es": {
+        "label": "Spain.info — visita y gastronomía en Madrid",
+        "url": "https://www.spain.info/es/destino/madrid/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Spain.info — roteiro de dois dias em Madri",
+        "url": "https://www.spain.info/pt_BR/roteiro/madri-dois-dias/",
+        "language": "pt"
+      },
+      "scope": "Official Spain visitor guide."
+    },
+    "barcelona": {
+      "es": {
+        "label": "Spain.info — gastronomía, pastelerías y cafés de Barcelona",
+        "url": "https://www.spain.info/es/descubrir-espana/experiencias-gourmet-barcelona/",
+        "language": "es"
+      },
+      "pt-br": {
+        "label": "Spain.info — gastronomia, confeitarias e cafés de Barcelona (espanhol)",
+        "url": "https://www.spain.info/es/descubrir-espana/experiencias-gourmet-barcelona/",
+        "language": "es"
+      },
+      "scope": "Official Spain description of Barcelona food culture."
+    }
+  },
+  "articles": {
+    "matcha-vs-coffee-caffeine-crash-and": [
+      "efsa",
+      "fda",
+      "health_general"
+    ],
+    "caffeine-calculator-20-oz-matcha-latte": [
+      "efsa",
+      "fda",
+      "health_general"
+    ],
+    "matcha-grades-explained-what-ceremonial": [
+      "tea_embassy",
+      "tea_culture"
+    ],
+    "matcha-grades-explained-ceremonial-vs": [
+      "tea_embassy",
+      "tea_culture"
+    ],
+    "why-is-matcha-so-expensive-farm-to-cup": [
+      "tea_embassy",
+      "tea_culture"
+    ],
+    "matcha-lab-steer-bowl-then-ask-four": [
+      "tea_embassy",
+      "ceremony"
+    ],
+    "matcha-names-decoded-usucha-koicha": [
+      "tea_embassy",
+      "ceremony"
+    ],
+    "how-to-order-matcha-four-questions-and": [
+      "tea_embassy",
+      "ceremony"
+    ],
+    "interview-article-how-to-order-matcha": [
+      "tea_embassy",
+      "ceremony"
+    ],
+    "matcha-in-japan-where-it-all-began-my": [
+      "uji",
+      "ceremony",
+      "tea_embassy"
+    ],
+    "best-matcha-cafes-in-tokyo-travelers": [
+      "rikugien",
+      "hamarikyu"
+    ],
+    "matcha-maya-girl-interview-tokyo-tea": [
+      "rikugien",
+      "hamarikyu"
+    ],
+    "ai-influencer-matcha-maya-speaks-with": [
+      "bcb",
+      "bcbcard",
+      "bportugal"
+    ],
+    "slow-travel-in-brazil-fortaleza": [
+      "fortaleza",
+      "jeri"
+    ],
+    "matcha-in-brazil-story-of-passion": [
+      "saopaulo"
+    ],
+    "matcha-in-sao-paulo-brazils-japanese": [
+      "saopaulo"
+    ],
+    "matcha-across-brazil-matcha-mayas": [
+      "saopaulo",
+      "rio",
+      "fortaleza"
+    ],
+    "match-maya-interview-rio-de-janeiro": [
+      "rio"
+    ],
+    "matcha-in-south-korea-k-pop-bingsu-and": [
+      "seoul",
+      "seoul2"
+    ],
+    "matcha-in-seoul-cafes-desserts-and-tea": [
+      "seoul",
+      "seoul2"
+    ],
+    "interview-korean-matcha-dessert-chef": [
+      "seoul",
+      "seoul2"
+    ],
+    "matcha-in-singapore-gardens-skyscrapers": [
+      "unesco"
+    ],
+    "interview-singapore-matcha-local-on-tea": [
+      "unesco"
+    ],
+    "matcha-in-thailand-street-food-thai-tea": [
+      "bangkok"
+    ],
+    "best-matcha-cafes-in-bangkok-solo": [
+      "bangkok"
+    ],
+    "best-matcha-cafes-in-bangkok-from-ai": [
+      "bangkok"
+    ],
+    "best-matcha-cafes-in-bangkok-interview": [
+      "bangkok"
+    ],
+    "matcha-in-portugal-with-20-interviews": [
+      "azores",
+      "lisboa"
+    ],
+    "matcha-in-portugal-pasteis-coastlines": [
+      "lisboa"
+    ],
+    "interview-lisbon-matcha-local-on-tea": [
+      "lisboa"
+    ],
+    "matcha-in-argentina-tango-malbec-my": [
+      "baires"
+    ],
+    "matcha-across-argentina-matcha-mayas": [
+      "baires"
+    ],
+    "interview-buenos-aires-matcha-host-on": [
+      "baires"
+    ],
+    "matcha-in-mexico-starter-guide-mexico": [
+      "mexico"
+    ],
+    "matcha-in-mexico-city-cafes-and": [
+      "mexico"
+    ],
+    "matcha-in-colombia-coffee-color-and": [
+      "colombia"
+    ],
+    "bogota-andean-cafes-matcha-maya": [
+      "colombia"
+    ],
+    "matcha-in-peru-where-incas-meet-green": [
+      "lima"
+    ],
+    "matcha-across-peru-matcha-mayas": [
+      "lima"
+    ],
+    "interview-lima-matcha-host-on-local": [
+      "lima"
+    ],
+    "matcha-in-spain-story-of-sunshine": [
+      "barcelona"
+    ],
+    "interview-barcelona-matcha-local-on-tea": [
+      "barcelona"
+    ],
+    "matcha-maya-goes-into-20-biggest-cities": [
+      "madrid",
+      "barcelona"
+    ],
+    "interview-madrid-matcha-cafe-founder-on_01482990752": [
+      "madrid"
+    ]
+  },
+  "notes": {
+    "matcha-vs-coffee-caffeine-crash-and": {
+      "es": "El intervalo de cafeína del artículo es ilustrativo; la cantidad real varía según el producto y la preparación. Estas fuentes ofrecen información general sobre cafeína, no mediciones del producto ni consejo médico personalizado.",
+      "pt-br": "A faixa de cafeína do artigo é ilustrativa; a quantidade real varia com o produto e o preparo. Estas fontes oferecem informações gerais sobre cafeína, não medições do produto nem orientação médica personalizada."
+    },
+    "caffeine-calculator-20-oz-matcha-latte": {
+      "es": "El intervalo de cafeína del artículo es ilustrativo; la cantidad real varía según el producto y la preparación. Estas fuentes ofrecen información general sobre cafeína, no mediciones del producto ni consejo médico personalizado.",
+      "pt-br": "A faixa de cafeína do artigo é ilustrativa; a quantidade real varia com o produto e o preparo. Estas fontes oferecem informações gerais sobre cafeína, não medições do produto nem orientação médica personalizada."
+    },
+    "matcha-grades-explained-what-ceremonial": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "matcha-grades-explained-ceremonial-vs": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "why-is-matcha-so-expensive-farm-to-cup": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "matcha-lab-steer-bowl-then-ask-four": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "matcha-names-decoded-usucha-koicha": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "how-to-order-matcha-four-questions-and": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "interview-article-how-to-order-matcha": {
+      "es": "Estas fuentes describen el cultivo, la elaboración y las tradiciones del té; no certifican etiquetas comerciales, precios ni todas las afirmaciones del artículo.",
+      "pt-br": "Estas fontes descrevem cultivo, produção e tradições do chá; não certificam rótulos comerciais, preços nem todas as afirmações do artigo."
+    },
+    "matcha-in-japan-where-it-all-began-my": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "best-matcha-cafes-in-tokyo-travelers": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-maya-girl-interview-tokyo-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "ai-influencer-matcha-maya-speaks-with": {
+      "es": "Fuentes oficiales para comparar costes y tipos de referencia. Los ejemplos del artículo son ilustrativos; confirme el importe final, las comisiones y los impuestos con su entidad antes de operar.",
+      "pt-br": "Fontes oficiais para comparar custos e taxas de referência. Os exemplos do artigo são ilustrativos; confirme o valor final, as tarifas e os impostos com sua instituição antes de operar."
+    },
+    "slow-travel-in-brazil-fortaleza": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-brazil-story-of-passion": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-sao-paulo-brazils-japanese": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-across-brazil-matcha-mayas": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "match-maya-interview-rio-de-janeiro": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-south-korea-k-pop-bingsu-and": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-seoul-cafes-desserts-and-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-korean-matcha-dessert-chef": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-singapore-gardens-skyscrapers": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-singapore-matcha-local-on-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-thailand-street-food-thai-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "best-matcha-cafes-in-bangkok-solo": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "best-matcha-cafes-in-bangkok-from-ai": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "best-matcha-cafes-in-bangkok-interview": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-portugal-with-20-interviews": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-portugal-pasteis-coastlines": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-lisbon-matcha-local-on-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-argentina-tango-malbec-my": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-across-argentina-matcha-mayas": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-buenos-aires-matcha-host-on": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-mexico-starter-guide-mexico": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-mexico-city-cafes-and": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-colombia-coffee-color-and": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "bogota-andean-cafes-matcha-maya": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-peru-where-incas-meet-green": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-across-peru-matcha-mayas": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-lima-matcha-host-on-local": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-in-spain-story-of-sunshine": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-barcelona-matcha-local-on-tea": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "matcha-maya-goes-into-20-biggest-cities": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    },
+    "interview-madrid-matcha-cafe-founder-on_01482990752": {
+      "es": "Información oficial complementaria para planificar el viaje. Confirme horarios, menús y precios directamente con los establecimientos; estas referencias no verifican entrevistas ficticias ni visitas personales.",
+      "pt-br": "Informações oficiais complementares para planejar a viagem. Confirme horários, cardápios e preços diretamente com os estabelecimentos; estas referências não verificam entrevistas fictícias nem visitas pessoais."
+    }
+  },
+  "calculator": {
+    "sources": [
+      "efsa",
+      "fda",
+      "health_general"
+    ],
+    "note": {
+      "es": "El intervalo de cafeína del artículo es ilustrativo; la cantidad real varía según el producto y la preparación. Estas fuentes ofrecen información general sobre cafeína, no mediciones del producto ni consejo médico personalizado.",
+      "pt-br": "A faixa de cafeína do artigo é ilustrativa; a quantidade real varia com o produto e o preparo. Estas fontes oferecem informações gerais sobre cafeína, não medições do produto nem orientação médica personalizada."
+    }
+  },
+  "replacements": {
+    "https://www.riotur.com.br/en": {
+      "url": "https://www.riotur.rio/",
+      "es": "Riotur — turismo oficial de Río (portugués)",
+      "pt-br": "Riotur — turismo oficial do Rio",
+      "language": "pt"
+    }
+  },
+  "dead_unlink": []
+}
