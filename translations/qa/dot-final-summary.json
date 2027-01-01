@@ -7,10 +7,10 @@
   "image_elements_preserved_across_both_languages": 46,
   "original_jsons_available_in_branch": 202,
   "original_sources_absent_from_branch_archive": 8,
-  "numeric_review_flags_total": 380,
-  "semantic_review_flags_total": 546,
+  "numeric_review_flags_total": 376,
+  "semantic_review_flags_total": 518,
   "interactive_sources_requiring_review": 2,
-  "draft_files_with_numeric_flags": 175,
-  "draft_files_with_semantic_flags": 199,
+  "draft_files_with_numeric_flags": 174,
+  "draft_files_with_semantic_flags": 184,
   "translation_status": "All 420 are machine-assisted review drafts. Numeric/disclosure/negation flags are automated indicators, not confirmed errors; editorial language, medical/financial facts and interactive features require review. No production publish."
 }

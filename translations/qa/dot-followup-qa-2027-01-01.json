@@ -1,0 +1,625 @@
+[
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-buenos-aires-matcha-host-on.html",
+    "lang": "es",
+    "source_sha256": "27407ba354bc4fba7e8d7d38d55415346a1c7a4c1c7504762cc1c5f7f5a431db",
+    "source_text_fields": 571,
+    "translated_fields": 571,
+    "link_elements_preserved": 47,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": ", not heritage. Say which part is old. And",
+          "translation": "Digamos que parte es vieja y",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-buenos-aires-matcha-host-on.html",
+    "lang": "pt-br",
+    "source_sha256": "27407ba354bc4fba7e8d7d38d55415346a1c7a4c1c7504762cc1c5f7f5a431db",
+    "source_text_fields": 571,
+    "translated_fields": 571,
+    "link_elements_preserved": 47,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 0,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "disclosure-review",
+          "source": "— fictional guest · café owner in Palermo",
+          "translation": "- convidado fictício · proprietário de café em Palermo",
+          "resolution": "verified accurate Portuguese disclosure"
+        },
+        {
+          "kind": "disclosure-review",
+          "source": "Valentina Ruiz is a fictional guest and the café is invented.",
+          "translation": "Valentina Ruiz é uma convidada fictícia e o café é inventado.",
+          "resolution": "verified accurate Portuguese disclosure"
+        },
+        {
+          "kind": "disclosure-review",
+          "source": "Valentina Ruiz is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+          "translation": "Valentina Ruiz é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana.",
+          "resolution": "verified accurate Portuguese disclosure"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+    "lang": "es",
+    "source_sha256": "0daf491d4c418fc28b2f45056770b67894bff2a33c49f59af794cc2f6c4db161",
+    "source_text_fields": 184,
+    "translated_fields": 184,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Matcha Maya and Luna Caju are AI personas created by Beach Lover Global Traveler. Neither has visited these cafés. This is researched curation. For the conversation behind the scene, read the",
+          "translation": "Matcha Maya y Luna Caju son personas AI creadas por Beach Lover Global Traveler . Tampoco ha visitado estos cafés, esto es curación investigada. Para la conversación detrás de la escena, lea la",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "One restrained iced latte and a bun. Efficient, not a long sit.",
+          "translation": "Un café con leche con hielo y un bollo.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-from-ai.html",
+    "lang": "pt-br",
+    "source_sha256": "0daf491d4c418fc28b2f45056770b67894bff2a33c49f59af794cc2f6c4db161",
+    "source_text_fields": 184,
+    "translated_fields": 184,
+    "link_elements_preserved": 19,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "The default order in most cafés. Not ชาเขียวเย็น, which is Thai green tea.",
+          "translation": "A ordem padrão na maioria dos cafés.",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "\"Matcha yen\" — มัทฉะเย็น. Do not say ชาเขียวเย็น (cha khiao yen), which means iced Thai green tea, a different sweetened drink. Add \"wan noi\" (หวานน้อย) for less sweet.",
+          "translation": "\"Matcha yen\" - o que significa chá verde tailandês gelado, uma bebida adoçada diferente. Adicione \"wan noi\" (cha khiao yen) para menos doce.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-cairo-matcha-pastry-chef-on_01495791129.html",
+    "lang": "es",
+    "source_sha256": "d55bfe495f9f3b7a957f475029f4ab93317689653d90472a72d41e2c5e3a4ed0",
+    "source_text_fields": 114,
+    "translated_fields": 114,
+    "link_elements_preserved": 7,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "disclosure-review",
+          "source": "Salma Hassan, fictional Cairo pastry chef.",
+          "translation": "Salma Hassan, cocinero de pastelería de El Cairo.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-sao-paulo-brazils-japanese.html",
+    "lang": "es",
+    "source_sha256": "ea2e68802d7c9b28a6eb5189d6df513b6310fdee0269d88ad5d8144f971b67ad",
+    "source_text_fields": 249,
+    "translated_fields": 249,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "It held the height record until the Martinelli Building overtook it at the end of the 1920s. Then the city kept going — and going.",
+        "translation": "Mantuvo el récord de altura hasta que el edificio Martinelli lo superó al final de los años veinte. Luego la ciudad siguió - y se fue."
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "disclosure-review",
+          "source": "Fictional tea-counter owner",
+          "translation": "propietario de la venta de té",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/new-innovative-matcha-products-in.html",
+    "lang": "es",
+    "source_sha256": "f1e5248fbf038aea9a1e8731c4bf92caf0bd07f5f6f912920e740c87537acaf9",
+    "source_text_fields": 455,
+    "translated_fields": 455,
+    "link_elements_preserved": 24,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "From the 12th century",
+        "translation": "Del siglo XII"
+      },
+      {
+        "kind": "number-review",
+        "source": "Late 20th century",
+        "translation": "finales del siglo XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "20th century",
+        "translation": "Siglo XX"
+      },
+      {
+        "kind": "number-review",
+        "source": "Founded in Patras in the mid-1990s, so roughly thirty years. Store counts change; treat both figures as approximate",
+        "translation": "Fundada en Patras a mediados de los años noventa, tan aproximadamente treinta años. La tienda cuenta el cambio; tratar ambas figuras como aproximadas"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "is endemic to Crete alone. Both are caffeine-free, both are genuinely local, and neither is a wellness product. References:",
+          "translation": "es endémica de Creta sola. Ambos son libres de cafeína, ambos son genuinamente locales, y tampoco es un producto de bienestar. Referencias:",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "Both are endemic and genuinely local. Matcha is neither.",
+          "translation": "Ambos son endémicos y genuinamente locales.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-santiago-matcha-host-on-andes.html",
+    "lang": "es",
+    "source_sha256": "a9c57e32780ce731dc9f91b0608ef503075ee6680b1ed79166d15cbcbc2266fd",
+    "source_text_fields": 513,
+    "translated_fields": 513,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 4,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "number-review",
+          "source": "— around 10th globally",
+          "translation": "- alrededor del décimo mundialmente",
+          "resolution": "verified equivalent ordinal notation"
+        },
+        {
+          "kind": "number-review",
+          "source": "eleven letters",
+          "translation": "11 cartas",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "neither is running now",
+          "translation": "tampoco corre ahora.",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "Two explanations are commonly told and neither is settled. One traces it to British tea time at eleven in the morning. The other says it was a working-class code for aguardiente, which has eleven letters. Both stories are widely repeated; we give bot",
+          "translation": "Dos explicaciones son comúnmente contadas y tampoco se resuelven. Una lo rastrea a la hora del té británico a las once de la mañana. La otra dice que era un código de clase obrera para aguardiente, que tiene once cartas. Ambas historias son ampliamen",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "Not yet. Line 7 is due to open in 2028 and an airport link has been announced as a future line, but neither is running. Use an airport bus, shuttle or taxi / ride-hail, and check the current network before planning.",
+          "translation": "La línea 7 está abierta en 2028 y se ha anunciado un enlace con el aeropuerto como una línea futura, pero tampoco se está ejecutando. Utilice un autobús de aeropuerto, un servicio de transporte o un taxi / coche, y verifique la red actual antes de pl",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-santiago-matcha-host-on-andes.html",
+    "lang": "pt-br",
+    "source_sha256": "a9c57e32780ce731dc9f91b0608ef503075ee6680b1ed79166d15cbcbc2266fd",
+    "source_text_fields": 513,
+    "translated_fields": 513,
+    "link_elements_preserved": 48,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "No visit took place, no drink was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. Chile's per-capita tea consumption (~1.19 kg, around tenth globally) and Argentina's (~160 g) are commonly cited figures that vary by sour",
+        "translation": "Nenhuma visita ocorreu, nenhuma bebida foi provada, e nenhum local é endossado. Nenhum preço, hora de abertura ou menu é afirmado. O consumo de chá per capita do Chile (~1.19 kg, cerca de 10 globalmente) e Argentina (~160 g) são comumente citados núm"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": true,
+      "resolved_flags": [
+        {
+          "kind": "number-review",
+          "source": ", around tenth globally. Argentina, next door, is commonly cited at about",
+          "translation": ", cerca de 10 globalmente. Argentina, ao lado, é comumente citado em cerca de",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "number-review",
+          "source": "Yes, by a wide margin. Chile is the largest per-capita tea consumer in South America and around tenth globally, at roughly 1.19 kg per person per year. Argentina is commonly cited at about 160 grams. Accounts of Chilean tea culture describe tea displ",
+          "translation": "Sim, por uma ampla margem. Chile é o maior consumidor de chá per capita na América do Sul e cerca de 10 globalmente, em cerca de 1,19 kg por pessoa por ano. Argentina é comumente citado em cerca de 160 gramas. Contas de cultura de chá chilena descrev",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "disclosure-review",
+          "source": "— fictional guest · café owner in Providencia",
+          "translation": "- cliente fictício · proprietário de café em Providencia",
+          "resolution": "verified accurate Portuguese disclosure"
+        },
+        {
+          "kind": "disclosure-review",
+          "source": "Sofía Vargas is a fictional guest and the café is invented.",
+          "translation": "Sofía Vargas é uma convidada fictícia e o café é inventado.",
+          "resolution": "verified accurate Portuguese disclosure"
+        },
+        {
+          "kind": "disclosure-review",
+          "source": "Sofía Vargas is a fictional guest and the café is invented. Matcha Maya has no human biography.",
+          "translation": "Sofía Vargas é uma convidada fictícia e o café é inventado. Matcha Maya não tem biografia humana.",
+          "resolution": "verified accurate Portuguese disclosure"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bali-solo.html",
+    "lang": "es",
+    "source_sha256": "375624e4bc6846fb0197d14daef1ac771cec4ab5900d8f73a7615c94b2bc7cae",
+    "source_text_fields": 189,
+    "translated_fields": 189,
+    "link_elements_preserved": 25,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Matcha Maya and Luna Caju are AI personas created by Beach Lover Global Traveler. Neither has ridden a scooter through Canggu or drunk anything in Ubud. An earlier draft was written as three weeks of first-hand travel; that framing was false and has ",
+          "translation": "Matcha Maya y Luna Caju son personas AI creadas por Beach Lover Global Traveler . Tampoco ha montado un scooter a través de Canggu o borrado nada en Ubud. Un borrador anterior fue escrito como tres semanas de viaje de primera mano, que el encuadre er",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-bangkok-solo.html",
+    "lang": "es",
+    "source_sha256": "b2069a303c1b020fa05dea0d8da0f6ff7a611e7d8cf852c6df0c05aaddd36a8f",
+    "source_text_fields": 192,
+    "translated_fields": 192,
+    "link_elements_preserved": 18,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "One oat-milk latte before the lunch rush. Short stop, not a sit.",
+        "translation": "Un café con leche de avena antes de la hora del almuerzo."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Matcha Maya and Luna Caju are AI personas created by Beach Lover Global Traveler. Neither has visited these cafés. This is researched curation. For the conversation behind the scene, read the",
+          "translation": "Matcha Maya y Luna Caju son personas AI creadas por Beach Lover Global Traveler . Tampoco ha visitado estos cafés, esto es curación investigada. Para la conversación detrás de la escena, lea la",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/interview-singapore-matcha-local-on-tea.html",
+    "lang": "es",
+    "source_sha256": "783286b1074578019330a6cff0720ca4701c5e0e9189b0c196155ddfa28a7d14",
+    "source_text_fields": 307,
+    "translated_fields": 307,
+    "link_elements_preserved": 23,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "five reel hook formulas",
+        "translation": "5 fórmulas de gancho de carrete"
+      },
+      {
+        "kind": "number-review",
+        "source": "No visit took place, nothing was tasted, and no venue is endorsed. No price, opening hour or menu is asserted. An earlier version's visible SEO brief, keyword-intent prose, first-person arrival narrative, persona book aspiration and search-query book",
+        "translation": "No se realizó ninguna visita, no se probó nada, y no se aprueba ningún lugar. No hay precio, hora de apertura o menú se afirma. Se ha eliminado una versión anterior de una prosa breve, intente de palabras clave, narrativa de llegada de primera person"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither has visited Singapore, ordered anything or kept notes on a cup. An earlier version of this page carried a visible SEO brief listing target keywords, prose written about keyword intent rather than about the city, a first-person arrival narrati",
+          "translation": "Tampoco ha visitado Singapur, ha ordenado nada o guardado notas en una taza. Una versión anterior de esta página llevó una lista visible de SEO breves palabras clave de destino, prosa escrita sobre intención de palabras clave en lugar de acerca de la",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "Neither looks like two coffees.",
+          "translation": "Tampoco parece dos cafés.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/hyderabad-royal-cafes-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "707a974b239d2ce2afd8083451cb6a56a9bf15ab54ae071f199b9f44a3f3d472",
+    "source_text_fields": 263,
+    "translated_fields": 263,
+    "link_elements_preserved": 26,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither is real. There is one guest here, and she is labelled.",
+          "translation": "Tampoco es real, hay un invitado aquí, y está etiquetada.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/harbin-ice-city-matcha-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "8d52f376293b7ee5db9023942c4f2c31fdda01972446c1dd6e78a3f5185f2fb0",
+    "source_text_fields": 328,
+    "translated_fields": 328,
+    "link_elements_preserved": 29,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "Russian Orthodox, early 20th century, a short walk from Central Street. Now a museum rather than a working church",
+        "translation": "Ruso ortodoxo, a principios del siglo XX, a pocos pasos de la calle central. Ahora un museo en lugar de una iglesia de trabajo"
+      }
+    ],
+    "semantic_review_flags": [
+      {
+        "kind": "negation-review",
+        "source": "July in the twenties, sometimes higher. Not a cold-weather trip",
+        "translation": "Julio en los años veinte, a veces más alto."
+      }
+    ],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither is real. There is one guest here, and she is labelled.",
+          "translation": "Tampoco es real, hay un invitado aquí, y está etiquetada.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/hangzhou-tea-heritage-matcha-maya.html",
+    "lang": "es",
+    "source_sha256": "8f4c8b0387e3878b938cf14ab6eb820ab782875ffbb4d2b57dc8059baf4af1ee",
+    "source_text_fields": 289,
+    "translated_fields": 289,
+    "link_elements_preserved": 28,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "roughly 20–30 days pre-harvest, as tencha",
+        "translation": "aproximadamente 20-30 días antes de la cosecha, como 10cha"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither is real. There is one guest here, and she is labelled.",
+          "translation": "Tampoco es real, hay un invitado aquí, y está etiquetada.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/08/matcha-around-world-from-kyoto-to.html",
+    "lang": "es",
+    "source_sha256": "0855e5ad1602d0cf6986796f25d859aa63a4733653f6971d03175db00810f68e",
+    "source_text_fields": 340,
+    "translated_fields": 340,
+    "link_elements_preserved": 44,
+    "image_elements_preserved": 2,
+    "numeric_review_flags": [
+      {
+        "kind": "number-review",
+        "source": "five hook formulas",
+        "translation": "5 fórmulas de gancho"
+      }
+    ],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 1,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither has travelled to Kyoto, Seoul, London or Bali, filmed anything, or measured any audience.",
+          "translation": "Tampoco ha viajado a Kioto, Seúl, Londres o Bali, filmado nada, o medido cualquier público.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  },
+  {
+    "source": "https://matchainfluencer.blogspot.com/2026/07/matcha-in-texas-everything-is-bigger-in.html",
+    "lang": "es",
+    "source_sha256": "4dcd44e49f5a452d516418c53641924626d61290f91331df3460305e98f3eb2a",
+    "source_text_fields": 314,
+    "translated_fields": 314,
+    "link_elements_preserved": 33,
+    "image_elements_preserved": 0,
+    "numeric_review_flags": [],
+    "semantic_review_flags": [],
+    "interactive_requires_review": false,
+    "status": "review-machine-translation",
+    "model": "Argos EN→ES 1.0 / EN→PT 1.9; Brazilian glossary; editor verification required",
+    "targeted_followup_quality_pass": {
+      "corrected_source_segments": 2,
+      "metadata_corrected": false,
+      "resolved_flags": [
+        {
+          "kind": "negation-review",
+          "source": "Neither has travelled to Texas, entered a café, or tasted anything.",
+          "translation": "Tampoco ha viajado a Texas, ha entrado en una cafetería, o ha probado nada.",
+          "resolution": "confirmed translation correction"
+        },
+        {
+          "kind": "negation-review",
+          "source": "Neither has travelled to Texas, entered a café, or tasted anything.",
+          "translation": "Tampoco ha viajado a Texas, ha entrado en una cafetería, o ha probado nada.",
+          "resolution": "confirmed translation correction"
+        }
+      ],
+      "status": "confirmed targeted changes only, not full editorial certification"
+    }
+  }
+]

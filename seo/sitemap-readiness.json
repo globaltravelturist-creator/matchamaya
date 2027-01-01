@@ -10,8 +10,8 @@
     "production_canonical_not_configured": 427,
     "editorial_approval_pending": 420,
     "interactive_qa_pending": 6,
-    "semantic_review_flags": 199,
-    "numeric_review_flags": 175
+    "semantic_review_flags": 184,
+    "numeric_review_flags": 174
   },
   "notes": [
     "This unpublished review build is deliberately noindex. A public sitemap must not advertise these URLs.",
