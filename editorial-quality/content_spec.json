@@ -1,0 +1,15 @@
+{
+  "version": "2027-01-01-priority-review",
+  "locales": ["es","pt-br","fr","it"],
+  "forbidden_codepoints": ["U+2047","U+FFFC","U+FFFD"],
+  "double_escape_patterns": ["&amp;quot;","&amp;amp;","&amp;lt;","&amp;gt;","&amp;#39;","&amp;nbsp;"],
+  "title_guidance": {"max_without_brand":60,"brand_suffix":" | Matcha Maya"},
+  "description_guidance": {"min":110,"max":155},
+  "page_depth_guidance_words": {"guide":900,"tool":300,"hub":350,"about":250,"explainer":600},
+  "required_identity": {"brand":"Matcha Maya","creator":"Beach Lover Global Traveler","meaning":"fictional AI persona; no firsthand visits or tastings"},
+  "evidence_markers":["NEEDS_VERIFICATION","CONFLICT","BLOCKED"],
+  "protected_phrases":["nana’s green tea","nana's green tea","Suntec City","Marukyu Koyamaen","Taiho-an","Matcha Maya","Beach Lover Global Traveler","TeeMaa Tea House","Sakurai Japanese Tea Experience","Chalait","Matchaful"],
+  "known_english_leaks":["Corniche-and-cafés","matcha-and-cutlery","Poured from above the head","the Braderie","The Arena and Maison Carrée","racial backlash against the 15th Amendment","& Beyond"],
+  "source_pack":{"required_for_fact_check":true,"required_fields":["page_url","checked_on","locale","page_type","primary_query","sources","claim_map"],"source_fields":["id","url","excerpt","checked_on"],"prefer":["operator","official tourism authority","transport authority","government or original research"],"notes":"Archived source is an editorial reference, not independent factual proof."},
+  "review_policy":"Encoding and structural checks are deterministic. Title and length are heuristics. Source attribution, language quality and experience assertions require contextual review. No publish/index approval is implied."
+}
