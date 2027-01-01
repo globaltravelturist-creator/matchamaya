@@ -1,5 +1,5 @@
 {
-  "status": "owner-authorized-indexing-technical-audit-editorial-review-ongoing",
+  "status": "owner-authorized-reader-sitemap-refinement-editorial-review-ongoing",
   "articles": 420,
   "sources": 210,
   "routes": [
@@ -427,69 +427,9 @@
   "removed_untrusted_nodes": 620,
   "indexable_structural_routes": 7,
   "article_status": "410 canonical article routes indexable; 10 duplicate/source-identity routes noindex",
-  "indexable_articles": 410,
-  "excluded_article_routes": [
-    {
-      "route": "es/articulos/2026/07/matcha-in-singapore-gardens-skyscrapers/index.html",
-      "reason": [
-        "source_identity_hold"
-      ]
-    },
-    {
-      "route": "pt-br/artigos/2026/07/matcha-in-singapore-gardens-skyscrapers/index.html",
-      "reason": [
-        "source_identity_hold"
-      ]
-    },
-    {
-      "route": "es/articulos/2026/07/matcha-in-canada-matcha-mayas-canadian/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "pt-br/artigos/2026/07/matcha-in-canada-matcha-mayas-canadian/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "es/articulos/2026/07/interview-shanghai-matcha-designer-on-02046165838/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "pt-br/artigos/2026/07/interview-shanghai-matcha-designer-on-02046165838/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "es/articulos/2026/07/interview-new-york-matcha-brand-founder/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "pt-br/artigos/2026/07/interview-new-york-matcha-brand-founder/index.html",
-      "reason": [
-        "duplicate_noncanonical"
-      ]
-    },
-    {
-      "route": "es/articulos/2026/07/matcha-in-kyoto-traditional-tea-houses/index.html",
-      "reason": [
-        "source_identity_hold"
-      ]
-    },
-    {
-      "route": "pt-br/artigos/2026/07/matcha-in-kyoto-traditional-tea-houses/index.html",
-      "reason": [
-        "source_identity_hold"
-      ]
-    }
-  ],
-  "sitemap_urls": 417,
-  "image_sitemap_urls": 410
+  "indexable_articles": 396,
+  "excluded_article_routes": 24,
+  "sitemap_urls": 403,
+  "image_sitemap_urls": 396,
+  "editorial_archive_hubs": 2
 }
