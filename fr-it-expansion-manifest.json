@@ -12,8 +12,8 @@
     "fr",
     "it"
   ],
-  "complete_localized_article_pairs": 2,
-  "complete_localized_articles": 4,
+  "complete_localized_article_pairs": 4,
+  "complete_localized_articles": 8,
   "structural_pages": 4,
   "tools": 10,
   "translated_articles": [
@@ -28,9 +28,22 @@
       "fr": "fr/articles/2027/01/matcha-kyoto-uji-experience/index.html",
       "it": "it/articoli/2027/01/matcha-kyoto-uji-esperienza/index.html",
       "status": "source-aligned-reviewed-indexable"
+    },
+    {
+      "source_pair": "mexico",
+      "fr": "fr/articles/2026/12/matcha-mexique-guide-mexico/index.html",
+      "it": "it/articoli/2026/12/matcha-messico-guida-citta-del-messico/index.html",
+      "status": "source-aligned-reviewed-indexable"
+    },
+    {
+      "source_pair": "australia",
+      "fr": "fr/articles/2026/12/matcha-australie-guide-cinq-villes/index.html",
+      "it": "it/articoli/2026/12/matcha-australia-guida-cinque-citta/index.html",
+      "status": "source-aligned-reviewed-indexable"
     }
   ],
-  "remaining": "210 archived sources remain for FR/IT; some are held/excluded. Preserve every source and label drafts separately; do not index held content. Map not released until sufficient localized equivalents exist.",
+  "remaining": "208 archived source pairs remain for French and Italian editorial review; some are held/excluded. Unreviewed drafts remain private.",
   "publication_approval": "2027-01-01",
-  "released_at": "2027-01-01T13:14:25Z"
+  "released_at": "2027-01-01T13:14:25Z",
+  "latest_release_at": "2027-01-01T13:45:20Z"
 }
