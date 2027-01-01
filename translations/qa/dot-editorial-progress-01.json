@@ -1,0 +1,113 @@
+{
+  "reviewed_end_to_end_pairs": 0,
+  "partial_pairs": 1,
+  "articles_partially_reviewed": 2,
+  "records": [
+    {
+      "source_url": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
+      "language": "es",
+      "path": "translations/es/batch-09/019.md",
+      "status": "partial_editorial_review_not_complete",
+      "reviewed_scope": "Intro through four first venues (source paragraph/heading/list positions 0–45); selected itinerary entries 103,109,111 and conclusion 112. Exact numeric index is from source XPath .//p|.//h2|.//h3|.//li (li and nested p both counted).",
+      "edited_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        103,
+        109,
+        111,
+        112
+      ],
+      "remaining_scope": "Positions 46–102, 104–108, 110, remaining venue fact checking and consistency across entire itinerary. Recheck any altered numeric indicators and source attribution before completion. Miyabi unverified; other venue menus/hours/prices not assumed.",
+      "verified_corrections": [
+        "Sakurai address and official concept",
+        "Cha Ginza street address, not Ginza Six rooftop",
+        "Shiseido Parlour address, official green tea ice cream; affogato not verified"
+      ],
+      "source_references": [
+        "https://sakurai-tea.jp/en/access",
+        "https://www.uogashi-meicha.co.jp/en/shop_ginza/",
+        "https://parlour.shiseido.co.jp/en/shoplist/salondecafeginza/"
+      ],
+      "structural_signature": "matches archived original; links/images preserved",
+      "rights_status": "unresolved",
+      "reviewer_workflow": "AI-assisted source-aligned editorial comparison, no claim of external human review",
+      "base_review_commit": "06352cd84e9266fdbbcb1d6baa3b1fd31cf1f1d9"
+    },
+    {
+      "source_url": "https://matchainfluencer.blogspot.com/2026/07/best-matcha-cafes-in-tokyo-travelers.html",
+      "language": "pt-br",
+      "path": "translations/pt-br/batch-09/019.md",
+      "status": "partial_editorial_review_not_complete",
+      "reviewed_scope": "Intro through four first venues (source paragraph/heading/list positions 0–45); selected itinerary entries 103,109,111 and conclusion 112. Exact numeric index is from source XPath .//p|.//h2|.//h3|.//li (li and nested p both counted).",
+      "edited_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        103,
+        109,
+        111,
+        112
+      ],
+      "remaining_scope": "Positions 46–102, 104–108, 110, remaining venue fact checking and consistency across entire itinerary. Recheck any altered numeric indicators and source attribution before completion. Miyabi unverified; other venue menus/hours/prices not assumed.",
+      "verified_corrections": [
+        "Sakurai address and official concept",
+        "Cha Ginza street address, not Ginza Six rooftop",
+        "Shiseido Parlour address, official green tea ice cream; affogato not verified"
+      ],
+      "source_references": [
+        "https://sakurai-tea.jp/en/access",
+        "https://www.uogashi-meicha.co.jp/en/shop_ginza/",
+        "https://parlour.shiseido.co.jp/en/shoplist/salondecafeginza/"
+      ],
+      "structural_signature": "matches archived original; links/images preserved",
+      "rights_status": "unresolved",
+      "reviewer_workflow": "AI-assisted source-aligned editorial comparison, no claim of external human review",
+      "base_review_commit": "06352cd84e9266fdbbcb1d6baa3b1fd31cf1f1d9"
+    }
+  ]
+}
