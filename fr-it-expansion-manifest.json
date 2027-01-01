@@ -1,0 +1,34 @@
+{
+  "status": "review-only-noindex-unpublished",
+  "base_live_commit": "d0227349ff6cfac4b6c6e7b1e835d88956dc7ed9",
+  "source_catalog": {
+    "archive_sources": 210,
+    "new_original_sources": 2,
+    "total_source_pairs": 212,
+    "eligible_current_production_article_pairs": 200,
+    "held_or_excluded_article_pairs": 12
+  },
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "complete_localized_article_pairs": 2,
+  "complete_localized_articles": 4,
+  "structural_pages": 4,
+  "tools": 10,
+  "translated_articles": [
+    {
+      "source_pair": "sg",
+      "fr": "fr/articles/2027/01/matcha-singapour-centre-cafes/index.html",
+      "it": "it/articoli/2027/01/matcha-singapore-centro-caffe/index.html",
+      "status": "source-aligned-reviewed-noindex"
+    },
+    {
+      "source_pair": "ky",
+      "fr": "fr/articles/2027/01/matcha-kyoto-uji-experience/index.html",
+      "it": "it/articoli/2027/01/matcha-kyoto-uji-esperienza/index.html",
+      "status": "source-aligned-reviewed-noindex"
+    }
+  ],
+  "remaining": "210 archived sources remain for FR/IT; some are held/excluded. Preserve every source and label drafts separately; do not index held content. Map not released until sufficient localized equivalents exist."
+}
