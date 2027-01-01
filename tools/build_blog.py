@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse,urljoin,unquote
 from lxml import html, etree
 from localize_links import rewrite
+from related_articles import recommendations
 LANGS = ('es','pt-br')
 L={
 'es':{'name':'Español','other':'Português','nav':'Explorar','intro':'Una taza, muchas historias','eyebrow':'MAGAZINE DE TÉ Y VIAJES','sub':'Descubre el mundo del matcha, desde sus orígenes y métodos hasta cafeterías, ciudades y conversaciones imaginadas.','all':'Todos los artículos','search':'Buscar por título, ciudad o tema…','filter':'Tema','found':'artículos encontrados','read':'Leer artículo','guide':'Guías','cities':'Ciudades y viajes','interviews':'Entrevistas','science':'Té y cafeína','culture':'Cultura y recetas','othercat':'Revista','calc':'Calculadora de cafeína','about':'Acerca de Matcha Maya','home':'Inicio','source':'Artículo original','related':'Sigue explorando','review':'EDICIÓN DE REVISIÓN · NO PUBLICADA','notice':'Traducción asistida por IA, pendiente de revisión editorial. Los diálogos ficticios y las limitaciones se indican en los artículos originales.','flag':'Este borrador contiene indicadores de revisión que deben comprobarse antes de publicar.','empty':'No hay resultados para esta búsqueda.','footer':'Matcha Maya · una revista de té, cultura y viajes','disclosure':'Algunos artículos utilizan personajes de IA y conversaciones ficticias. No deben confundirse con entrevistas reales ni visitas personales. Consulta la información y avisos del original.','calc_desc':'Estima un intervalo de cafeína a partir de gramos de matcha.','grams':'Gramos de matcha por bebida','servings':'Número de bebidas','mg':'mg aproximados','estimate':'Estimar','calc_note':'Estimación basada en el intervalo ilustrativo de 30–35 mg por gramo del artículo original. La cafeína real varía considerablemente según el producto y la preparación; no es una medición ni consejo médico.','remove':'Quitar','featured':'Empieza aquí','viewAll':'Ver los 210 artículos','about_desc':'Matcha Maya explora las tradiciones del té, los formatos modernos y el mundo que se abre alrededor de una taza.','noresults':'Mostrar todos','article_type':'Artículo','up':'Volver a todos los artículos','original_notice':'Enlace a la fuente en inglés.','flags':'Indicadores para revisar','interactive':'Las funciones interactivas del original necesitan una revisión independiente.'},
@@ -111,6 +112,7 @@ def build(repo,out,assets):
     if len({p['route'] for l in LANGS for p in posts[l]})!=420:raise ValueError('route collision')
     policy=Path(__file__).resolve().parent.parent/'seo/legacy-link-policy.json'
     link_report=rewrite(posts,policy)
+    related_map,related_report=recommendations(posts)
     out.mkdir(parents=True,exist_ok=True);(out/'assets').mkdir(exist_ok=True)
     for f in assets.iterdir():
         if f.is_file():shutil.copy2(f,out/'assets'/f.name)
@@ -119,6 +121,7 @@ def build(repo,out,assets):
     for lang in LANGS:
       loc=L[lang];otherlang='pt-br' if lang=='es' else 'es';other={p['source']:p['route'] for p in posts[otherlang]}
       home=f'{lang}/index.html'
+      by_source={p['source']:p for p in posts[lang]}
       def card(p,frompath,featured=False):
         title=esc(p['title']);desc=esc(p['desc']);cat=esc(loc[p['category']]);link=esc(rel(frompath,p['route']))
         return f'<article class="card" data-category="{p["category"]}" data-search="{esc(p["title"]+" "+p["desc"]+" "+p["source"])}"><div class="cardtop"><span class="category">{cat}</span><span class="card-mark" aria-hidden="true">🍵</span></div><h3><a href="{link}">{title}</a></h3><p>{desc}</p><a class="read" href="{link}">{loc["read"]} <span aria-hidden="true">→</span></a></article>'
@@ -133,8 +136,7 @@ def build(repo,out,assets):
       content=hero+f'<section class="feature section"><div class="section-head"><h2>{loc["featured"]}</h2><span>01 — 03</span></div><div class="cards featured">{"".join(card(p,home,True) for p in featured)}</div></section><section class="section" id="articles"><div class="section-head"><h2>{loc["all"]}</h2><span>210</span></div><div class="controls"><label class="sr-only" for="search">{loc["search"]}</label><input id="search" type="search" placeholder="{esc(loc["search"])}" autocomplete="off"><label for="category" class="sr-only">{loc["filter"]}</label><select id="category"><option value="">{loc["filter"]}: {loc["all"]}</option>{filters}</select></div><p class="count" id="count" data-suffix="{loc["found"]}" aria-live="polite">210 {loc["found"]}</p><div id="results" class="cards">{allcards}</div><p hidden id="empty" role="status">{loc["empty"]}</p></section>'
       write(home,page(home,lang,loc['intro'],loc['sub'],content,f'{otherlang}/index.html'))
       for p in posts[lang]:
-        path=p['route'];related=[x for x in posts[lang] if x['category']==p['category'] and x['source']!=p['source']][:3]
-        if len(related)<3:related=[x for x in posts[lang] if x['source']!=p['source']][:3]
+        path=p['route'];related=[by_source[s] for s in related_map[p['source']]]
         qa=f'<div class="note"><b>{loc["notice"]}</b> {loc["flag"] if p["flags"] else ""} {loc["interactive"] if p["interactive"] else ""}</div>'
         if p['flags']:qa+=f'<div class="qa-count">{loc["flags"]}: {p["flags"]}</div>'
         relatedhtml=''.join(card(x,path) for x in related)
@@ -152,6 +154,8 @@ def build(repo,out,assets):
     write('preview-inventory.json',json.dumps({'status':'review-noindex','articles':420,'sources':210,'routes':[x['route'] for l in LANGS for x in posts[l]],'removed_untrusted_nodes':sum(x['removed'] for l in LANGS for x in posts[l])},ensure_ascii=False,indent=2))
     (out.parent/'seo').mkdir(exist_ok=True)
     (out.parent/'seo/internal-link-report.json').write_text(json.dumps(link_report,ensure_ascii=False,indent=2),encoding='utf8')
+    (out.parent/'seo/related-article-report.json').write_text(json.dumps(related_report,ensure_ascii=False,indent=2),encoding='utf8')
+    print('Related article coverage:',related_report['unique_targets_per_language'])
     print('Link audit:',link_report['counts'])
     print('Generated:',len(list(out.rglob('*.html'))),'HTML documents, 420 article pages.')
 if __name__=='__main__':

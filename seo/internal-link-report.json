@@ -1,17 +1,16 @@
 {
   "counts": {
     "exact_manifest_match": 9398,
-    "verified_404_replacement": 138,
-    "dead_links_unlinked_no_equivalent": 12,
+    "verified_404_replacement": 140,
+    "dead_links_unlinked_no_equivalent": 10,
     "preserved_source_or_query": 18
   },
   "modified_article_pages": 410,
-  "unique_cross_article_pairs": 6038,
+  "unique_cross_article_pairs": 6040,
   "unlinked_no_equivalent": {
     "https://matchainfluencer.blogspot.com/2026/12/family-by-family-audit-sheet.html": 6,
     "https://matchainfluencer.blogspot.com/2026/07/matcha-in-poland-matcha-mayas-complete.html": 2,
-    "https://matchainfluencer.blogspot.com/2026/07/kolkata-city-of-joys-matcha-renaissance.html": 2,
-    "https://matchainfluencer.blogspot.com/2026/07/chennai-where-filter-coffee-meets-matcha.html": 2
+    "https://matchainfluencer.blogspot.com/2026/07/kolkata-city-of-joys-matcha-renaissance.html": 2
   },
   "examples": [
     {
@@ -136,5 +135,5 @@
     }
   ],
   "verified_404_urls": 38,
-  "legacy_url_mappings": 34
+  "legacy_url_mappings": 35
 }
