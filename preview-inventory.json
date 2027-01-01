@@ -1,5 +1,5 @@
 {
-  "status": "review-noindex",
+  "status": "staged-indexing-structural-pages-only",
   "articles": 420,
   "sources": 210,
   "routes": [
@@ -424,5 +424,13 @@
     "pt-br/artigos/2025/02/wyoming/index.html",
     "pt-br/artigos/2026/12/caffeine-calculator-20-oz-matcha-latte/index.html"
   ],
-  "removed_untrusted_nodes": 620
+  "removed_untrusted_nodes": 620,
+  "indexable_structural_routes": [
+    "",
+    "es/",
+    "pt-br/",
+    "es/about/",
+    "pt-br/about/"
+  ],
+  "article_status": "review-noindex"
 }

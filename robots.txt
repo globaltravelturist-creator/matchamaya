@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://globaltravelturist-creator.github.io/matchamaya/sitemap.xml

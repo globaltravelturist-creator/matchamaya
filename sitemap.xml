@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globaltravelturist-creator.github.io/matchamaya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globaltravelturist-creator.github.io/matchamaya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globaltravelturist-creator.github.io/matchamaya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/about/"/>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/about/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globaltravelturist-creator.github.io/matchamaya/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globaltravelturist-creator.github.io/matchamaya/pt-br/about/"/>
+  </url>
+</urlset>
