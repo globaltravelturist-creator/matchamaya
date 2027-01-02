@@ -1,0 +1,21 @@
+/* Recipe-hub taste finder only; existing content and global styles remain unchanged. */
+.taste-finder[hidden],.taste-finder [hidden]{display:none!important}
+.taste-finder{background:var(--paper);border:1px solid var(--line);border-radius:var(--rounded);padding:clamp(16px,3vw,28px)}
+.taste-finder h2{font-size:clamp(30px,4vw,43px);margin:0 0 8px}
+.taste-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.taste-grid form,.taste-result{min-width:0}
+.taste-finder fieldset{border:0;margin:0 0 15px;padding:0;min-width:0}
+.taste-finder fieldset:last-child{margin-bottom:0}
+.taste-finder legend{font-weight:700;margin-bottom:6px}
+.taste-options{display:flex;flex-wrap:wrap;gap:8px}
+.taste-options label{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid #74836f;border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer;max-width:100%}
+.taste-options input{flex:0 0 auto;width:18px;height:18px;margin:0;accent-color:var(--accent)}
+.taste-options label:has(input:checked){border-color:var(--accent);background:var(--editorial-lime)}
+.taste-options label:focus-within,.taste-finder summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.taste-result{border-radius:14px;background:var(--cream);padding:clamp(14px,3vw,24px);overflow-wrap:anywhere}
+.taste-kicker{font-size:.84rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.taste-result h3{font-size:clamp(23px,3vw,30px);margin:.35em 0}
+.taste-result details{border-top:1px solid var(--line);margin-top:12px;padding-top:4px}
+.taste-result summary{cursor:pointer;font-weight:700;min-height:44px;padding:10px 0}
+.taste-result .primary{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:720px){.taste-grid{grid-template-columns:minmax(0,1fr)}}
