@@ -1,0 +1,35 @@
+name: Matcha Maya Texas and North America caffeine evidence browser QA
+on:
+  push:
+    branches: ["review/texas-north-america-caffeine-browser-qa-2027-01-02"]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - run: |
+          mkdir -p /tmp/mm-evidence-www
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-evidence-www/matchamaya
+          nohup python3 -m http.server 8767 --bind 127.0.0.1 --directory /tmp/mm-evidence-www >/tmp/mm-evidence-server.log 2>&1 &
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/matchamaya/fr/ -o /dev/null
+      - run: node .github/qa/texas-north-america-caffeine.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: texas-north-america-caffeine-checks
+          path: evidence-qa/
+          retention-days: 7
