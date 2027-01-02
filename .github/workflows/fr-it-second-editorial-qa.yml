@@ -1,0 +1,37 @@
+name: Matcha Maya second FR IT publication candidate browser QA
+on:
+  push:
+    branches: ["review/fr-it-second-editorial-browser-qa-2027-01-02"]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Serve exact review snapshot
+        run: |
+          mkdir -p /tmp/mm-fr-it-first-www
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-fr-it-first-www/matchamaya
+          nohup python3 -m http.server 8767 --bind 127.0.0.1 --directory /tmp/mm-fr-it-first-www >/tmp/mm-fr-it-first-server.log 2>&1 &
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/matchamaya/fr/ -o /dev/null
+      - name: Verify 4 localized routes plus home search at two widths
+        run: node .github/qa/fr-it-second-release.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fr-it-second-release-checks
+          path: fr-it-qa/
+          retention-days: 7
