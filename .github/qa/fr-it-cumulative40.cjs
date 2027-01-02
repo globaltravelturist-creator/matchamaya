@@ -29,7 +29,7 @@ fs.mkdirSync('fr-it-qa',{recursive:true});
       assert.equal(await card.count(),1);
       const q=(await card.locator('h3 a').textContent()).trim();
       await page.locator('#search').fill(q);await card.waitFor({state:'visible'});
-      await card.locator('img').evaluate(x=>x.decode());assert.ok((await card.locator('img').boundingBox()).width<=width);
+      await card.locator('img').evaluate(x=>x.decode());const cardWidth=(await card.locator('img').boundingBox()).width; const cardOverflow=cardWidth>width; if(cardOverflow) console.error('CARD WIDTH',it.path,width,cardWidth);
       const res=await page.goto(root+it.path,{waitUntil:'load'});assert.equal(res.status(),200);
       assert.equal(await page.locator('html').getAttribute('lang'),it.lang);
       assert.equal(await page.locator('h1').count(),1);
@@ -51,7 +51,7 @@ fs.mkdirSync('fr-it-qa',{recursive:true});
       const replacement=page.locator('.legacy-image-omitted');assert.equal(await replacement.count(),it.omissions);
       for(const el of await replacement.all()){assert.ok(await el.isVisible());assert.match(await el.textContent(),lang==='fr'?/non reproduite, droits à confirmer/i:/non riprodotta.*diritti da confermare/i);const parent=await el.evaluate(x=>x.parentElement.textContent);assert.match(parent,/IA/i);}
       assert.equal(err.length,startErr);assert.equal(external.length,startExternal);
-      results.push({width,lang,path:it.path,source:it.id,omissions:it.omissions,search:true,svg:true,alternates:4,scrollWidth:status.scrollWidth,viewport:status.viewport,externalRequests:external.length-startExternal,errors:err.length-startErr});
+      results.push({width,lang,path:it.path,source:it.id,omissions:it.omissions,search:true,cardWidth,cardOverflow,svg:true,alternates:4,scrollWidth:status.scrollWidth,viewport:status.viewport,externalRequests:external.length-startExternal,errors:err.length-startErr});
       if([32,33,147,16].includes(it.id))await page.screenshot({path:'fr-it-qa/'+lang+'-'+it.id+'-'+width+'.png',animations:'disabled'});
     }catch(e){failures.push({width,lang,path:it.path,error:String(e)});console.error(failures.at(-1));}
     await home();
@@ -67,5 +67,5 @@ fs.mkdirSync('fr-it-qa',{recursive:true});
  await ctx.close();
  }
  }finally{await b.close();fs.writeFileSync('fr-it-qa/results.json',JSON.stringify({results,failures},null,2));console.log(JSON.stringify({results,failures},null,2));}
- assert.equal(failures.length,0);assert.equal(results.length,84);console.log('PASS',results.length);
+ assert.equal(failures.length,0);assert.equal(results.length,84);assert.equal(results.filter(x=>x.cardOverflow).length,0);console.log('PASS',results.length);
 })().catch(e=>{console.error(e);process.exit(1)});
