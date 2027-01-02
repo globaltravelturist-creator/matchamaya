@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');const assert=require('node:assert/strict');
+const routes=[
+['es/articulos/2027/01/que-es-el-matcha/',1,0],
+['pt-br/artigos/2027/01/matcha-em-po/',1,0],
+['es/recetas-matcha/',0,2],
+['pt-br/receitas-matcha/',0,2]];
+(async()=>{let b=await chromium.launch({channel:'chrome',headless:true,args:['--no-sandbox']});let cases=0,playbacks=0,tastes=0;try{for(const width of [390,1366])for(const [route,im,vid] of routes){
+ const p=await b.newPage({viewport:{width,height:900}});let errors=[];p.on('pageerror',e=>errors.push(e.message));const downloaded=[];p.on('request',r=>{if(r.url().endsWith('.mp4'))downloaded.push(r.url())});await p.goto('http://127.0.0.1:8765/'+route,{waitUntil:'networkidle'});
+ const imgs=p.locator('img[src*="matcha-suspension-"]');assert.equal(await imgs.count(),im); if(im){await imgs.scrollIntoViewIfNeeded();await imgs.evaluate(i=>i.decode());assert(await imgs.evaluate(i=>i.complete&&i.naturalWidth>=480&&i.alt.length>20&&i.title.length>8&&i.loading==='lazy'&&i.getBoundingClientRect().width<=document.documentElement.clientWidth));}
+ const v=p.locator('video');assert.equal(await v.count(),vid);assert.equal(downloaded.length,0,'preload none fetched video before user activation');
+ for(let i=0;i<vid;i++){let x=v.nth(i);await x.scrollIntoViewIfNeeded();assert(await x.evaluate(e=>e.controls&&e.playsInline&&e.preload==='none'&&!e.autoplay&&e.getAttribute('aria-label')&&document.getElementById(e.getAttribute('aria-describedby'))&&e.getBoundingClientRect().width<=document.documentElement.clientWidth));await x.evaluate(e=>e.play());await p.waitForFunction(i=>document.querySelectorAll('video')[i].currentTime>0.1,i);assert(await x.evaluate(e=>e.videoWidth===1280&&e.videoHeight===720&&e.duration>=5&&e.error===null));await x.evaluate(e=>e.pause());playbacks++;}
+ if(vid){let roots=p.locator('[data-taste-finder]');assert.equal(await roots.count(),1);assert(await roots.isVisible());for(let f=0;f<4;f++)for(let t=0;t<2;t++)for(let s=0;s<2;s++){for(const [name,value] of [['taste-flavor',f],['taste-temp',t],['taste-sweet',s]])await p.locator('input[name="'+name+'"][value="'+value+'"]').check();const a=await roots.locator('[data-taste-link]').getAttribute('href');assert(a.startsWith('#'));assert.equal(await p.locator(a).count(),1);assert((await roots.locator('[data-taste-tip]').textContent()).length>20);tastes++;}}
+ assert.equal(errors.length,0,errors.join(';'));cases++;await p.close();console.log('PASS',width,route);}console.log('PASS',cases,'page/viewport cases;',playbacks,'actual H264 playback cases;',tastes,'taste finder states');}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});
