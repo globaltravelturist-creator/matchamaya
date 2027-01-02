@@ -12,8 +12,8 @@
     "fr",
     "it"
   ],
-  "complete_localized_article_pairs": 6,
-  "complete_localized_articles": 12,
+  "complete_localized_article_pairs": 8,
+  "complete_localized_articles": 16,
   "structural_pages": 4,
   "tools": 10,
   "translated_articles": [
@@ -52,9 +52,21 @@
       "fr": "fr/articles/2026/07/matcha-rome-monti-gelato-entretien/index.html",
       "it": "it/articoli/2026/07/matcha-roma-monti-gelato-intervista/index.html",
       "status": "source-aligned-reviewed-indexable"
+    },
+    {
+      "source_pair": "madrid",
+      "fr": "fr/articles/2026/07/matcha-madrid-malasana-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-madrid-malasana-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable"
+    },
+    {
+      "source_pair": "berlin",
+      "fr": "fr/articles/2026/07/matcha-berlin-kreuzberg-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-berlino-kreuzberg-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable"
     }
   ],
-  "remaining": "206 archive source pairs do not yet have both French and Italian public editions; held or excluded sources may remain. Unreviewed drafts remain private.",
+  "remaining": "204 archive source pairs do not yet have both French and Italian public editions; held or excluded sources may remain. Unreviewed drafts remain private.",
   "publication_approval": "2027-01-01",
   "released_at": "2027-01-01T13:14:25Z",
   "latest_release_at": "2027-01-02T01:06:24Z"
