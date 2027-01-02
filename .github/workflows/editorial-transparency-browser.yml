@@ -1,0 +1,37 @@
+name: Matcha Maya editorial transparency browser QA
+on:
+  push:
+    branches: ["review/editorial-transparency-browser-qa-2027-01-02"]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Serve isolated snapshot
+        run: |
+          mkdir -p /tmp/mm-editorial-trans-www
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-editorial-trans-www/matchamaya
+          nohup python3 -m http.server 8768 --bind 127.0.0.1 --directory /tmp/mm-editorial-trans-www >/tmp/mm-editorial-trans-server.log 2>&1 &
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8768/matchamaya/ -o /dev/null
+      - name: Check root and 4 language pages at mobile and desktop widths
+        run: node .github/qa/editorial-transparency.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-transparency-browser-checks
+          path: editorial-transparency-qa/
+          retention-days: 7
