@@ -1,0 +1,50 @@
+name: Matcha Maya live mobile Lighthouse
+on:
+  push:
+    branches: ["review/mobile-lighthouse-live-2027-01-01"]
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {label: es-home, path: "es/"}
+          - {label: pt-home, path: "pt-br/"}
+          - {label: fr-home, path: "fr/"}
+          - {label: it-home, path: "it/"}
+          - {label: pt-strawberry, path: "pt-br/receitas-matcha/matcha-latte-morango/"}
+          - {label: pt-price, path: "pt-br/ferramentas/comparador-precos-matcha/"}
+          - {label: es-caffeine, path: "es/articulos/2026/12/matcha-vs-coffee-caffeine-crash-and/"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Lighthouse and verify Chrome
+        run: |
+          npm install --no-save lighthouse@12.8.2 playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Audit public live mobile URL
+        env:
+          TARGET: ${{ matrix.path }}
+          LABEL: ${{ matrix.label }}
+        run: |
+          mkdir -p lighthouse-results
+          npx lighthouse "https://globaltravelturist-creator.github.io/matchamaya/$TARGET" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path="lighthouse-results/$LABEL.json" --quiet --form-factor=mobile --throttling-method=simulate --only-categories=performance,accessibility,best-practices,seo
+          node .github/qa/summarize-lighthouse.cjs "lighthouse-results/$LABEL.json" "$LABEL"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-${{matrix.label}}
+          path: lighthouse-results/
+          retention-days: 7
