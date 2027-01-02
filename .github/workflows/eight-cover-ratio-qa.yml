@@ -1,0 +1,37 @@
+name: Approved eight cinematic covers and four ratio calculators browser QA
+on:
+  push:
+    branches: [review/eight-cover-ratio-browser-qa-2027-01-02]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Serve exact approved candidate
+        run: |
+          mkdir -p /tmp/mm-eight-www
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-eight-www/matchamaya
+          nohup python3 -m http.server 8767 --bind 127.0.0.1 --directory /tmp/mm-eight-www >/tmp/mm-eight-http.log 2>&1 &
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/matchamaya/es/ -o /dev/null
+      - name: Test 20 article covers, 20 homepage cards, and four ratio tools at two widths
+        run: node .github/qa/eight-cover-ratio.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eight-cover-ratio-browser-checks
+          path: eight-cover-ratio-qa/
+          retention-days: 7
