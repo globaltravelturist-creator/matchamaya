@@ -111,3 +111,12 @@ h1,h2{text-wrap:balance}
  .editorial-hub .card:hover{border-color:#b0cfa5}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}.card:hover,.primary:hover,.outline:hover{transform:none}}
+
+/* The long ES/PT catalogs keep their native HTML and browser search/focus.
+   Skip offscreen layout and paint only in the single-column mobile grid. */
+@media(max-width:530px){
+ :where(html[lang="es"],html[lang="pt-br"]) .editorial-hub #results>.editorial-card:not([hidden]){
+  content-visibility:auto;
+  contain-intrinsic-block-size:auto 385px;
+ }
+}
