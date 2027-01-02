@@ -1,6 +1,6 @@
 {
   "status": "owner-authorized-bilingual-tools-and-reader-sitemap-editorial-review-ongoing",
-  "articles": 412,
+  "articles": 414,
   "sources": 210,
   "routes": [
     "es/articulos/2026/12/matcha-lab-steer-bowl-then-ask-four/index.html",
@@ -414,16 +414,19 @@
     "es/articulos/2027/01/guia-matcha-kioto-uji-casas-te/index.html",
     "es/articulos/2027/01/guia-matcha-singapur-cafes-hawker/index.html",
     "pt-br/artigos/2027/01/guia-matcha-quioto-uji-casas-cha/index.html",
-    "pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/index.html"
+    "pt-br/artigos/2027/01/guia-matcha-singapura-cafes-hawker/index.html",
+    "es/articulos/2027/01/que-es-el-matcha/index.html",
+    "pt-br/artigos/2027/01/matcha-em-po/index.html"
   ],
   "removed_untrusted_nodes": 620,
   "indexable_structural_routes": 17,
-  "article_status": "400 eligible article routes; 12 excluded article routes",
-  "indexable_articles": 400,
+  "article_status": "402 eligible ES/PT article routes; 12 excluded article routes",
+  "indexable_articles": 402,
   "excluded_article_routes": 12,
-  "sitemap_urls": 417,
-  "image_sitemap_urls": 400,
+  "sitemap_urls": 449,
+  "image_sitemap_urls": 412,
   "editorial_archive_hubs": 2,
   "interactive_tool_pages": 10,
-  "new_original_destination_guides": 2
+  "new_original_destination_guides": 2,
+  "new_original_beginner_guides": 2
 }

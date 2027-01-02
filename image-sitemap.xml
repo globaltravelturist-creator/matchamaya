@@ -2460,4 +2460,16 @@
       <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/que-es-el-matcha/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/guides/matcha-beginner-bowl.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/matcha-em-po/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/guides/matcha-beginner-bowl.svg</image:loc>
+    </image:image>
+  </url>
 </urlset>
