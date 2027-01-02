@@ -1,0 +1,69 @@
+name: Matcha Maya targeted accessibility before and after
+on:
+  push:
+    branches: ["review/accessibility-browser-qa-2027-01-02"]
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {label: es-comparison, path: "es/articulos/2026/12/matcha-vs-coffee-caffeine-crash-and/", kind: comparison}
+          - {label: pt-comparison, path: "pt-br/artigos/2026/12/matcha-vs-coffee-caffeine-crash-and/", kind: comparison}
+          - {label: es-calculator, path: "es/articulos/2026/12/caffeine-calculator-20-oz-matcha-latte/", kind: calculator}
+          - {label: pt-calculator, path: "pt-br/artigos/2026/12/caffeine-calculator-20-oz-matcha-latte/", kind: calculator}
+          - {label: es-price, path: "es/herramientas/comparador-precios-matcha/", kind: price}
+          - {label: pt-price, path: "pt-br/ferramentas/comparador-precos-matcha/", kind: price}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned audit tools
+        run: |
+          npm install --no-save lighthouse@12.8.2 playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Serve baseline and patched snapshots
+        run: |
+          git worktree add --detach /tmp/mm-before-checkout 07a18261e5293c1e282d058a2410c996409fe6c5
+          mkdir -p /tmp/mm-before-www /tmp/mm-after-www
+          ln -s /tmp/mm-before-checkout /tmp/mm-before-www/matchamaya
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-after-www/matchamaya
+          nohup python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/mm-before-www >/tmp/mm-before.log 2>&1 &
+          nohup python3 -m http.server 8766 --bind 127.0.0.1 --directory /tmp/mm-after-www >/tmp/mm-after.log 2>&1 &
+          for PORT in 8765 8766; do curl --retry 5 --retry-connrefused --fail --silent "http://127.0.0.1:$PORT/matchamaya/es/" -o /dev/null; done
+      - name: Equivalent mobile Lighthouse audits
+        env:
+          TARGET: ${{ matrix.path }}
+          LABEL: ${{ matrix.label }}
+        run: |
+          mkdir -p lighthouse-results
+          for PAIR in before:8765 after:8766; do
+            PHASE=${PAIR%:*}; PORT=${PAIR#*:}
+            npx lighthouse "http://127.0.0.1:$PORT/matchamaya/$TARGET" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path="lighthouse-results/$PHASE.json" --quiet --form-factor=mobile --throttling-method=simulate --only-categories=performance,accessibility,best-practices,seo
+          done
+          node .github/qa/accessibility-targeted.cjs summary
+      - name: Functional and DOM checks at mobile and desktop widths
+        env:
+          TARGET: ${{ matrix.path }}
+          LABEL: ${{ matrix.label }}
+          KIND: ${{ matrix.kind }}
+        run: node .github/qa/accessibility-targeted.cjs browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: accessibility-${{matrix.label}}
+          path: lighthouse-results/
+          retention-days: 7
