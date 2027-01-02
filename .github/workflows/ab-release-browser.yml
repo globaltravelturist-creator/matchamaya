@@ -1,0 +1,44 @@
+name: Matcha Maya evidence and language release browser QA
+on:
+  push:
+    branches: ["review/ab-release-browser-qa-2027-01-02"]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned Playwright
+        run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - name: Serve exact baseline and release candidate
+        run: |
+          git worktree add --detach /tmp/mm-ab-before-checkout c6e3e427e3de93dbdc0b14866fdaecba7a5a259c
+          git worktree add --detach /tmp/mm-ab-after-checkout 0310c9f809eb1ca5d7404ff2fed2b29bab1247a1
+          mkdir -p /tmp/mm-ab-before-www /tmp/mm-ab-after-www
+          ln -s /tmp/mm-ab-before-checkout /tmp/mm-ab-before-www/matchamaya
+          ln -s /tmp/mm-ab-after-checkout /tmp/mm-ab-after-www/matchamaya
+          nohup python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/mm-ab-before-www >/tmp/mm-ab-before.log 2>&1 &
+          nohup python3 -m http.server 8766 --bind 127.0.0.1 --directory /tmp/mm-ab-after-www >/tmp/mm-ab-after.log 2>&1 &
+          for PORT in 8765 8766; do curl --retry 5 --retry-connrefused --fail --silent "http://127.0.0.1:$PORT/matchamaya/es/" -o /dev/null; done
+      - name: Check fifteen changed articles on mobile and desktop
+        run: node .github/qa/ab-release-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ab-release-browser-results
+          path: ab-browser-results/
+          retention-days: 7
