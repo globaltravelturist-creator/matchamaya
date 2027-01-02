@@ -267,7 +267,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-chicago-matcha-community-cafe-01094098046/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/es/2026-07-interview-chicago-matcha-community-cafe-01094098046.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-chicago-winter-neighborhood-cafe.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -357,7 +357,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/interview-los-angeles-matcha-wellness-0890118904/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/es/2026-07-interview-los-angeles-matcha-wellness-0890118904.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-los-angeles-matcha-quiet-patio.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1455,7 +1455,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-chicago-matcha-community-cafe-01094098046/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/pt-br/2026-07-interview-chicago-matcha-community-cafe-01094098046.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-chicago-winter-neighborhood-cafe.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1545,7 +1545,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/interview-los-angeles-matcha-wellness-0890118904/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/pt-br/2026-07-interview-los-angeles-matcha-wellness-0890118904.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-los-angeles-matcha-quiet-patio.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2458,6 +2458,18 @@
     <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/receitas-matcha/matcha-latte-morango/</loc>
     <image:image>
       <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/recipes/strawberry-matcha-latte-1440.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2027/01/que-es-el-matcha/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/guides/matcha-beginner-bowl.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2027/01/matcha-em-po/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/guides/matcha-beginner-bowl.svg</image:loc>
     </image:image>
   </url>
 </urlset>
