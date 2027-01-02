@@ -33,7 +33,8 @@ function calculate(){
    str=rows.map(x=>x.name+": "+cash(x.per,cur)+" / 100 g").join(" · ");
   }else if(type==="ratio"){
    const g=get("grams"),w=get("water"),serv=get("servings");
-   str=(es?"Proporción: ":"Proporção: ")+"1 g : "+fmt(w/g,1)+" ml · "+(es?"Para ":"Para ")+fmt(serv,0)+(es?" porciones: ":" porções: ")+fmt(g*serv,1)+" g + "+fmt(w*serv,1)+" ml · "+fmt(g/w*100,2)+" g / 100 ml";
+   const ratioFmt=(v,d)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:v>0&&v<1?Math.max(d,Math.ceil(-Math.log10(v))+1):d}).format(v);
+   str=(es?"Proporción: ":"Proporção: ")+"1 g : "+ratioFmt(w/g,1)+" ml · "+(es?"Para ":"Para ")+fmt(serv,0)+(es?" porciones: ":" porções: ")+ratioFmt(g*serv,1)+" g + "+ratioFmt(w*serv,1)+" ml · "+ratioFmt(g/w*100,2)+" g / 100 ml";
   }else if(type==="budget"){
    const cur=q("currency").value,d=get("days"),daily=get("lodging")+get("food")+get("transport")+get("tea"),once=get("fixed"),reserve=get("buffer");
    const base=d*daily+once,total=base*(1+reserve/100);
