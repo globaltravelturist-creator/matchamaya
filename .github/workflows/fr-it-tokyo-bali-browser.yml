@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save playwright@1.57.0
-      - run: npx playwright install chromium
+      - run: command -v google-chrome || npx playwright install chromium
       - run: |
           mkdir -p /tmp/mmqa
           ln -s "$PWD" /tmp/mmqa/matchamaya
