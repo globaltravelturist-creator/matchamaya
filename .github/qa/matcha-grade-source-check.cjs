@@ -1,0 +1,19 @@
+const fs=require('fs'),assert=require('assert/strict'),{chromium}=require('playwright');
+const root='http://127.0.0.1:8767/matchamaya/',pub='https://globaltravelturist-creator.github.io/matchamaya/';
+const sources=['https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html','https://doi.org/10.1111/ppl.70103','https://doi.org/10.1111/1750-3841.15571'];
+const routes={es:'es/articulos/2026/07/matcha-grades-explained-ceremonial-vs/',"pt-br":'pt-br/artigos/2026/07/matcha-grades-explained-ceremonial-vs/'};
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});const results=[];fs.mkdirSync('evidence-qa',{recursive:true});try{
+for(const width of [390,1366]){
+const c=await b.newContext({viewport:{width,height:844}});const p=await c.newPage(),errors=[],missing=[],external=[];
+p.on('pageerror',e=>errors.push(String(e)));p.on('response',r=>{if(r.url().startsWith(root)&&r.status()>=400)missing.push([r.url(),r.status()])});p.on('request',r=>{if(!r.url().startsWith(root)&&!r.url().startsWith('data:'))external.push(r.url())});
+for(const [lang,path] of Object.entries(routes)){
+const res=await p.goto(root+path,{waitUntil:'load'});assert.equal(res.status(),200);assert.equal(await p.locator('html').getAttribute('lang'),lang);assert.equal(await p.locator('meta[name="robots"]').getAttribute('content'),'index,follow');assert.equal(await p.locator('link[rel=canonical]').getAttribute('href'),pub+path);
+const alt=await p.locator('link[rel=alternate][hreflang]').evaluateAll(xs=>Object.fromEntries(xs.map(x=>[x.hreflang,x.href])));assert.deepEqual(alt,{es:pub+routes.es,'pt-BR':pub+routes['pt-br']});for(const u of Object.values(routes)){const r=await p.request.get(root+u);assert.equal(r.status(),200);assert.ok((await r.text()).includes(pub+path))}
+const article=p.locator('.article-body');for(const u of sources)assert.ok(await article.locator('a[href="'+u+'"]').isVisible());const text=await article.textContent();assert.match(text,/Longjing 43/);assert.match(text,/Chuanxiaoye/);assert.match(text,lang==='es'?/no dispone de cotizaciones verificadas/:/não tem cotações atuais verificadas/);assert.match(text,lang==='es'?/No se han comprado, catado ni analizado/:/Não foram comprados, degustados nem analisados/);
+const table=article.locator('table');assert.ok(await table.isVisible());assert.equal(await table.locator('th[scope=col]').count(),3);assert.equal(await table.locator('th[scope=row]').count(),3);assert.ok(await table.locator('caption').isVisible());assert.ok(await article.locator('a[href="../../12/matcha-grades-explained-what-ceremonial/"]').isVisible());
+for(const im of await p.locator('img').all()){await im.scrollIntoViewIfNeeded();await im.evaluate(i=>Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('image decode timed out '+i.src)),10000))]));}
+const photos=await p.locator('img').evaluateAll(xs=>xs.map(i=>({source:i.currentSrc,w:i.naturalWidth,alt:i.alt})));assert.equal(photos.length,2);assert.equal(photos[0].alt,'');assert.ok(photos[1].w>0&&photos[1].alt);
+const dims=await p.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth}));assert.ok(dims.scroll<=dims.viewport,JSON.stringify(dims));await table.scrollIntoViewIfNeeded();await p.screenshot({path:'evidence-qa/'+lang+'-grades-'+width+'.png',animations:'disabled'});
+assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);assert.deepEqual(external,[]);results.push({lang,path,width,viewport:dims.viewport,scroll:dims.scroll,images:photos,sources:3,scopedTableHeaders:6,alternates:2,errors,missing,external});
+}await c.close();}
+}finally{await b.close();fs.writeFileSync('evidence-qa/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results,null,2));}assert.equal(results.length,4);console.log('PASS',results.length)})().catch(e=>{console.error(e);process.exit(1)});
