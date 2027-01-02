@@ -1,0 +1,35 @@
+name: Beginner guide browser QA
+on:
+  push:
+    branches: [review/beginner-guides-browser-qa-2027-01-02]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run mobile and desktop browser checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mm-www /tmp/mm-qa
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-www/matchamaya
+          python3 -m http.server 8769 --directory /tmp/mm-www > /tmp/mm-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          cp .qa/beginner-guides.cjs /tmp/mm-qa/check.cjs
+          cd /tmp/mm-qa
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          node check.cjs
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: beginner-guide-screenshots
+          path: /tmp/mm-beginner-*.png
