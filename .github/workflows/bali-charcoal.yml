@@ -1,0 +1,17 @@
+name: Bali charcoal evidence browser QA
+on:
+  push:
+    branches: ['qa/bali-charcoal-evidence-20270102']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright@1.57.0
+      - run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/mm-http.log 2>&1 &
+          sleep 1
+          node .github/qa/bali-charcoal.cjs
