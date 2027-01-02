@@ -1,5 +1,5 @@
 {
-  "status": "owner-approved-editorial-expansion-release",
+  "status": "release-candidate-awaiting-owner-publication-approval",
   "base_live_commit": "d0227349ff6cfac4b6c6e7b1e835d88956dc7ed9",
   "source_catalog": {
     "archive_sources": 210,
@@ -12,8 +12,8 @@
     "fr",
     "it"
   ],
-  "complete_localized_article_pairs": 8,
-  "complete_localized_articles": 16,
+  "complete_localized_article_pairs": 28,
+  "complete_localized_articles": 56,
   "structural_pages": 4,
   "tools": 10,
   "translated_articles": [
@@ -64,10 +64,151 @@
       "fr": "fr/articles/2026/07/matcha-berlin-kreuzberg-entretien/index.html",
       "it": "it/articoli/2026/07/matcha-berlino-kreuzberg-intervista/index.html",
       "status": "source-aligned-reviewed-indexable"
+    },
+    {
+      "source_pair": "middle-east",
+      "fr": "fr/articles/2026/12/matcha-moyen-orient-cinq-villes/index.html",
+      "it": "it/articoli/2026/12/matcha-medio-oriente-cinque-citta/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "tokyo",
+      "fr": "fr/articles/2026/07/matcha-tokyo-kiyosumi-shirakawa-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-tokyo-kiyosumi-shirakawa-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "delhi",
+      "fr": "fr/articles/2026/07/matcha-delhi-lodhi-colony-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-delhi-lodhi-colony-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "mumbai",
+      "fr": "fr/articles/2026/07/matcha-mumbai-bandra-west-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-mumbai-bandra-west-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "cairo",
+      "fr": "fr/articles/2026/07/matcha-caire-zamalek-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-cairo-zamalek-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "lagos",
+      "fr": "fr/articles/2026/07/matcha-lagos-victoria-island-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-lagos-victoria-island-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "kinshasa",
+      "fr": "fr/articles/2026/07/matcha-kinshasa-gombe-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-kinshasa-gombe-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "johannesburg",
+      "fr": "fr/articles/2026/07/matcha-johannesburg-maboneng-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-johannesburg-maboneng-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "brisbane",
+      "fr": "fr/articles/2026/07/matcha-brisbane-west-end-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-brisbane-west-end-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "perth",
+      "fr": "fr/articles/2026/07/matcha-perth-fremantle-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-perth-fremantle-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "adelaide",
+      "fr": "fr/articles/2026/07/matcha-adelaide-patisserie-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-adelaide-pasticceria-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "los-angeles",
+      "fr": "fr/articles/2026/07/matcha-los-angeles-sawtelle-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-los-angeles-sawtelle-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "chicago",
+      "fr": "fr/articles/2026/07/matcha-chicago-wicker-park-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-chicago-wicker-park-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "melbourne",
+      "fr": "fr/articles/2026/07/matcha-melbourne-fitzroy-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-melbourne-fitzroy-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "nairobi",
+      "fr": "fr/articles/2026/07/matcha-nairobi-the-kenyan-entretien/index.html",
+      "it": "it/articoli/2026/07/matcha-nairobi-te-kenyota-intervista/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": false
+    },
+    {
+      "source_pair": "czechia",
+      "fr": "fr/articles/2026/07/matcha-tchequie-prague-salons-the/index.html",
+      "it": "it/articoli/2026/07/matcha-cechia-praga-case-te/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": true
+    },
+    {
+      "source_pair": "finland",
+      "fr": "fr/articles/2026/07/matcha-finlande-sauna-helsinki/index.html",
+      "it": "it/articoli/2026/07/matcha-finlandia-sauna-helsinki/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": true
+    },
+    {
+      "source_pair": "sweden",
+      "fr": "fr/articles/2026/07/matcha-suede-fika-stockholm/index.html",
+      "it": "it/articoli/2026/07/matcha-svezia-fika-stoccolma/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": true
+    },
+    {
+      "source_pair": "romania",
+      "fr": "fr/articles/2026/07/matcha-roumanie-bucarest-transylvanie/index.html",
+      "it": "it/articoli/2026/07/matcha-romania-bucarest-transilvania/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": true
+    },
+    {
+      "source_pair": "belgium",
+      "fr": "fr/articles/2026/07/matcha-belgique-chocolat-gaufres/index.html",
+      "it": "it/articoli/2026/07/matcha-belgio-cioccolato-waffle/index.html",
+      "status": "source-aligned-reviewed-indexable",
+      "legacy_illustrations_omitted": true
     }
   ],
-  "remaining": "204 archive source pairs do not yet have both French and Italian public editions; held or excluded sources may remain. Unreviewed drafts remain private.",
+  "remaining": "184 archive source pairs do not yet have both French and Italian public editions in this candidate; held or excluded sources may remain. Unreviewed drafts remain private.",
   "publication_approval": "2027-01-01",
   "released_at": "2027-01-01T13:14:25Z",
-  "latest_release_at": "2027-01-02T01:06:24Z"
+  "latest_release_at": "2027-01-02T01:06:24Z",
+  "candidate_base_live_commit": "0310c9f809eb1ca5d7404ff2fed2b29bab1247a1"
 }

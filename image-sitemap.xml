@@ -117,7 +117,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/chengdu-teahouse-culture-matcha-maya/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/es/2026-07-chengdu-teahouse-culture-matcha-maya.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-chengdu-gaiwan-matcha-teahouse.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -129,7 +129,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/es/articulos/2026/07/dar-es-salaam-coastal-matcha-matcha/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/es/2026-07-dar-es-salaam-coastal-matcha-matcha.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-dar-es-salaam-coastal-matcha.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1305,7 +1305,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/chengdu-teahouse-culture-matcha-maya/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/pt-br/2026-07-chengdu-teahouse-culture-matcha-maya.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-chengdu-gaiwan-matcha-teahouse.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1317,7 +1317,7 @@
   <url>
     <loc>https://globaltravelturist-creator.github.io/matchamaya/pt-br/artigos/2026/07/dar-es-salaam-coastal-matcha-matcha/</loc>
     <image:image>
-      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/pt-br/2026-07-dar-es-salaam-coastal-matcha-matcha.svg</image:loc>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-dar-es-salaam-coastal-matcha.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2518,6 +2518,246 @@
     <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-berlino-kreuzberg-intervista/</loc>
     <image:image>
       <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/cinematic/2026-07-berlin-creative-ceramics-matcha.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/12/matcha-moyen-orient-cinq-villes/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-12-matcha-moyen-orient-cinq-villes.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/12/matcha-medio-oriente-cinque-citta/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-12-matcha-medio-oriente-cinque-citta.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-tokyo-kiyosumi-shirakawa-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-tokyo-kiyosumi-shirakawa-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-tokyo-kiyosumi-shirakawa-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-tokyo-kiyosumi-shirakawa-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-delhi-lodhi-colony-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-delhi-lodhi-colony-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-delhi-lodhi-colony-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-delhi-lodhi-colony-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-mumbai-bandra-west-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-mumbai-bandra-west-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-mumbai-bandra-west-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-mumbai-bandra-west-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-caire-zamalek-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-caire-zamalek-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-cairo-zamalek-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-cairo-zamalek-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-lagos-victoria-island-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-lagos-victoria-island-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-lagos-victoria-island-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-lagos-victoria-island-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-kinshasa-gombe-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-kinshasa-gombe-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-kinshasa-gombe-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-kinshasa-gombe-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-johannesburg-maboneng-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-johannesburg-maboneng-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-johannesburg-maboneng-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-johannesburg-maboneng-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-brisbane-west-end-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-brisbane-west-end-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-brisbane-west-end-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-brisbane-west-end-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-perth-fremantle-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-perth-fremantle-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-perth-fremantle-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-perth-fremantle-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-adelaide-patisserie-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-adelaide-patisserie-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-adelaide-pasticceria-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-adelaide-pasticceria-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-los-angeles-sawtelle-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-los-angeles-sawtelle-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-los-angeles-sawtelle-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-los-angeles-sawtelle-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-chicago-wicker-park-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-chicago-wicker-park-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-chicago-wicker-park-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-chicago-wicker-park-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-melbourne-fitzroy-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-melbourne-fitzroy-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-melbourne-fitzroy-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-melbourne-fitzroy-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-nairobi-the-kenyan-entretien/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-nairobi-the-kenyan-entretien.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-nairobi-te-kenyota-intervista/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-nairobi-te-kenyota-intervista.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-tchequie-prague-salons-the/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-tchequie-prague-salons-the.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-cechia-praga-case-te/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-cechia-praga-case-te.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-finlande-sauna-helsinki/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-finlande-sauna-helsinki.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-finlandia-sauna-helsinki/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-finlandia-sauna-helsinki.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-suede-fika-stockholm/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-suede-fika-stockholm.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-svezia-fika-stoccolma/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-svezia-fika-stoccolma.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-roumanie-bucarest-transylvanie/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-roumanie-bucarest-transylvanie.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-romania-bucarest-transilvania/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-romania-bucarest-transilvania.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/fr/articles/2026/07/matcha-belgique-chocolat-gaufres/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/fr/2026-07-matcha-belgique-chocolat-gaufres.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globaltravelturist-creator.github.io/matchamaya/it/articoli/2026/07/matcha-belgio-cioccolato-waffle/</loc>
+    <image:image>
+      <image:loc>https://globaltravelturist-creator.github.io/matchamaya/assets/illustrations/it/2026-07-matcha-belgio-cioccolato-waffle.svg</image:loc>
     </image:image>
   </url>
 </urlset>
