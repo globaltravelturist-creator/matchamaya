@@ -1,0 +1,40 @@
+name: Catalog mobile performance comparison
+on:
+  push:
+    branches: [review/mobile-performance-qa-2027-01-02]
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare equivalent baseline and candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mm-www/{baseline,candidate}/matchamaya /tmp/mm-qa
+          git archive 640e7274c010ad2b85038fd1706589cff5ae599c | tar -x -C /tmp/mm-www/baseline/matchamaya
+          git archive HEAD | tar -x -C /tmp/mm-www/candidate/matchamaya
+          cp .qa/mobile-performance/{test.cjs,perf.mjs} /tmp/mm-qa/
+          cd /tmp/mm-qa
+          npm install --no-save playwright@1.56.1 lighthouse@12.8.2
+          npx playwright install --with-deps chromium
+      - name: Functional checks and paired Lighthouse
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --directory /tmp/mm-www >/tmp/mm-http.log 2>&1 &
+          trap 'kill $! || true' EXIT
+          cd /tmp/mm-qa
+          node test.cjs
+          node perf.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-performance-paired-results
+          path: /tmp/mm-perf-results.json
