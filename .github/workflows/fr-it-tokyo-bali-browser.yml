@@ -1,0 +1,21 @@
+name: FRIT Tokyo Bali browser QA
+on:
+  push:
+    branches: [qa/fr-it-tokyo-bali-20270102]
+permissions:
+  contents: read
+jobs:
+  exact-browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install chromium
+      - run: |
+          mkdir -p /tmp/mmqa
+          ln -s "$PWD" /tmp/mmqa/matchamaya
+          python3 -m http.server 8769 --bind 127.0.0.1 --directory /tmp/mmqa > /tmp/mmqa.log 2>&1 &
+          node .github/qa/fr-it-tokyo-bali.cjs
