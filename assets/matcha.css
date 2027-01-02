@@ -67,7 +67,7 @@ h1,h2{text-wrap:balance}
 .editorial-hub .card p{font-size:15px;color:var(--muted);line-height:1.55}
 .editorial-hub .read{color:var(--accent);line-height:1.4}
 @container (max-width:290px){.editorial-card h3{font-size:25px}}
-.editorial-hub .controls input,.editorial-hub .controls select{background:var(--paper);border-color:var(--line)}
+.editorial-hub .controls input,.editorial-hub .controls select{background:var(--paper);border-color:#74836f}
 .editorial-hub .editorial-tools{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;background:#183c2a;color:#f4f2e8;border-radius:20px;padding:30px}
 .editorial-hub .editorial-tools h2{font-size:clamp(32px,4vw,47px);margin:0 0 14px;color:#f4f2e8}
 .editorial-hub .editorial-tools .section-head{border-color:#6b856a}
@@ -107,6 +107,7 @@ h1,h2{text-wrap:balance}
  /* Limit automatic dark mode to controlled homepage surfaces; legacy article/tools retain their tested light palette. */
  body.editorial-hub{color-scheme:dark;--cream:#18241d;--paper:#26382d;--ink:#f6f2e7;--muted:#b9c7b9;--accent:#b0cfa5;--dark:#b0cfa5;--line:#425445;--editorial-lime:#304c32}
  .editorial-hub .skip{background:#26382d;color:#f6f2e7}
+ .editorial-hub .controls input,.editorial-hub .controls select{border-color:#a6b4a3}
  .editorial-hub .outline{color:var(--ink)}
  .editorial-hub .card:hover{border-color:#b0cfa5}
 }
