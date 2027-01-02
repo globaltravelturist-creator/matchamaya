@@ -1,0 +1,31 @@
+name: Four staged cinematic covers across four locales browser QA
+on:
+  push:
+    branches: [review/cinematic-1335-browser-qa-2027-01-02]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          npm install --no-save playwright@1.57.0
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+            echo "CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")" >> "$GITHUB_ENV"
+          fi
+      - run: |
+          mkdir -p /tmp/mm-cin-www
+          ln -s "$GITHUB_WORKSPACE" /tmp/mm-cin-www/matchamaya
+          nohup python3 -m http.server 8767 --bind 127.0.0.1 --directory /tmp/mm-cin-www >/tmp/mm-cin-http.log 2>&1 &
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8767/matchamaya/es/ -o /dev/null
+      - run: node .github/qa/cinematic-1335.cjs
